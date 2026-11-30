@@ -1,16 +1,26 @@
 {
- "updated": "2026-11-29T23:13:32Z",
+ "updated": "2026-11-30T09:23:48Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
   {
-   "id": "n1adb00d630",
+   "id": "n75c185d9e6",
    "d": "2026-11-30",
-   "tm": "01:04",
-   "t": "BMW оновить 16 млн автомобілів: які нові функції з’являться у грудні",
-   "x": "У грудні власники автомобілів BMW отримають доступ до 24 нових і вдосконалених функцій.",
-   "s": "Finance.ua",
-   "u": "https://news.finance.ua/ua/bmw-onovyt-16-mln-avtomobiliv-yaki-novi-funkcii-z-yavlyat-sya-u-hrudni",
-   "k": "auto"
+   "tm": "10:40",
+   "t": "Toyota Highlander 9X стане першим гібридом з “подовжувачем запасу ходу” для бренду: перші деталі",
+   "x": "Toyota Highlander 9X надійде в продаж на початку 2027 року, і стане першим “електромобілем із подовжувачем запасу ходу” з технологіями від Huawei і CATL.",
+   "s": "Autogeek",
+   "u": "https://autogeek.com.ua/toyota-highlander-9x-stane-pershym-gibrydom-z-podovzhuvachem-zapasu-hodu-dlya-brendu-pershi-detali/",
+   "k": "ev"
+  },
+  {
+   "id": "n1960094700",
+   "d": "2026-11-30",
+   "tm": "09:44",
+   "t": "Скільки коштує їздити на Volkswagen Passat B7: від пального до ремонту",
+   "x": "Дизельний Volkswagen Passat B7 вважається одним із найпрактичніших автомобілів на українському вторинному ринку.",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/auto/skilky_koshtuie_yizdyty_na_volkswagen_passat_b7_vid_palnoho_do_remontu_n78197",
+   "k": "fuel"
   },
   {
    "id": "n60fa1ae2d9",
