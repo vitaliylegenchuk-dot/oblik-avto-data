@@ -1,10 +1,13 @@
 name: Довідник авто AUTO.RIA
 on:
-  schedule:
-    - cron: "41 * * * *"   # щогодини, до 24 запитів за раз (ліміт AUTO.RIA — 30 на годину, 1000 на місяць)
+  # ПАУЗА (02.12.2026): щогодинне фонове завантаження вимкнено, щоб не витрачати пакет запитів AUTO.RIA.
+  # Довідник поповнюється лише кнопкою «Завантажити зараз» у застосунку (ria-now.yml).
+  # Щоб увімкнути знову, поверніть блок нижче:
+  # schedule:
+  #   - cron: "41 * * * *"   # щогодини, до 24 запитів за раз (ліміт AUTO.RIA — 30 на годину, 1000 на місяць)
+  # push:
+  #   paths: ["scripts/ria.py", ".github/workflows/ria.yml", "ria/kick"]
   workflow_dispatch:
-  push:
-    paths: ["scripts/ria.py", ".github/workflows/ria.yml", "ria/kick"]
 permissions:
   contents: write
 concurrency: ria
