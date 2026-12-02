@@ -299,6 +299,40 @@ def merge(old, cands, today):
     return items[:MAX_ITEMS], added
 
 
+# Англійська версія застосунку: заголовок і опис перекладаються машинно (MyMemory, безкоштовно ~5000 символів на добу).
+# Переклад зберігається в самій новині ("te", "xe") і більше не повторюється. За один запуск (4 на добу) не більше
+# EN_BUDGET символів, щоб вкластися в добовий ліміт; що не встигло, перекладеться наступним запуском.
+EN_BUDGET = 1150
+
+
+def _mm(text):
+    import html
+    import requests
+    r = requests.get("https://api.mymemory.translated.net/get",
+                     params={"q": text, "langpair": "uk|en"}, headers=HDR, timeout=20)
+    d = r.json()
+    t = html.unescape(str((d.get("responseData") or {}).get("translatedText") or "")).strip()
+    if d.get("responseStatus") not in (200, "200") or not t or "MYMEMORY WARNING" in t.upper() or t == text:
+        raise RuntimeError(f"MyMemory: {d.get('responseStatus')} {t[:80]}")
+    return t.replace(" — ", ", ").replace("—", "-")
+
+
+def translate_en(items):
+    left = EN_BUDGET
+    for i in sorted(items, key=lambda i: (i.get("d", ""), i.get("tm", "")), reverse=True):
+        need = [k for k in ("t", "x") if i.get(k) and not i.get(k + "e") and len(i[k]) <= 480]
+        for k in need:
+            if len(i[k]) > left:
+                return
+            try:
+                i[k + "e"] = _mm(i[k])
+            except Exception as e:
+                print(f"переклад зупинено: {str(e)[:120]}", flush=True)
+                return
+            left -= len(i[k])
+            print(f"EN {k}: {i[k + 'e'][:90]}", flush=True)
+
+
 def main():
     now = dt.datetime.now(KYIV)
     if "--file" in sys.argv:
@@ -334,6 +368,7 @@ def main():
     print(f"Нових: {len(added)}, усього в news.json: {len(items)}")
     if "--dry" in sys.argv:
         return
+    translate_en(items)
     if items == old and OUT.exists():
         print("Без змін")
         return
