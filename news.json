@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-02T07:04:50Z",
+ "updated": "2026-12-02T09:19:15Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n3ad9edaad0",
+   "d": "2026-12-02",
+   "tm": "11:04",
+   "t": "В Україні запускають безкоштовний проїзд у низці міст: де і коли діятиме, хто матиме пільги та що зміниться для водіїв: усі деталі",
+   "x": "Безкоштовний проїзд в Україні діятиме від 15 грудня. ТСН.ua пояснив, кому дадуть «Державний проїзний» і що зміниться для водіїв.",
+   "s": "ТСН",
+   "u": "https://tsn.ua/ukrayina/v-ukrayini-zapuskaiut-bezkoshtovnyy-proyizd-u-nyztsi-mist-de-i-koly-diiatyme-khto-matyme-pilhy-ta-shcho-zminytsia-dlia-vodiyiv-usi-detali-3232507.html",
+   "k": "auto",
+   "te": "Free public transport is being introduced in several cities in Ukraine: where and when it will be available, who will be eligible for benefits, and what will change for drivers: all the details",
+   "xe": "Free travel in Ukraine will be available from December 15. TSN.ua explained who will be given the \"State Travel Pass\" and what will change for drivers."
+  },
+  {
+   "id": "n238a030440",
+   "d": "2026-12-02",
+   "tm": "09:44",
+   "t": "В Україні знову подорожчала зарядка електромобілів: які мережі підняли ціни найбільше",
+   "x": "За листопад середня вартість заряджання електромобілів на швидких станціях зросла з 21,5 до 24 грн за кВт·год. Однак окремі оператори підняли тарифи майже на 30%, тоді як інші обмежилися незначним подорожчанням.",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/auto/v_ukraini_znovu_podorozhchala_zariadka_elektromobiliv_yaki_merezhi_pidnialy_tsiny_naibilshe_n78280",
+   "k": "ev",
+   "te": "Charging electric vehicles has become more expensive in Ukraine again: which networks have raised prices the most",
+   "xe": "In November, the average cost of charging electric vehicles at fast-charging stations increased from UAH 21.5 to UAH 24 per kWh. However, some operators raised their rates by almost 30%, while others limited themselves to a slight increase."
+  },
   {
    "id": "n50433037d4",
    "d": "2026-12-02",
@@ -10,7 +34,9 @@
    "x": "Сніг на даху, неочищені фари або увімкнений під час стоянки двигун можуть обернутися для водіїв у Польщі штрафом. Поліція нагадала про вимоги до автомобілів узимку.",
    "s": "Finance.ua",
    "u": "https://news.finance.ua/ua/za-ci-pomylky-vzymku-vodii-v-pol-shhi-mozhut-zaplatyty-shtraf-do-3000-zlotyh",
-   "k": "law"
+   "k": "law",
+   "te": "Drivers in Poland can be fined up to PLN 3,000 for these mistakes in winter",
+   "xe": "Snow on the roof, uncleared headlights, or an engine left running while parked can result in a fine for drivers in Poland. The police reminded of the requirements for cars in winter."
   },
   {
    "id": "ndfb6e76cb0",
@@ -20,7 +46,9 @@
    "x": "Зимовий дизель не завжди гарантує, що автомобіль заведеться у мороз. На ринку є окремі партії пального, які, попри відповідне маркування, можуть не витримувати навіть мінус 10 градусів.",
    "s": "24 Канал",
    "u": "https://24tv.ua/zimoviy-dizel-mozhe-zamerznuti-pri-10-yake-palne-ne-kupuvati_n3216066",
-   "k": "fuel"
+   "k": "fuel",
+   "te": "Cheap gasoline can increase fuel consumption, and diesel can freeze: what is happening with fuel in Ukraine",
+   "xe": "Winter diesel does not always guarantee that the car will start in freezing weather. There are certain batches of fuel on the market that, despite the appropriate labeling, may not withstand even minus 10 degrees Celsius."
   },
   {
    "id": "n1e425c58fc",
@@ -30,17 +58,8 @@
    "x": "Люди вважають, що табличка діє лише взимку під час опадів.",
    "s": "УНІАН",
    "u": "https://www.unian.ua/curiosities/dorozhniy-znak-zi-snizhinkoyu-vvodit-vodijiv-v-omanu-shcho-vin-naspravdi-oznachaye-13577406.html",
-   "k": "road"
-  },
-  {
-   "id": "n4f3d3bc4ca",
-   "d": "2026-12-02",
-   "tm": "01:00",
-   "t": "Toyota готує бюджетний електрокар Yaris на універсальній платформі",
-   "x": "Поки авторинок чекає на дебют електричної Corolla у 2027 році, Toyota готує ще одну доступну новинку для Європи, а саме наступне покоління компактного Yaris у повністю електричній версії.",
-   "s": "Finance.ua",
-   "u": "https://news.finance.ua/ua/toyota-hotuye-byudzhetnyy-elektrokar-yaris-na-universal-niy-platformi",
-   "k": "ev"
+   "k": "road",
+   "te": "A road sign with a snowflake confuses drivers: what it actually means"
   },
   {
    "id": "nf7dba373d0",
