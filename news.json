@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T09:19:15Z",
+ "updated": "2026-12-02T09:24:26Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
   {
@@ -59,7 +59,8 @@
    "s": "УНІАН",
    "u": "https://www.unian.ua/curiosities/dorozhniy-znak-zi-snizhinkoyu-vvodit-vodijiv-v-omanu-shcho-vin-naspravdi-oznachaye-13577406.html",
    "k": "road",
-   "te": "A road sign with a snowflake confuses drivers: what it actually means"
+   "te": "A road sign with a snowflake confuses drivers: what it actually means",
+   "xe": "People believe that the sign is only effective in winter when it rains or snows."
   },
   {
    "id": "nf7dba373d0",
@@ -69,7 +70,9 @@
    "x": "\"Київпастранс\" має план роботи на випадок масштабних знеструмлень. Водночас серед основних проблем залишається нестача працівників: кадровий дефіцит становить близько 30%, найбільше бракує водіїв.",
    "s": "РБК-Україна",
    "u": "https://www.rbc.ua/rus/news/proyizd-30-grn-pokrivae-sobivartosti-kiyivpastrans-1796128370.html",
-   "k": "auto"
+   "k": "auto",
+   "te": "A fare of UAH 30 does not cover the cost price: Kyivpastrans on the shortage of drivers, fares, and winter",
+   "xe": "Kyivpastrans has an operational plan for large-scale power outages. At the same time, one of the main problems remains the shortage of workers: the staff shortage is about 30%, with drivers being the most needed."
   },
   {
    "id": "n1720b9a304",
@@ -79,7 +82,9 @@
    "x": "Ліквідація наслідків російського обстрілу на Черкащині призвела до масштабних змін у дорожньому русі.",
    "s": "ТСН",
    "u": "https://tsn.ua/ukrayina/rukh-damboiu-na-cherkashchyni-zupynyly-iak-teper-vodiiam-obyikhaty-perekrytu-dilianku-3231747.html",
-   "k": "road"
+   "k": "road",
+   "te": "Traffic on the dam in Cherkasy region has been stopped: how drivers can now bypass the closed section",
+   "xe": "The cleanup efforts following Russian shelling in the Cherkasy region have led to significant changes in traffic patterns."
   },
   {
    "id": "na34c51b35f",
@@ -89,7 +94,9 @@
    "x": "Зима, це досить складний період для водіїв, і не лише через низькі температури. Ожеледиця та снігові замети означають, що на дорозі потрібно бути особливо уважними. Повний текст новини",
    "s": "24 Канал",
    "u": "https://24tv.ua/shtrafi-dlya-vodiyiv-polshhi-shho-ne-mozhna-robiti-dorozi-vzimku_n3217785",
-   "k": "law"
+   "k": "law",
+   "te": "A fine of PLN 3,000: Drivers in Poland often make these mistakes",
+   "xe": "Winter is a rather difficult period for drivers, and not only because of low temperatures. Icy roads and snowdrifts mean that you need to be especially careful on the road. Full text of the news item"
   },
   {
    "id": "n466ac6a68f",
@@ -99,7 +106,9 @@
    "x": "Tesla в Україні давно не екзотика. У жовтні 2026 року Model Y і Model 3 посіли два перші місця серед вживаних авто, ввезених зі США: разом 1079 машин, понад п’ята частина місячного імпорту.",
    "s": "Autogeek",
    "u": "https://autogeek.com.ua/yak-obslugovuvaty-tesla-bez-tancziv-iz-bubnom-mozhlyvosti-bosch-esitronic-dlya-sto/",
-   "k": "market"
+   "k": "market",
+   "te": "How to service a Tesla without \"dancing with a tambourine\": Bosch ESI[tronic] capabilities for service stations",
+   "xe": "Tesla has long ceased to be an exotic sight in Ukraine. In October 2026, the Model Y and Model 3 took the top two spots among used cars imported from the United States: a total of 1,079 vehicles, more than one-fifth of the monthly imports."
   },
   {
    "id": "n1026237fe2",
@@ -109,7 +118,8 @@
    "x": "Після загострення ситуації на Близькому Сході ціни на пальне в Україні суттєво піднялися. Задля стабілізації ринку уряд запровадив комплекс заходів, однак чи вдалося стримати подорожчання, читайте далі.",
    "s": "24 Канал",
    "u": "https://24tv.ua/tsini-palne-skilki-koshtuye-benzin-dizel-gaz-zapravkah-okko-wog_n3172282",
-   "k": "fuel"
+   "k": "fuel",
+   "te": "Fuel prices started to rise after the weekend: what is happening at gas stations in Ukraine"
   },
   {
    "id": "n6660d093de",
