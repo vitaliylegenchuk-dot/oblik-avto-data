@@ -2,7 +2,7 @@
 
 Працює ~50 хвилин, щохвилини перевіряє:
   • кнопку «Завантажити зараз» у застосунку (документи now_* у Firestore) → запускає ria-now.yml;
-  • щогодини о :41 → довідник AUTO.RIA (ria.yml);
+  • (на паузі з 02.12.2026) щогодини о :41 → довідник AUTO.RIA (ria.yml);
   • погоду: о :17 кожні 3 години і о 04:01, 05:01 UTC → weather.yml;
   • автоновини: о 05:23, 09:23, 13:23, 17:23 UTC → news.yml.
 Наприкінці запускає сам себе знову (наступний запуск чекає в черзі, доки цей не завершиться).
@@ -114,7 +114,8 @@ def main():
             dispatch("ria-now.yml", "кнопка «Завантажити зараз»")
             last_now = time.time()
         if time.time() - last_chk >= 60:
-            check("ria.yml", RIA_SLOTS, now)
+            # ПАУЗА (02.12.2026): щогодинний довідник AUTO.RIA вимкнено, лише кнопка «Завантажити зараз» (ria-now.yml)
+            # check("ria.yml", RIA_SLOTS, now)
             check("weather.yml", WX_SLOTS, now)
             check("news.yml", NEWS_SLOTS, now)
             last_chk = time.time()
