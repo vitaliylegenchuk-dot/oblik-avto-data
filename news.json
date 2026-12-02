@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-02T09:24:26Z",
+ "updated": "2026-12-02T13:24:08Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
   {
-   "id": "n3ad9edaad0",
+   "id": "na9615896dc",
    "d": "2026-12-02",
-   "tm": "11:04",
-   "t": "В Україні запускають безкоштовний проїзд у низці міст: де і коли діятиме, хто матиме пільги та що зміниться для водіїв: усі деталі",
-   "x": "Безкоштовний проїзд в Україні діятиме від 15 грудня. ТСН.ua пояснив, кому дадуть «Державний проїзний» і що зміниться для водіїв.",
-   "s": "ТСН",
-   "u": "https://tsn.ua/ukrayina/v-ukrayini-zapuskaiut-bezkoshtovnyy-proyizd-u-nyztsi-mist-de-i-koly-diiatyme-khto-matyme-pilhy-ta-shcho-zminytsia-dlia-vodiyiv-usi-detali-3232507.html",
-   "k": "auto",
-   "te": "Free public transport is being introduced in several cities in Ukraine: where and when it will be available, who will be eligible for benefits, and what will change for drivers: all the details",
-   "xe": "Free travel in Ukraine will be available from December 15. TSN.ua explained who will be given the \"State Travel Pass\" and what will change for drivers."
+   "tm": "13:51",
+   "t": "Фейкові штрафи ПДР у Telegram: у МВС пояснили, як водіям розпізнати схему шахраїв",
+   "x": "В Україні шахраї маскуються під сервіс \"Штрафи ПДР\" і надсилають водіям фальшиві повідомлення про порушення правил дорожнього руху. Зловмисники виманюють особисті та банківські дані.",
+   "s": "РБК-Україна",
+   "u": "https://www.rbc.ua/rus/news/feykovi-shtrafi-pdr-telegram-mvs-poyasnili-1796212260.html",
+   "k": "law",
+   "te": "Fake traffic fines on Telegram: The Ministry of Internal Affairs explains how drivers can recognize the scammers' scheme",
+   "xe": "In Ukraine, scammers disguise themselves as the \"Traffic Fines\" service and send drivers fake notifications about traffic violations. The attackers trick people into revealing their personal and banking details."
   },
   {
    "id": "n238a030440",
@@ -119,7 +119,8 @@
    "s": "24 Канал",
    "u": "https://24tv.ua/tsini-palne-skilki-koshtuye-benzin-dizel-gaz-zapravkah-okko-wog_n3172282",
    "k": "fuel",
-   "te": "Fuel prices started to rise after the weekend: what is happening at gas stations in Ukraine"
+   "te": "Fuel prices started to rise after the weekend: what is happening at gas stations in Ukraine",
+   "xe": "Following the escalation of the situation in the Middle East, fuel prices in Ukraine have risen significantly. To stabilize the market, the government has introduced a set of measures, but whether it has managed to curb the price increase, read on."
   },
   {
    "id": "n6660d093de",
@@ -129,7 +130,9 @@
    "x": "Водіям автомобілів із турбодвигуном радять не вимикати мотор відразу після прибуття до місця призначення.",
    "s": "Finance.ua",
    "u": "https://news.finance.ua/ua/mehaniky-poyasnyly-shho-ne-mozhna-robyty-vodiyam",
-   "k": "auto"
+   "k": "auto",
+   "te": "Mechanics explained what drivers should not do.",
+   "xe": "Drivers of cars with turbo engines are advised not to turn off the engine immediately after arriving at their destination."
   },
   {
    "id": "n040cf79b4c",
@@ -139,7 +142,9 @@
    "x": "У Львові встановлюють три камери автофіксації порушень ПДР. Два комплекси облаштують на перехресті Стрийської та Максимовича, ще один, на Виговського, 100.",
    "s": "Суспільне",
    "u": "https://suspilne.media/lviv/1459504-u-lvovi-vstanovluut-tri-novih-kameri-avtofiksacii-porusen-pdr/",
-   "k": "law"
+   "k": "law",
+   "te": "Three new cameras for automatic detection of traffic violations are being installed in Lviv",
+   "xe": "Three cameras for automatic recording of traffic violations are being installed in Lviv. Two systems will be installed at the intersection of Stryiska and Maksymovycha Streets, and another one at 100 Vyhovskoho Street."
   },
   {
    "id": "ne93998921a",
@@ -149,7 +154,9 @@
    "x": "З 1 січня 2027 року українцям доведеться сплачувати 23% податків при продажу автомобіля, яким вони володіли менше 183 днів. Причому навіть тоді, коли це перший продаж машини протягом року. Повний текст новини",
    "s": "24 Канал",
    "u": "https://24tv.ua/auto/z_1_sichnia_za_shvydkyi_prodazh_avtomobilia_dovedetsia_platyty_23_zakon_pidpysano_n78215",
-   "k": "law"
+   "k": "law",
+   "te": "From January 1, a 23% tax will be levied on the quick sale of a car: the law has been signed",
+   "xe": "Starting from January 1, 2027, Ukrainians will have to pay 23% in taxes when selling a car they have owned for less than 183 days. And even when it is the first sale of a car during the year. Full text of the news"
   },
   {
    "id": "n9aed10ac3e",
