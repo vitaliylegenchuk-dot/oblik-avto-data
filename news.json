@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-03T11:47:32Z",
+ "updated": "2026-12-03T13:24:18Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n89f9324c18",
+   "d": "2026-12-03",
+   "tm": "15:12",
+   "t": "Коли ціни на бензин та дизель в Україні впадуть нижче 60 гривень за літр: відповідь експерта",
+   "x": "На українському ринку вже сформувався профіцит пального, зокрема дизеля.",
+   "s": "УНІАН",
+   "u": "https://www.unian.ua/economics/energetics/benzin-i-dizel-mozhut-rizko-zminitisya-ekspert-rozpoviv-shcho-bude-z-cinami-na-palne-u-2026-roci-13579551.html",
+   "k": "fuel"
+  },
+  {
+   "id": "n752ae1324d",
+   "d": "2026-12-03",
+   "tm": "15:08",
+   "t": "Напідпитку та без посвідчення водія: на Житомирщині взяли під варту водія, який на дорозі збив групу підлітків",
+   "x": "44-річному жителю Станишівської громади повідомили про підозру у порушенні правил дорожнього руху. За версією слідства, чоловік, перебуваючи за кермом у стані алкогольного сп'яніння, збив групу дівчат-підлітків",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/zhytomyr/1460808-napidpitku-ta-bez-posvidcenna-vodia-na-zitomirsini-vzali-pid-vartu-vodia-akij-na-dorozi-zbiv-grupu-pidlitkiv/",
+   "k": "docs"
+  },
   {
    "id": "n109d858bfa",
    "d": "2026-12-03",
@@ -37,30 +57,6 @@
    "k": "auto",
    "te": "\"eQueue\" for passenger cars will be launched in Ukraine: which border will be the first",
    "xe": "An electronic queue for passenger cars will soon be launched in Ukraine. The first digital slots for crossing the border will be available at the \"Reni, Giurgiulești\" checkpoint."
-  },
-  {
-   "id": "nfcc0dacbb7",
-   "d": "2026-12-03",
-   "tm": "08:25",
-   "t": "Автомобіль зникає за чорними лініями: цей дорожній знак завжди плутає водіїв",
-   "x": "Він попереджає про небезпечне погіршення видимості, а водіям радять одразу знизити швидкість і збільшити дистанцію.",
-   "s": "УНІАН",
-   "u": "https://www.unian.ua/curiosities/pobachili-avtomobil-iz-chornimi-smugami-na-znaku-ne-ignoruyte-ce-poperedzhennya-13578951.html",
-   "k": "road",
-   "te": "The car disappears behind the black lines: this road sign always confuses drivers",
-   "xe": "It warns of a dangerous deterioration in visibility, and drivers are advised to immediately reduce speed and increase following distance."
-  },
-  {
-   "id": "n3972f7a23e",
-   "d": "2026-12-03",
-   "tm": "08:16",
-   "t": "Прощання з бензином. Honda припинить випуск CR-V та Accord з традиційними двигунами",
-   "x": "Компанія Honda розглядає стратегію переведення майбутніх поколінь CR-V, Accord та Passport на гібридні силові установки та може відмовитися від чисто бензинових версій до початку 2030-х років.",
-   "s": "NV Авто",
-   "u": "https://nv.ua/ukr/auto/news/honda-rozkrila-plani-shchodo-gibridnih-cr-v-accord-i-passport-vidmova-vid-benzinovih-versiy-50664718.html",
-   "k": "fuel",
-   "te": "Saying goodbye to gasoline. Honda will discontinue production of the CR-V and Accord with traditional engines",
-   "xe": "Honda is considering a strategy to transition future generations of the CR-V, Accord, and Passport to hybrid powertrains and may discontinue pure gasoline versions by the early 2030s."
   },
   {
    "id": "na9615896dc",
