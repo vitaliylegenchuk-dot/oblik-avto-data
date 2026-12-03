@@ -1,18 +1,66 @@
 {
- "updated": "2026-12-03T05:24:21Z",
+ "updated": "2026-12-03T09:23:46Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
   {
-   "id": "n1d06ab8442",
+   "id": "n109d858bfa",
    "d": "2026-12-03",
-   "tm": "04:00",
-   "t": "Що означає дорожній знак із знаком оклику: чому його не можна ігнорувати",
-   "x": "З’ясуємо, про що попереджає трикутний дорожній знак із червоною облямівкою та знаком оклику.",
+   "tm": "10:42",
+   "t": "Ринок нових авто у листопаді",
+   "x": "За минулий місяць українці придбали 4836 нових легкових авто, повідомляє Укравтопром. Цей показник виявився на 41% меншим порівняно з аналогічним періодом минулого року. Відносно жовтня продажі скоротилися на 1%.",
+   "s": "Укравтопром",
+   "u": "https://ukrautoprom.com.ua/rynok-novyh-avto-u-lystopadi",
+   "k": "market",
+   "te": "The new car market in November",
+   "xe": "Over the past month, Ukrainians purchased 4,836 new passenger cars, reports Ukravtoprom. This figure was 41% lower than in the same period last year. Compared to October, sales decreased by 1%."
+  },
+  {
+   "id": "n8324c69e6b",
+   "d": "2026-12-03",
+   "tm": "10:33",
+   "t": "Дорожній знак із трьома автомобілями: він попереджає водіїв про серйозну небезпеку",
+   "x": "Побачивши цей знак, слід уважно стежити за дорогою попереду.",
    "s": "УНІАН",
-   "u": "https://www.unian.ua/curiosities/shcho-oznachaye-dorozhniy-znak-iz-znakom-okliku-vazhlive-poperedzhennya-13577661.html",
+   "u": "https://www.unian.ua/curiosities/dorozhniy-znak-iz-troma-avtomobilyami-pro-yaku-nebezpeku-vin-poperedzhaye-13579020.html",
    "k": "road",
-   "te": "What does a road sign with an exclamation mark mean: why it cannot be ignored",
-   "xe": "Let's find out what a triangular road sign with a red border and an exclamation mark warns about."
+   "te": "A road sign with three cars: it warns drivers of a serious danger",
+   "xe": "When you see this sign, you should pay close attention to the road ahead."
+  },
+  {
+   "id": "n54fcba1671",
+   "d": "2026-12-03",
+   "tm": "08:46",
+   "t": "В Україні запрацює “єЧерга” для легкових авто: який кордон буде першим",
+   "x": "В Україні найближчим часом запрацює електронна черга для легкових автомобілів. Першим цифрові місця для проходження кордону можна буде обрати на пункті пропуску “Рені, Джурджулешти”.",
+   "s": "Autogeek",
+   "u": "https://autogeek.com.ua/v-ukrayini-zapraczyuye-yecherga-dlya-legkovyh-avto-yakyj-kordon-bude-pershym/",
+   "k": "auto",
+   "te": "\"eQueue\" for passenger cars will be launched in Ukraine: which border will be the first",
+   "xe": "An electronic queue for passenger cars will soon be launched in Ukraine. The first digital slots for crossing the border will be available at the \"Reni, Giurgiulești\" checkpoint."
+  },
+  {
+   "id": "nfcc0dacbb7",
+   "d": "2026-12-03",
+   "tm": "08:25",
+   "t": "Автомобіль зникає за чорними лініями: цей дорожній знак завжди плутає водіїв",
+   "x": "Він попереджає про небезпечне погіршення видимості, а водіям радять одразу знизити швидкість і збільшити дистанцію.",
+   "s": "УНІАН",
+   "u": "https://www.unian.ua/curiosities/pobachili-avtomobil-iz-chornimi-smugami-na-znaku-ne-ignoruyte-ce-poperedzhennya-13578951.html",
+   "k": "road",
+   "te": "The car disappears behind the black lines: this road sign always confuses drivers",
+   "xe": "It warns of a dangerous deterioration in visibility, and drivers are advised to immediately reduce speed and increase following distance."
+  },
+  {
+   "id": "n3972f7a23e",
+   "d": "2026-12-03",
+   "tm": "08:16",
+   "t": "Прощання з бензином. Honda припинить випуск CR-V та Accord з традиційними двигунами",
+   "x": "Компанія Honda розглядає стратегію переведення майбутніх поколінь CR-V, Accord та Passport на гібридні силові установки та може відмовитися від чисто бензинових версій до початку 2030-х років.",
+   "s": "NV Авто",
+   "u": "https://nv.ua/ukr/auto/news/honda-rozkrila-plani-shchodo-gibridnih-cr-v-accord-i-passport-vidmova-vid-benzinovih-versiy-50664718.html",
+   "k": "fuel",
+   "te": "Saying goodbye to gasoline. Honda will discontinue production of the CR-V and Accord with traditional engines",
+   "xe": "Honda is considering a strategy to transition future generations of the CR-V, Accord, and Passport to hybrid powertrains and may discontinue pure gasoline versions by the early 2030s."
   },
   {
    "id": "na9615896dc",
