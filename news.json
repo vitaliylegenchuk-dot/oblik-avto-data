@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T09:23:46Z",
+ "updated": "2026-12-03T11:47:32Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
   {
@@ -323,7 +323,8 @@
    "s": "Суспільне",
    "u": "https://suspilne.media/vinnytsia/1457911-u-vinnici-z-1-grudna-obmezat-parkuvanna-na-cotiroh-dilankah-de-ne-mozna-bude-zalisati-avto/",
    "k": "auto",
-   "te": "In Vinnytsia, starting December 1, parking will be restricted in four areas: where it will not be allowed to leave cars"
+   "te": "In Vinnytsia, starting December 1, parking will be restricted in four areas: where it will not be allowed to leave cars",
+   "xe": "Starting from December 1, 2026, parking will be restricted on four road sections in Vinnytsia. The ban will be in effect until March 1, 2027, to allow municipal vehicles to clear snow. We'll tell you where you won't be able to park your cars."
   },
   {
    "id": "n69f240911d",
@@ -333,7 +334,9 @@
    "x": "Для багатьох водіїв стрес починається ще до початку поїздки.",
    "s": "УНІАН",
    "u": "https://www.unian.ua/curiosities/yak-vidaliti-lid-z-vikna-avtomobilya-vsogo-za-kilka-krokiv-13573608.html",
-   "k": "auto"
+   "k": "auto",
+   "te": "How to remove ice from a car window in just a few steps: handy tricks",
+   "xe": "For many drivers, stress begins even before the trip starts."
   },
   {
    "id": "n58032a8d73",
@@ -343,7 +346,9 @@
    "x": "Міністерство оборони України працює над оновленням стандартів до пально-мастильних матеріалів (ПММ), спеціальних рідин, спиртів і компонентів рідкого ракетного палива.",
    "s": "Укрінформ",
    "u": "https://www.ukrinform.ua/rubric-economy/4189457-minoboroni-onovlue-vimogi-do-palnogo.html",
-   "k": "fuel"
+   "k": "fuel",
+   "te": "The Ministry of Defense is updating the fuel requirements",
+   "xe": "The Ministry of Defense of Ukraine is working on updating the standards for petroleum, oil, and lubricants (POL), special fluids, alcohols, and liquid rocket propellant components."
   },
   {
    "id": "nd61ca0894a",
@@ -353,7 +358,9 @@
    "x": "Якщо розрядилася батарейка в автомобільному ключі, не поспішайте викликати евакуатор.",
    "s": "УНІАН",
    "u": "https://www.unian.ua/curiosities/sila-batareyka-v-avtomobilnomu-klyuchi-prihovana-funkciya-dopomozhe-vidchiniti-avto-13573371.html",
-   "k": "auto"
+   "k": "auto",
+   "te": "How to start a car if the battery in the key is dead: drivers have been shown a simple way",
+   "xe": "If the battery in your car key is dead, don't rush to call a tow truck."
   },
   {
    "id": "n2f70fa843e",
@@ -363,7 +370,9 @@
    "x": "Білий або зеленуватий наліт на контактах може відчутно позначитись на запуску двигуна. На контактах автомобільного акумулятора іноді з'являється білий, блакитний або зеленуватий наліт. Це не лише ознака корозії.",
    "s": "РБК-Україна",
    "u": "https://styler.rbc.ua/rus/useful/chomu-okislyuyutsya-klemi-akumulyatora-i-1795793226.html",
-   "k": "auto"
+   "k": "auto",
+   "te": "Why battery terminals oxidize and how to clean them: a simple guide for drivers",
+   "xe": "White or greenish deposits on the terminals can significantly affect engine starting. White, blue or greenish deposits sometimes appear on the terminals of a car battery. This is not just a sign of corrosion."
   },
   {
    "id": "n8bbbd16bbf",
@@ -373,7 +382,9 @@
    "x": "Такий знак можна побачити в Литві, Хорватії чи в Україні.",
    "s": "УНІАН",
    "u": "https://www.unian.ua/curiosities/dorozhniy-znak-z-okulyarami-stavit-vodijiv-u-bezvihid-shcho-vin-oznachaye-13572936.html",
-   "k": "road"
+   "k": "road",
+   "te": "What does the road sign with glasses mean? It often baffles drivers.",
+   "xe": "This sign can be seen in Lithuania, Croatia, or Ukraine."
   },
   {
    "id": "e-hsc-dkp",
