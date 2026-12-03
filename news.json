@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T13:24:18Z",
+ "updated": "2026-12-03T17:24:26Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
   {
@@ -10,7 +10,9 @@
    "x": "На українському ринку вже сформувався профіцит пального, зокрема дизеля.",
    "s": "УНІАН",
    "u": "https://www.unian.ua/economics/energetics/benzin-i-dizel-mozhut-rizko-zminitisya-ekspert-rozpoviv-shcho-bude-z-cinami-na-palne-u-2026-roci-13579551.html",
-   "k": "fuel"
+   "k": "fuel",
+   "te": "When will gasoline and diesel prices in Ukraine fall below 60 hryvnias per liter: an expert's answer",
+   "xe": "A surplus of fuel, particularly diesel, has already emerged in the Ukrainian market."
   },
   {
    "id": "n752ae1324d",
@@ -20,7 +22,9 @@
    "x": "44-річному жителю Станишівської громади повідомили про підозру у порушенні правил дорожнього руху. За версією слідства, чоловік, перебуваючи за кермом у стані алкогольного сп'яніння, збив групу дівчат-підлітків",
    "s": "Суспільне",
    "u": "https://suspilne.media/zhytomyr/1460808-napidpitku-ta-bez-posvidcenna-vodia-na-zitomirsini-vzali-pid-vartu-vodia-akij-na-dorozi-zbiv-grupu-pidlitkiv/",
-   "k": "docs"
+   "k": "docs",
+   "te": "Drunk and without a driver's license: a driver who hit a group of teenagers on the road was taken into custody in Zhytomyr region",
+   "xe": "A 44-year-old resident of the Stanishivka community was notified of suspicion of violating traffic rules. According to the investigation, the man, while driving under the influence of alcohol, hit a group of teenage girls."
   },
   {
    "id": "n109d858bfa",
@@ -391,7 +395,9 @@
    "u": "https://hsc.gov.ua/2026/11/27/dogovir-kupivli-prodazhu-bezstrokovij-ale-z-perereyestratsiyeyu-avto-ne-varto-zvolikati-podbajte-pro-dokumenti-do-kintsya-roku/",
    "t": "Купили авто за договором? Перереєструйте його до кінця року",
    "x": "Договір купівлі-продажу не має строку дії, але зареєструвати авто на себе треба протягом 10 днів після купівлі. Потрібні паспорт, ІПН, техпаспорт і договір. Дата й ціна угоди впливають на е-декларацію, тож не варто відкладати це на наступний рік.",
-   "ed": 1
+   "ed": 1,
+   "te": "Did you buy a car under a contract? Re-register it by the end of the year",
+   "xe": "The sale and purchase agreement has no expiration date, but you must register the car in your name within 10 days of purchase. You need a passport, TIN, vehicle registration certificate, and the contract. The date and price of the transaction affect the e-declaration, so it's not worth postponing it until next year."
   },
   {
    "id": "e-glavcom-fuel",
@@ -402,7 +408,9 @@
    "u": "https://glavcom.ua/economics/personal-money/tsini-na-palne-27-listopada-2026-roku-skilki-koshtujut-benzin-dizel-ta-haz-na-azs-1158180.html",
    "t": "Пальне дешевшає: дизель у KLO за місяць подешевшав на 10,70 грн",
    "x": "Окремі мережі АЗС знову знизили ціни на дизель і автогаз. Середні ціни 27 листопада: А-95 близько 81,59 грн, дизель 96,89 грн, автогаз 61,41 грн за літр.",
-   "ed": 1
+   "ed": 1,
+   "te": "Fuel prices are falling: diesel at KLO has dropped by UAH 10.70 in a month",
+   "xe": "Some gas station chains have once again lowered prices for diesel and autogas. Average prices on November 27: A-95 about UAH 81.59, diesel UAH 96.89, autogas UAH 61.41 per liter."
   },
   {
    "id": "e-proslav-15358",
@@ -413,7 +421,8 @@
    "u": "https://proslav.info/komitet-pidtrymav-zakonoproiekt-pro-shtrafy-za-priamotok-ta-vvedennia-novykh-hradatsij-perevyshchennia-shvydkosti/",
    "t": "Штрафи за «прямотік» і нові пороги швидкості: законопроєкт готують до другого читання",
    "x": "Комітет Ради підтримав законопроєкт № 15358. За гучний вихлоп пропонують 1 700 грн (3 400 грн під час воєнного стану), за повторне порушення до 5 100 грн і позбавлення прав на строк від 3 до 6 місяців. Перевищення швидкості: на 20 км/год 680 грн, на 40 км/год 2 040 грн, на 60 км/год 2 720 грн, на 80 км/год 3 400 грн, на 100 км/год 4 080 грн. Це ще не закон: потрібні голосування й підпис.",
-   "ed": 1
+   "ed": 1,
+   "te": "Fines for \"tailgating\" and new speed limits: the bill is being prepared for the second reading"
   },
   {
    "id": "n07929d7060",
