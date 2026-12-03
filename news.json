@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-02T17:23:37Z",
+ "updated": "2026-12-03T05:24:21Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n1d06ab8442",
+   "d": "2026-12-03",
+   "tm": "04:00",
+   "t": "Що означає дорожній знак із знаком оклику: чому його не можна ігнорувати",
+   "x": "З’ясуємо, про що попереджає трикутний дорожній знак із червоною облямівкою та знаком оклику.",
+   "s": "УНІАН",
+   "u": "https://www.unian.ua/curiosities/shcho-oznachaye-dorozhniy-znak-iz-znakom-okliku-vazhlive-poperedzhennya-13577661.html",
+   "k": "road",
+   "te": "What does a road sign with an exclamation mark mean: why it cannot be ignored",
+   "xe": "Let's find out what a triangular road sign with a red border and an exclamation mark warns about."
+  },
   {
    "id": "na9615896dc",
    "d": "2026-12-02",
@@ -215,7 +227,8 @@
    "s": "Суспільне",
    "u": "https://suspilne.media/donbas/1458493-ne-pokinuli-garmatu-pisla-pidrivu-bronovika-istoria-dvoh-vodiiv-brigadi-pomsta-video/",
    "k": "auto",
-   "te": "They did not abandon the gun after the armored vehicle was blown up: the story of two drivers from the \"Revenge\" brigade (video)"
+   "te": "They did not abandon the gun after the armored vehicle was blown up: the story of two drivers from the \"Revenge\" brigade (video)",
+   "xe": "For almost two months, the military could not retrieve the damaged howitzer from under enemy fire. How Andrii and Ihor from the \"Revenge\" brigade saved the howitzer despite the explosion"
   },
   {
    "id": "nc328b681fe",
@@ -225,7 +238,9 @@
    "x": "Визначити адекватну ціну вживаного автомобіля тепер можна без тривалого перегляду сотень оголошень. Новий онлайн-інструмент дозволяє порівняти ціни аналогічних машин, оцінити конкуренцію та активність пропозиції.",
    "s": "24 Канал",
    "u": "https://24tv.ua/auto/v_ukraini_zapustyly_bezplatnyi_servis_dlia_analizu_tsin_na_avtomobili_n78067",
-   "k": "market"
+   "k": "market",
+   "te": "A free service for analyzing car prices has been launched in Ukraine",
+   "xe": "You can now determine the fair price of a used car without spending hours browsing through hundreds of listings. The new online tool allows you to compare the prices of similar cars, assess the competition, and evaluate the activity of offers."
   },
   {
    "id": "n7e33f04541",
@@ -235,7 +250,9 @@
    "x": "Витрата пального цих автомобілів точно не порадує їхніх власників.",
    "s": "УНІАН",
    "u": "https://www.unian.ua/curiosities/avtomobili-z-visokoyu-vitratoyu-palnogo-eksperti-nazvali-modeli-yakih-krashche-unikati-13574415.html",
-   "k": "fuel"
+   "k": "fuel",
+   "te": "Forget about saving money: 9 inexpensive cars with surprisingly high fuel consumption",
+   "xe": "The fuel consumption of these cars will definitely not please their owners."
   },
   {
    "id": "nf564f50316",
@@ -245,7 +262,9 @@
    "x": "Для цього не потрібні інструменти чи досвід автомеханіка Моторну оливу потрібно періодично перевіряти, навіть якщо на панелі приладів немає попереджень.",
    "s": "РБК-Україна",
    "u": "https://styler.rbc.ua/rus/useful/k-pereviriti-riven-motornoyi-olivi-ta-koli-1795866657.html",
-   "k": "auto"
+   "k": "auto",
+   "te": "How to check the engine oil level and when to top it up: a guide for novice drivers",
+   "xe": "This does not require tools or the expertise of a car mechanic. The engine oil needs to be checked periodically, even if there are no warnings on the dashboard."
   },
   {
    "id": "n00ef003786",
@@ -255,7 +274,8 @@
    "x": "З 1 грудня 2026 року у Вінниці обмежать паркування на чотирьох ділянках доріг. Заборона діятиме до 1 березня 2027 року, щоб комунальна техніка могла прибирати сніг. Розповідаємо, де не можна буде залишати автомобілі",
    "s": "Суспільне",
    "u": "https://suspilne.media/vinnytsia/1457911-u-vinnici-z-1-grudna-obmezat-parkuvanna-na-cotiroh-dilankah-de-ne-mozna-bude-zalisati-avto/",
-   "k": "auto"
+   "k": "auto",
+   "te": "In Vinnytsia, starting December 1, parking will be restricted in four areas: where it will not be allowed to leave cars"
   },
   {
    "id": "n69f240911d",
