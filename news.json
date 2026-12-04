@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-04T13:23:51Z",
+ "updated": "2026-12-04T17:23:57Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n2d45b881ca",
+   "d": "2026-12-04",
+   "tm": "18:17",
+   "t": "Чи можна залишатися в автомобілі під час перевірки поліцією: які права мають водії",
+   "x": "Необхідних підстав для примусу вийти з авто, які б передбачав Закон України \"Про Національну поліцію\", немає. Про це варто пам'ятати водіям, щоб захищати свої права. Повний текст новини",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/prava-vodiya-pid-chas-zupinki-politsiyeyu-obovyazkovo-vihoditi_n3220181",
+   "k": "auto",
+   "te": "Can you stay in the car during a police check: What are the drivers' rights?",
+   "xe": "There are no necessary grounds for forcing a person to exit the vehicle, as stipulated by the Law of Ukraine \"On the National Police.\" Drivers should keep this in mind to protect their rights. Full text of the news"
+  },
+  {
+   "id": "n838ffea64c",
+   "d": "2026-12-04",
+   "tm": "17:45",
+   "t": "Приніс фальшивку прямо в МВС: на Хмельниччині водій поплатився за \"липові\" права",
+   "x": "У Хмельницькому 38-річний чоловік спробував обміняти підроблене водійське посвідчення на нове, але одразу попався під час перевірки.",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/auto/prynis_falshyvku_priamo_v_mvs_na_khmelnychchyni_vodii_poplatyvsia_za_lypovi_prava_n78395",
+   "k": "auto",
+   "te": "He brought a fake directly to the Ministry of Internal Affairs: in Khmelnytskyi region, a driver paid the price for a \"bogus\" driver's license",
+   "xe": "In Khmelnytskyi, a 38-year-old man tried to exchange a counterfeit driver's license for a new one but was immediately caught during the verification process."
+  },
   {
    "id": "nf6d8435fa4",
    "d": "2026-12-04",
@@ -13,18 +37,6 @@
    "k": "ev",
    "te": "A winter secret has been revealed to electric vehicle drivers: which feature should be turned on first to save charge",
    "xe": "With the onset of cold weather, electric vehicle owners face a common problem: low temperatures increase energy consumption, which reduces the car's range."
-  },
-  {
-   "id": "n32988f48c6",
-   "d": "2026-12-04",
-   "tm": "10:58",
-   "t": "Mahle розробила безконтактну зарядку для електромобілів: як працює",
-   "x": "Компанія Mahle, один із найбільших у світі виробників автомобільних компонентів, представила систему безконтактної зарядки для електромобілів під назвою “Park & ​​Charge”.",
-   "s": "Autogeek",
-   "u": "https://autogeek.com.ua/mahle-rozrobyla-bezkontaktnu-zaryadku-dlya-elektromobiliv-yak-praczyuye/",
-   "k": "ev",
-   "te": "Mahle has developed contactless charging for electric vehicles: how it works",
-   "xe": "Mahle, one of the world's largest automotive component manufacturers, has unveiled a contactless charging system for electric vehicles called “Park & ​​Charge.”"
   },
   {
    "id": "n97fb7a5025",
@@ -506,7 +518,8 @@
    "s": "Finance.ua",
    "u": "https://news.finance.ua/ua/shho-mozhna-kupyty-na-avtorynku-ukrainy-za-5-000-10-000-i-15-000-infohrafika",
    "k": "market",
-   "te": "What can be bought in the Ukrainian car market for $5,000, $10,000, and $15,000 (infographic)"
+   "te": "What can be bought in the Ukrainian car market for $5,000, $10,000, and $15,000 (infographic)",
+   "xe": "For $5,000, a buyer in the Ukrainian car market can usually expect a car from around 2006 with over 250,000 km on the odometer and a manual transmission."
   },
   {
    "id": "e-hsc-exam17",
@@ -517,7 +530,9 @@
    "u": "https://hsc.gov.ua/2026/11/26/72463/",
    "t": "Теорію на категорію B у 17 років скласти не можна",
    "x": "Самостійно скласти теоретичний іспит у сервісному центрі МВС можна лише з 18 років. Практичний іспит складають після навчання в автошколі та внутрішнього іспиту. Мінімальний вік: 16 років для A1 і A, 18 для B1, B, C1 і C, 19 для BE, C1E і CE, 21 для D.",
-   "ed": 1
+   "ed": 1,
+   "te": "It is not possible to pass the theory test for category B at the age of 17",
+   "xe": "You can take the theoretical exam independently at the MIA Service Center only from the age of 18. The practical exam is taken after completing driving school training and passing the internal exam. Minimum age: 16 years for A1 and A, 18 for B1, B, C1 and C, 19 for BE, C1E and CE, 21 for D."
   },
   {
    "id": "e-hsc-fake",
@@ -528,7 +543,8 @@
    "u": "https://hsc.gov.ua/2026/11/25/fejkovi-servisni-tsentri-mvs-v-sotsmerezhah-yak-ne-vtratiti-groshi-ta-ne-otrimati-pidrobleni-dokumenti/",
    "t": "Фейкові «сервісні центри МВС» у соцмережах: як не втратити гроші",
    "x": "Шахраї обіцяють права без навчання й іспитів або «швидке» оформлення авто. Гроші зникають, а підроблені документи не мають сили й можуть обернутися кримінальною відповідальністю. Офіційні канали: hsc.gov.ua, Кабінет водія і Дія.",
-   "ed": 1
+   "ed": 1,
+   "te": "Fake \"MIA Service Centers\" on social media: how not to lose money"
   },
   {
    "id": "n3201918f95",
