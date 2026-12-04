@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:23:57Z",
+ "updated": "2026-12-04T18:10:23Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
   {
@@ -544,7 +544,8 @@
    "t": "Фейкові «сервісні центри МВС» у соцмережах: як не втратити гроші",
    "x": "Шахраї обіцяють права без навчання й іспитів або «швидке» оформлення авто. Гроші зникають, а підроблені документи не мають сили й можуть обернутися кримінальною відповідальністю. Офіційні канали: hsc.gov.ua, Кабінет водія і Дія.",
    "ed": 1,
-   "te": "Fake \"MIA Service Centers\" on social media: how not to lose money"
+   "te": "Fake \"MIA Service Centers\" on social media: how not to lose money",
+   "xe": "Scammers promise driver's licenses without training and exams or \"fast\" car registration. The money disappears, and the forged documents have no legal force and can lead to criminal liability. Official channels: hsc.gov.ua, Driver's Account and Diia."
   },
   {
    "id": "n3201918f95",
@@ -554,7 +555,9 @@
    "x": "За даними АСЕА, у жовтні 2026 р. ринок нових легкових авто в ЄС зріс в річному обчисленні на 2,6%, до 939 447 од., повідомляє Укравтопром. Найбільший приріст знову продемонстрував сегмент електромобілів.",
    "s": "Укравтопром",
    "u": "https://ukrautoprom.com.ua/yevropejczi-vidmovlyayutsya-vid-mashyn-z-dvz-pidsumky-zhovtnevogo-rynku-novyh-avto",
-   "k": "market"
+   "k": "market",
+   "te": "Europeans are moving away from ICE vehicles: October results for the new car market",
+   "xe": "According to ACEA, in October 2026, the market for new passenger cars in the EU grew by 2.6% year-on-year to 939,447 units, Ukravtoprom reports. Once again, the electric vehicle segment showed the largest growth."
   },
   {
    "id": "e-hsc-user",
@@ -565,7 +568,9 @@
    "u": "https://hsc.gov.ua/2026/11/25/na-yakij-strok-mozhna-priznachiti-nalezhnogo-koristuvacha-ta-yak-skasuvati-roz-yasnennya-servisnih-tsentriv-mvs/",
    "t": "Належний користувач авто: на який строк і як скасувати",
    "x": "Строк власник і користувач обирають самі, але не довший, ніж діє посвідчення водія користувача, а категорія має відповідати авто. Оформити можна в Кабінеті водія чи Дії за кілька хвилин або в сервісному центрі МВС. Скасувати достроково може будь-хто з двох.",
-   "ed": 1
+   "ed": 1,
+   "te": "Authorized car user: for what period and how to cancel",
+   "xe": "The owner and the user choose the term themselves, but it cannot be longer than the validity period of the user's driver's license, and the category must correspond to the vehicle. You can register in the Driver's Account or in Diia in a few minutes, or at the Ministry of Internal Affairs service center. Either party can cancel it early."
   },
   {
    "id": "e-minfin-used5",
@@ -576,7 +581,9 @@
    "u": "https://minfin.com.ua/ua/2026/11/24/186305013/",
    "t": "У жовтні ввезли 7,4 тис. вживаних авто, молодших за 5 років",
    "x": "Це близько третини всіх ввезених вживаних легковиків, хоча за перші дев’ять місяців року частка була близько 26%. Серед «молодих» авто лідирують електромобілі (близько 3 тис.), бензинових близько 2,8 тис. Найпопулярніші Tesla Model Y і Model 3: разом 956 реєстрацій.",
-   "ed": 1
+   "ed": 1,
+   "te": "In October, 7,400 used cars less than 5 years old were imported",
+   "xe": "This is about one-third of all imported used cars, although in the first nine months of the year, the share was about 26%. Among the \"young\" cars, electric vehicles lead the way (about 3 thousand), with gasoline-powered cars accounting for about 2.8 thousand. The most popular are the Tesla Model Y and Model 3: 956 registrations in total."
   },
   {
    "id": "n452fe6ed76",
