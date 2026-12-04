@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-04T08:20:24Z",
+ "updated": "2026-12-04T09:24:09Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n32988f48c6",
+   "d": "2026-12-04",
+   "tm": "10:58",
+   "t": "Mahle розробила безконтактну зарядку для електромобілів: як працює",
+   "x": "Компанія Mahle, один із найбільших у світі виробників автомобільних компонентів, представила систему безконтактної зарядки для електромобілів під назвою “Park & ​​Charge”.",
+   "s": "Autogeek",
+   "u": "https://autogeek.com.ua/mahle-rozrobyla-bezkontaktnu-zaryadku-dlya-elektromobiliv-yak-praczyuye/",
+   "k": "ev"
+  },
+  {
+   "id": "n97fb7a5025",
+   "d": "2026-12-04",
+   "tm": "10:30",
+   "t": "Міненерго з 2027 року планує змінити правила формування запасів пального",
+   "x": "Міністерство енергетики України пропонує з початку 2027 року перезапустити систему формування мінімальних запасів нафти й нафтопродуктів (МЗНН), повернувшись до початкового нормативу їх створення на рівні 3%.",
+   "s": "Finance.ua",
+   "u": "https://news.finance.ua/ua/minenerho-z-2027-roku-planuye-zminyty-pravyla-formuvannya-zapasiv-pal-noho",
+   "k": "fuel"
+  },
   {
    "id": "n81e7ef7658",
    "d": "2026-12-04",
@@ -13,18 +33,6 @@
    "k": "ev",
    "te": "Charging electric vehicles has become more expensive: how much does 100 km of driving cost?",
    "xe": "In November 2026, the cost of public charging for electric vehicles increased in Ukraine."
-  },
-  {
-   "id": "n15719ca9b0",
-   "d": "2026-12-04",
-   "tm": "07:07",
-   "t": "Пальне під питанням: чим майже пів року заправляли машини на нелегальній АЗС",
-   "x": "У Полтавській області прикрили підпільну заправку, де місцевий житель майже пів року торгував пальним сумнівної якості без жодних ліцензій.",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/auto/palne_pid_pytanniam_chym_maizhe_piv_roku_zapravlialy_mashyny_na_nelehalnii_azs_n78356",
-   "k": "fuel",
-   "te": "Fuel in question: what cars were being filled up with at an illegal gas station for almost half a year",
-   "xe": "In Poltava region, an illegal gas station was shut down, where a local resident had been selling fuel of dubious quality without any licenses for almost six months."
   },
   {
    "id": "n89f9324c18",
