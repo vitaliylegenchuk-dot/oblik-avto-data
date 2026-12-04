@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-04T05:24:14Z",
+ "updated": "2026-12-04T08:20:24Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n81e7ef7658",
+   "d": "2026-12-04",
+   "tm": "08:03",
+   "t": "Заряджання електромобілів подорожчало: скільки коштують 100 км пробігу",
+   "x": "У листопаді 2026 року в Україні зросла вартість публічного заряджання електромобілів.",
+   "s": "Finance.ua",
+   "u": "https://news.finance.ua/ua/zaryadzhannya-elektromobiliv-podorozhchalo-skil-ky-koshtuyut-100-km-probihu",
+   "k": "ev",
+   "te": "Charging electric vehicles has become more expensive: how much does 100 km of driving cost?",
+   "xe": "In November 2026, the cost of public charging for electric vehicles increased in Ukraine."
+  },
   {
    "id": "n15719ca9b0",
    "d": "2026-12-04",
@@ -10,7 +22,9 @@
    "x": "У Полтавській області прикрили підпільну заправку, де місцевий житель майже пів року торгував пальним сумнівної якості без жодних ліцензій.",
    "s": "24 Канал",
    "u": "https://24tv.ua/auto/palne_pid_pytanniam_chym_maizhe_piv_roku_zapravlialy_mashyny_na_nelehalnii_azs_n78356",
-   "k": "fuel"
+   "k": "fuel",
+   "te": "Fuel in question: what cars were being filled up with at an illegal gas station for almost half a year",
+   "xe": "In Poltava region, an illegal gas station was shut down, where a local resident had been selling fuel of dubious quality without any licenses for almost six months."
   },
   {
    "id": "n89f9324c18",
@@ -432,7 +446,8 @@
    "t": "Штрафи за «прямотік» і нові пороги швидкості: законопроєкт готують до другого читання",
    "x": "Комітет Ради підтримав законопроєкт № 15358. За гучний вихлоп пропонують 1 700 грн (3 400 грн під час воєнного стану), за повторне порушення до 5 100 грн і позбавлення прав на строк від 3 до 6 місяців. Перевищення швидкості: на 20 км/год 680 грн, на 40 км/год 2 040 грн, на 60 км/год 2 720 грн, на 80 км/год 3 400 грн, на 100 км/год 4 080 грн. Це ще не закон: потрібні голосування й підпис.",
    "ed": 1,
-   "te": "Fines for \"tailgating\" and new speed limits: the bill is being prepared for the second reading"
+   "te": "Fines for \"tailgating\" and new speed limits: the bill is being prepared for the second reading",
+   "xe": "The Parliamentary Committee supported Draft Law No. 15358. A fine of UAH 1,700 (UAH 3,400 during martial law) is proposed for loud exhaust, and for a repeat offense, a fine of up to UAH 5,100 and disqualification from driving for a period of 3 to 6 months. Speeding: 20 km/h over the limit – UAH 680, 40 km/h over the limit – UAH 2,040, 60 km/h over the limit – UAH 2,720, 80 km/h over the limit – UAH 3,400, 100 km/h over the limit – UAH 4,080. This is not yet a law: it requires a vote and a signature."
   },
   {
    "id": "n07929d7060",
@@ -442,7 +457,9 @@
    "x": "Запах сигарет може залишатися в машині навіть після провітрювання. Запах тютюну в автомобілі швидко вбирається в тканину, килимове покриття та інші матеріали.",
    "s": "РБК-Україна",
    "u": "https://styler.rbc.ua/rus/useful/k-vivesti-zapah-sigaret-iz-salonu-avtomobilya-1795707562.html",
-   "k": "auto"
+   "k": "auto",
+   "te": "How to remove the smell of cigarettes from the car interior at home: practical tips for drivers",
+   "xe": "The smell of cigarettes can linger in the car even after airing it out. The smell of tobacco in the car is quickly absorbed by fabric, carpeting, and other materials."
   },
   {
    "id": "nb5a35cbf91",
@@ -452,7 +469,8 @@
    "x": "Компанія Hedley Studios завершила виробництво перших 25 екземплярів Bentley Blower Jnr. Ці електричні міні-автомобілі, зібрані вручну, вже прямують до своїх власників.",
    "s": "Autogeek",
    "u": "https://autogeek.com.ua/tyrazh-menshe-sotni-bentley-blower-1929-roku-peretvoryly-na-elektromobil/",
-   "k": "ev"
+   "k": "ev",
+   "te": "A limited edition of less than a hundred: The 1929 Bentley Blower has been converted into an electric car"
   },
   {
    "id": "n35d66686a7",
