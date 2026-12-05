@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-03",
-  "checked": "2026-12-04",
+  "updated": "2026-12-04",
+  "checked": "2026-12-05",
   "currency": "UAH",
   "unit": "л",
-  "source": "Середні ціни по Україні, minfin.com.ua (за даними Укрінформу)",
-  "source_url": "https://www.ukrinform.ua/rubric-economy/4191337-benzin-i-dizel-se-trohi-podesevsali-aki-cini-na-azs-3-grudna.html",
+  "source": "Середні ціни по Україні, minfin.com.ua (Консалтингова група А-95)",
+  "source_url": "https://index.minfin.com.ua/ua/markets/fuel/",
   "prices": {
-    "a95p": 84.26,
-    "a95": 80.19,
+    "a95p": 83.74,
+    "a95": 80.18,
     "a92": 77.47,
-    "dp": 94.16,
-    "gas": 60.34,
+    "dp": 93.77,
+    "gas": 60.22,
     "a100": 92.96
   },
   "names": {
@@ -1335,12 +1335,21 @@
       "a92": 77.47,
       "dp": 94.16,
       "gas": 60.34
+    },
+    {
+      "date": "2026-12-04",
+      "a100": 92.96,
+      "a95p": 83.74,
+      "a95": 80.18,
+      "a92": 77.47,
+      "dp": 93.77,
+      "gas": 60.22
     }
   ],
   "a100": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "source": "Середня по мережах UPG, ОККО, WOG, SOCAR, KLO (Главком); Мінфін середню ціну А-100 не рахує",
-    "source_url": "https://glavcom.ua/economics/personal-money/tsini-na-palne-4-hrudnja-2026-roku-skilki-koshtujut-benzin-dizel-ta-haz-na-azs-1159894.html"
+    "source_url": "https://glavcom.ua/economics/personal-money/tsini-na-palne-5-hrudnja-skilki-koshtuje-haz-benzin-ta-dizel--1160151.html"
   },
   "history_note": "Середні ціни Мінфіну (Консалтингова група А-95): до 14.09.2026 — один запис на тиждень і перший день місяця, далі — щодня (робочі дні)."
 }
