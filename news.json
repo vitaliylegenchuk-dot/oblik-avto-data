@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-05T14:32:13Z",
+ "updated": "2026-12-05T17:24:17Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n85e8721e6d",
+   "d": "2026-12-05",
+   "tm": "18:42",
+   "t": "Чому взимку падає тиск у шинах і коли потрібно підкачувати колеса: практичні поради для водіїв",
+   "x": "Після нічного морозу на панелі може загорітися індикатор тиску в шинах, однак не завжди це означає прокол. З настанням морозів водії можуть помітити, що тиск у шинах знизився, хоча напередодні з колесами все було гаразд.",
+   "s": "РБК-Україна",
+   "u": "https://styler.rbc.ua/rus/useful/chomu-vzimku-padae-tisk-shinah-i-koli-potribno-1796485007.html",
+   "k": "auto",
+   "te": "Why tire pressure drops in winter and when to inflate the tires: practical tips for drivers",
+   "xe": "After a night of frost, the tire pressure indicator may light up on the dashboard, but this does not always mean a puncture. With the onset of frost, drivers may notice that the tire pressure has dropped, although the day before everything was fine with the tires."
+  },
   {
    "id": "n1e388bf1ef",
    "d": "2026-12-05",
@@ -10,7 +22,9 @@
    "x": "Дорожній знак із чорною діагональною смугою скасовує лише п'ять конкретних обмежень, зокрема заборону обгону та обмеження швидкості.",
    "s": "УНІАН",
    "u": "https://www.unian.ua/curiosities/cey-dorozhniy-znak-zavzhdi-plutaye-ukrajinciv-za-kordonom-u-chomu-pastka-13581558.html",
-   "k": "road"
+   "k": "road",
+   "te": "This road sign always confuses Ukrainians abroad: what is the \"trap\"?",
+   "xe": "A road sign with a black diagonal stripe cancels only five specific restrictions, including the prohibition of overtaking and speed limits."
   },
   {
    "id": "n25d277a177",
