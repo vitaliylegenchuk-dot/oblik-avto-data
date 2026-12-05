@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-05T09:23:55Z",
+ "updated": "2026-12-05T13:23:32Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n25d277a177",
+   "d": "2026-12-05",
+   "tm": "15:02",
+   "t": "На Буковині цьогоріч понад п'ять тисяч нових водіїв: скільки загалом людей склали іспити з першої спроби",
+   "x": "У сервісних центрах МВС Чернівецької області розповіли, скільки теоретичних та практичних іспитів прийняли та скільки водіїв склали їх успішно з першої спроби",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/chernivtsi/1460794-na-bukovini-cogoric-ponad-pat-tisac-novih-vodiiv-skilki-zagalom-ludej-sklali-ispiti-z-persoi-sprobi/",
+   "k": "docs",
+   "te": "This year, there are over five thousand new drivers in Bukovyna: how many people passed the exams on their first attempt in total",
+   "xe": "The Service Centers of the Ministry of Internal Affairs of Chernivtsi Oblast reported how many theoretical and practical exams were administered and how many drivers passed them successfully on their first attempt."
+  },
+  {
+   "id": "nd64513b278",
+   "d": "2026-12-05",
+   "tm": "09:47",
+   "t": "Все залежить від протектора: чи штрафують водіїв на Буковині за використання літніх шин взимку",
+   "x": "У патрульній поліції Буковини пояснили, чи можуть оштрафувати водіїв за використання літніх шин узимку, які вимоги до технічного стану шин передбачені ПДР та як підготувати автомобіль до зими",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/chernivtsi/1460765-vse-zalezit-vid-protektora-ci-strafuut-vodiiv-na-bukovini-za-vikoristanna-litnih-sin-vzimku/",
+   "k": "law",
+   "te": "It all depends on the tread: whether drivers in Bukovyna are fined for using summer tires in winter",
+   "xe": "The Bukovyna Patrol Police explained whether drivers can be fined for using summer tires in winter, what requirements for the technical condition of tires are stipulated by the Traffic Regulations, and how to prepare a car for winter."
+  },
   {
    "id": "n598beb7899",
    "d": "2026-12-05",
