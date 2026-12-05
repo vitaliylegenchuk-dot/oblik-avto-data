@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-04T18:10:23Z",
+ "updated": "2026-12-05T05:24:27Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n598beb7899",
+   "d": "2026-12-05",
+   "tm": "07:03",
+   "t": "Світовий ринок дизелю у другому кварталі 2027 року перейде від профіциту до дефіциту: прогнози",
+   "x": "Світовий ринок дизельного пального у другому кварталі 2027 року перейде від невеликого профіциту до дефіциту.",
+   "s": "Finance.ua",
+   "u": "https://news.finance.ua/ua/svitovyy-rynok-dyzelyu-u-druhomu-kvartali-2027-roku-pereyde-vid-proficytu-do-deficytu-prohnozy",
+   "k": "fuel",
+   "te": "The global diesel market will shift from surplus to deficit in the second quarter of 2027: forecasts",
+   "xe": "The global diesel fuel market will shift from a slight surplus to a deficit in the second quarter of 2027."
+  },
+  {
+   "id": "n31db1fee65",
+   "d": "2026-12-04",
+   "tm": "22:19",
+   "t": "Дорожній знак з людиною, яка тримає прапор: про що він попереджає водіїв",
+   "x": "Цей знак є попереджувальним.",
+   "s": "УНІАН",
+   "u": "https://www.unian.ua/curiosities/dorozhniy-znak-z-lyudinoyu-ta-praporom-shcho-vin-naspravdi-oznachaye-13580871.html",
+   "k": "road",
+   "te": "A road sign with a person holding a flag: what it warns drivers about",
+   "xe": "This sign is a warning."
+  },
   {
    "id": "n2d45b881ca",
    "d": "2026-12-04",
@@ -13,18 +37,6 @@
    "k": "auto",
    "te": "Can you stay in the car during a police check: What are the drivers' rights?",
    "xe": "There are no necessary grounds for forcing a person to exit the vehicle, as stipulated by the Law of Ukraine \"On the National Police.\" Drivers should keep this in mind to protect their rights. Full text of the news"
-  },
-  {
-   "id": "n838ffea64c",
-   "d": "2026-12-04",
-   "tm": "17:45",
-   "t": "Приніс фальшивку прямо в МВС: на Хмельниччині водій поплатився за \"липові\" права",
-   "x": "У Хмельницькому 38-річний чоловік спробував обміняти підроблене водійське посвідчення на нове, але одразу попався під час перевірки.",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/auto/prynis_falshyvku_priamo_v_mvs_na_khmelnychchyni_vodii_poplatyvsia_za_lypovi_prava_n78395",
-   "k": "auto",
-   "te": "He brought a fake directly to the Ministry of Internal Affairs: in Khmelnytskyi region, a driver paid the price for a \"bogus\" driver's license",
-   "xe": "In Khmelnytskyi, a 38-year-old man tried to exchange a counterfeit driver's license for a new one but was immediately caught during the verification process."
   },
   {
    "id": "nf6d8435fa4",
@@ -593,7 +605,9 @@
    "x": "Компанія Mercedes-Benz отримала німецьку сертифікацію для своєї системи MB.Drive Assist Pro, розробленої спільно з Nvidia, що відкриває шлях до її впровадження в усьому ЄС на початку 2027 року.",
    "s": "Укравтопром",
    "u": "https://ukrautoprom.com.ua/mercedes-vyperedzhaye-tesla-u-gonczi-za-uspihom-u-sferi-avtonomnogo-vodinnya-v-yevropi",
-   "k": "auto"
+   "k": "auto",
+   "te": "Mercedes is ahead of Tesla in the race for success in autonomous driving in Europe",
+   "xe": "Mercedes-Benz has received German certification for its MB.Drive Assist Pro system, developed in collaboration with Nvidia, paving the way for its rollout across the EU in early 2027."
   },
   {
    "id": "e-minfin-ev",
@@ -604,7 +618,9 @@
    "u": "https://minfin.com.ua/ua/2026/11/16/185687392/",
    "t": "Ринок електромобілів у жовтні скоротився на 52% за рік",
    "x": "За місяць зареєстрували 5 033 електромобілі. Понад 91% легкових були вживаними, а нових купили на 82% менше, ніж у жовтні 2025-го. Серед нових лідирує BYD Sea Lion 06, серед вживаних Tesla Model Y (603), Nissan Leaf (524) і Tesla Model 3 (491).",
-   "ed": 1
+   "ed": 1,
+   "te": "The electric vehicle market shrank by 52% year-on-year in October",
+   "xe": "Over the month, 5,033 electric vehicles were registered. Over 91% of passenger cars were used, and 82% fewer new ones were purchased compared to October 2025. Among new cars, the BYD Sea Lion 06 leads, while among used cars, the Tesla Model Y (603), Nissan Leaf (524), and Tesla Model 3 (491) are the most popular."
   },
   {
    "id": "e-infocar-new",
@@ -615,7 +631,9 @@
    "u": "https://news.infocar.ua/prodazhi_novykh_avtomobiliv_v_ukrayini_skorotylysya_na_37_vidsotkiv_u_zhovtni_193613.html",
    "t": "Продажі нових авто в жовтні: мінус 37% за рік",
    "x": "Українці купили близько 4,9 тис. нових легковиків, майже стільки ж, як у вересні. Найпопулярніші марки: Toyota (693), Skoda (569) і Volkswagen (470).",
-   "ed": 1
+   "ed": 1,
+   "te": "Sales of new cars in October: down 37% year-on-year",
+   "xe": "Ukrainians bought about 4,900 new cars, almost as many as in September. The most popular brands: Toyota (693), Skoda (569) and Volkswagen (470)."
   },
   {
    "id": "e-med-adapt",
@@ -626,7 +644,8 @@
    "u": "https://medplatforma.com.ua/news/130394-1-lystopada-2026-roku-nabraly-chynnosti-zminy-u-medogliadakh-dlia-vodiiv",
    "t": "З 1 листопада на медогляді водія визначають, чи потрібне пристосоване авто",
    "x": "Лікар тепер оцінює, чи потребує людина адаптованого керування, і зазначає це в медичній довідці. Яке саме обладнання потрібне (ручне керування чи інші пристрої), визначають фахівці сервісних центрів МВС.",
-   "ed": 1
+   "ed": 1,
+   "te": "Starting from November 1, during the driver's medical examination, it is determined whether an adapted vehicle is needed."
   },
   {
    "id": "e-dengi-debt",
