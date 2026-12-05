@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T05:24:27Z",
+ "updated": "2026-12-05T09:23:55Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
   {
@@ -645,7 +645,8 @@
    "t": "З 1 листопада на медогляді водія визначають, чи потрібне пристосоване авто",
    "x": "Лікар тепер оцінює, чи потребує людина адаптованого керування, і зазначає це в медичній довідці. Яке саме обладнання потрібне (ручне керування чи інші пристрої), визначають фахівці сервісних центрів МВС.",
    "ed": 1,
-   "te": "Starting from November 1, during the driver's medical examination, it is determined whether an adapted vehicle is needed."
+   "te": "Starting from November 1, during the driver's medical examination, it is determined whether an adapted vehicle is needed.",
+   "xe": "The doctor now assesses whether a person needs adapted driving controls and notes this in the medical certificate. The specific equipment required (manual controls or other devices) is determined by specialists at the Ministry of Internal Affairs service centers."
   },
   {
    "id": "e-dengi-debt",
@@ -656,7 +657,9 @@
    "u": "https://dengi.ua/ua/amp-page/suspilstvo/9763289-miljoni-borgiv-za-porushennya-pdr-skilki-shtrafiv-nakopichili-ukrayintsi",
    "t": "Понад 2 млн проваджень через несплачені штрафи ПДР",
    "x": "За даними Opendatabot, у Єдиному реєстрі боржників понад 2,02 млн виконавчих проваджень через штрафи за порушення ПДР, з них майже 396 тис. відкрили цього року. Перевірити, чи немає несплачених штрафів, можна в Дії.",
-   "ed": 1
+   "ed": 1,
+   "te": "Over 2 million proceedings due to unpaid traffic fines",
+   "xe": "According to Opendatabot, the Unified Register of Debtors contains over 2.02 million enforcement proceedings related to fines for traffic violations, with nearly 396,000 of them initiated this year. You can check for unpaid fines in Diia."
   }
  ]
 }
