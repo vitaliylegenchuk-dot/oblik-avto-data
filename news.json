@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T09:23:59Z",
+ "updated": "2026-12-06T13:23:37Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
   {
@@ -10,7 +10,9 @@
    "x": "Після придбання транспортного засобу новому власнику необхідно вчасно владнати всі формальності з документами. Причому відкладати звернення до сервісного центру на наступний рік - не варто.",
    "s": "РБК-Україна",
    "u": "https://www.rbc.ua/rus/news/kupili-avto-gsts-mvs-poyasnili-vodiyam-shcho-1796200754.html",
-   "k": "docs"
+   "k": "docs",
+   "te": "Bought a car? The Main Service Center of the Ministry of Internal Affairs explained to drivers what is important to do before the end of the year.",
+   "xe": "After purchasing a vehicle, the new owner must complete all document formalities in a timely manner. Moreover, it is not advisable to postpone visiting the service center until the next year."
   },
   {
    "id": "nbca1f57f24",
