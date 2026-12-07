@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-07T09:24:05Z",
+ "updated": "2026-12-07T13:23:41Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n46238c2f3f",
+   "d": "2026-12-07",
+   "tm": "14:03",
+   "t": "За рік ринок електромобілів в Україні скоротився більше ніж утричі",
+   "x": "Електромобілі становили 10,3% усіх придбаних у листопаді 2026 року нових авто, а найпопулярнішими на ринку були автомобілі з традиційними двигунами - 57,7%.",
+   "s": "Укрінформ",
+   "u": "https://www.ukrinform.ua/rubric-economy/4192588-za-rik-rinok-elektromobiliv-v-ukraini-skorotivsa-bilse-niz-utrici.html",
+   "k": "ev",
+   "te": "Over the year, the electric vehicle market in Ukraine has shrunk by more than three times",
+   "xe": "Electric vehicles accounted for 10.3% of all new cars purchased in November 2023, while cars with traditional engines were the most popular on the market, at 57.7%."
+  },
+  {
+   "id": "n99e4cda920",
+   "d": "2026-12-07",
+   "tm": "12:14",
+   "t": "Не купуйте дешевий дизель у морози: експерт пояснив, чим це загрожує",
+   "x": "Під виглядом зимового дизеля водіям можуть продавати літні залишки пального. Чим це загрожує автомобілям у морози та як не потрапити в пастку?",
+   "s": "ТСН",
+   "u": "https://tsn.ua/ukrayina/ne-kupuyte-deshevyy-dyzel-u-morozy-ekspert-poiasnyv-chym-tse-zahrozuye-3237063.html",
+   "k": "fuel",
+   "te": "Don't buy cheap diesel fuel in freezing weather: an expert explains the risks involved",
+   "xe": "Under the guise of winter diesel, drivers may be sold summer fuel leftovers. What danger does this pose to cars in freezing weather, and how can you avoid falling into this trap?"
+  },
   {
    "id": "nfb838f7840",
    "d": "2026-12-07",
