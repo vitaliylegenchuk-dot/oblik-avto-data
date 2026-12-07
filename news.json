@@ -1,16 +1,42 @@
 {
- "updated": "2026-12-06T23:28:33Z",
+ "updated": "2026-12-07T09:24:05Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
   {
-   "id": "n88d53bc3c3",
+   "id": "nfb838f7840",
    "d": "2026-12-07",
-   "tm": "00:08",
-   "t": "Дорожній знак з білим ромбом на чорному тлі та стрілкою: що він означає",
-   "x": "Цей знак вказує на смугу, якою можуть рухатися лише певні учасники дорожнього руху.",
+   "tm": "10:47",
+   "t": "На NV запустили сервіс онлайн-оформлення автоцивілки зі знижками до 20%",
+   "x": "Проєкт реалізували у партнерстві з Finance.ua, фінансовим порталом, який має багаторічний досвід роботи на страховому ринку.",
+   "s": "NV Авто",
+   "u": "https://nv.ua/ukr/auto/news/avtocivilka-onlayn-na-nv-znizhki-do-20-ta-vibir-strahovih-kompaniy-50665760.html",
+   "k": "docs",
+   "te": "NV has launched an online service for purchasing motor third-party liability insurance with discounts of up to 20%",
+   "xe": "The project was implemented in partnership with Finance.ua, a financial portal with many years of experience in the insurance market."
+  },
+  {
+   "id": "n4f9b96d12b",
+   "d": "2026-12-07",
+   "tm": "09:45",
+   "t": "Ринок нових авто в Україні переживає спад: що каже статистика",
+   "x": "За минулий місяць українці придбали 4836 нових легкових авто. Як повідомляє “Укравтопром”, цей показник виявився на 41% меншим порівняно з аналогічним періодом минулого року. Відносно жовтня продажі скоротилися на 1%.",
+   "s": "Autogeek",
+   "u": "https://autogeek.com.ua/rynok-novyh-avto-v-ukrayini-perezhyvaye-spad-shho-kazhe-statystyka/",
+   "k": "market",
+   "te": "The new car market in Ukraine is experiencing a downturn: what the statistics say",
+   "xe": "Over the past month, Ukrainians purchased 4,836 new passenger cars. According to Ukravtoprom, this figure was 41% lower than in the same period last year. Compared to October, sales decreased by 1%."
+  },
+  {
+   "id": "nf32bfcc265",
+   "d": "2026-12-07",
+   "tm": "09:22",
+   "t": "Ці два дорожні знаки з літерою \"Е\" мало хто може розрізнити: що вони означають",
+   "x": "Багато водіїв можуть їх сплутати через схожий зовнішній вигляд, однак кожен із них має своє конкретне значення.",
    "s": "УНІАН",
-   "u": "https://www.unian.ua/curiosities/znak-z-bilim-rombom-na-chornomu-tli-na-shcho-vin-vkazuye-vodiyam-13582755.html",
-   "k": "road"
+   "u": "https://www.unian.ua/curiosities/dorozhni-znaki-z-literoyu-e-u-koli-shcho-voni-oznachayut-i-chim-vidriznyayutsya-13582947.html",
+   "k": "road",
+   "te": "Few people can distinguish between these two road signs with the letter \"E\": what do they mean?",
+   "xe": "Many drivers may confuse them due to their similar appearance, but each of them has its own specific meaning."
   },
   {
    "id": "n062c300fd6",
