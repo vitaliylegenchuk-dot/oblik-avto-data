@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-08T13:23:49Z",
+ "updated": "2026-12-08T17:24:02Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "nd8b79a3fd9",
+   "d": "2026-12-08",
+   "tm": "19:16",
+   "t": "Штрафів до 34 тисяч за гучні авто і мотоцикли не буде: Рада провалила законопроєкт",
+   "x": "Верховна Рада не підтримала законопроєкт про штрафи за експлуатацію автомобілів і мотоциклів із перевищенням допустимого рівня шуму.",
+   "s": "РБК-Україна",
+   "u": "https://www.rbc.ua/rus/news/shtrafiv-34-tisyach-guchni-avto-i-mototsikli-1796750185.html",
+   "k": "law",
+   "te": "No fines of up to 34 thousand for loud cars and motorcycles: The Verkhovna Rada rejected the bill",
+   "xe": "The Verkhovna Rada did not support the draft law on fines for operating cars and motorcycles that exceed the permissible noise level."
+  },
+  {
+   "id": "n6767e053b6",
+   "d": "2026-12-08",
+   "tm": "18:09",
+   "t": "Рада провалила збільшення штрафів за перевищення швидкості та їзду на «шумних» автівках",
+   "x": "Верховна Рада провалила законопроєкт, який передбачає підвищення штрафів за перевищення швидкості та керування автомобілями з перевищенням допустимого рівня шуму.",
+   "s": "Укрінформ",
+   "u": "https://www.ukrinform.ua/rubric-society/4193114-rada-provalila-pidvisenna-strafiv-za-perevisenna-svidkosti-ta-izdu-na-sumnih-avtivkah.html",
+   "k": "law",
+   "te": "The Verkhovna Rada failed to increase fines for speeding and driving \"noisy\" cars",
+   "xe": "The Verkhovna Rada failed to pass a bill that would increase fines for speeding and driving vehicles that exceed the permissible noise level."
+  },
   {
    "id": "n3adddf5500",
    "d": "2026-12-08",
@@ -37,30 +61,6 @@
    "k": "fuel",
    "te": "Autogas prices are plummeting: how much does it cost to fill up in Ukraine?",
    "xe": "The lowest price for autogas was recorded in the \"BRSM-Nafta\" network in Odesa, at UAH 57.49/l."
-  },
-  {
-   "id": "n8597bd8c9f",
-   "d": "2026-12-08",
-   "tm": "09:56",
-   "t": "Електромобіль у вогні: Mercedes-Benz здивував новим патентом",
-   "x": "Компанія Mercedes-Benz намагається зробити свої спортивні електромобілі максимально схожими на бензинові у плані відчуттів від їзди та зовнішніх ефектів.",
-   "s": "Autogeek",
-   "u": "https://autogeek.com.ua/elektromobil-u-vogni-mercedes-benz-zdyvuvav-novym-patentom/",
-   "k": "ev",
-   "te": "Electric car on fire: Mercedes-Benz surprises with a new patent",
-   "xe": "Mercedes-Benz strives to make its electric sports cars as similar as possible to gasoline-powered ones in terms of driving experience and external effects."
-  },
-  {
-   "id": "nb1d9be983d",
-   "d": "2026-12-08",
-   "tm": "06:03",
-   "t": "Автомобілі, будинок і бізнес: що відомо про статки Олександра Усика",
-   "x": "Український боксер Олександр Усик відомий не лише спортивними досягненнями, а й підприємницькою діяльністю.",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/oleksandr-usik-statki-shho-vidomo-pro-biznes-budinok-boksera_n3221767",
-   "k": "auto",
-   "te": "Cars, house, and business: what is known about Oleksandr Usyk's wealth",
-   "xe": "Ukrainian boxer Oleksandr Usyk is known not only for his sporting achievements but also for his entrepreneurial activities."
   },
   {
    "id": "n754b12cc00",
