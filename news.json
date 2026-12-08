@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-07T13:23:41Z",
+ "updated": "2026-12-08T05:24:23Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "nb1d9be983d",
+   "d": "2026-12-08",
+   "tm": "06:03",
+   "t": "Автомобілі, будинок і бізнес: що відомо про статки Олександра Усика",
+   "x": "Український боксер Олександр Усик відомий не лише спортивними досягненнями, а й підприємницькою діяльністю.",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/oleksandr-usik-statki-shho-vidomo-pro-biznes-budinok-boksera_n3221767",
+   "k": "auto",
+   "te": "Cars, house, and business: what is known about Oleksandr Usyk's wealth",
+   "xe": "Ukrainian boxer Oleksandr Usyk is known not only for his sporting achievements but also for his entrepreneurial activities."
+  },
+  {
+   "id": "n754b12cc00",
+   "d": "2026-12-07",
+   "tm": "23:15",
+   "t": "UPG та GO TO-U розбудовують мережу надшвидких зарядних станцій: перша на 400 кВт вже працює",
+   "x": "Одна з найбільших мереж АЗК України розвиватиме власну зарядну інфраструктуру для електромобілів у партнерстві з GO TO-U. Перша станція потужністю 400 кВт вже запрацювала на трасі Київ, Чоп. Повний текст новини",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/auto/upg_ta_go_to_u_rozbudovuiut_merezhu_nadshvydkykh_zariadnykh_stantsii_persha_na_400_kvt_vzhe_pratsiuie_n78459",
+   "k": "ev",
+   "te": "UPG and GO TO-U are building a network of ultra-fast charging stations: the first one, with a capacity of 400 kW, is already operational",
+   "xe": "One of Ukraine's largest gas station networks will develop its own charging infrastructure for electric vehicles in partnership with GO TO-U. The first station with a capacity of 400 kW has already started operating on the Kyiv–Chop highway. Full text of the news item"
+  },
   {
    "id": "n46238c2f3f",
    "d": "2026-12-07",
@@ -25,18 +49,6 @@
    "k": "fuel",
    "te": "Don't buy cheap diesel fuel in freezing weather: an expert explains the risks involved",
    "xe": "Under the guise of winter diesel, drivers may be sold summer fuel leftovers. What danger does this pose to cars in freezing weather, and how can you avoid falling into this trap?"
-  },
-  {
-   "id": "nfb838f7840",
-   "d": "2026-12-07",
-   "tm": "10:47",
-   "t": "На NV запустили сервіс онлайн-оформлення автоцивілки зі знижками до 20%",
-   "x": "Проєкт реалізували у партнерстві з Finance.ua, фінансовим порталом, який має багаторічний досвід роботи на страховому ринку.",
-   "s": "NV Авто",
-   "u": "https://nv.ua/ukr/auto/news/avtocivilka-onlayn-na-nv-znizhki-do-20-ta-vibir-strahovih-kompaniy-50665760.html",
-   "k": "docs",
-   "te": "NV has launched an online service for purchasing motor third-party liability insurance with discounts of up to 20%",
-   "xe": "The project was implemented in partnership with Finance.ua, a financial portal with many years of experience in the insurance market."
   },
   {
    "id": "n4f9b96d12b",
