@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-08T17:24:02Z",
+ "updated": "2026-12-08T21:28:11Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n8083ea0498",
+   "d": "2026-12-08",
+   "tm": "20:42",
+   "t": "Грудка снігу на даху автомобіля: чи є в Україні за це штраф і коли водій порушує ПДР",
+   "x": "Зимова \"шапка\" на машині здається нешкідливою, але під час руху вона може нашкодити іншим учасникам дорожнього руху. Після снігопаду деякі водії очищають лише лобове скло та дзеркала, залишаючи сніг на даху.",
+   "s": "РБК-Україна",
+   "u": "https://styler.rbc.ua/rus/useful/grudka-snigu-dahu-avtomobilya-chi-e-ukrayini-1796752054.html",
+   "k": "law",
+   "te": "A lump of snow on the car roof: Is there a fine for this in Ukraine, and when does the driver violate traffic rules?",
+   "xe": "A winter \"cap\" on a car seems harmless, but while driving, it can harm other road users. After a snowfall, some drivers only clear the windshield and mirrors, leaving the snow on the roof."
+  },
   {
    "id": "nd8b79a3fd9",
    "d": "2026-12-08",
@@ -37,18 +49,6 @@
    "k": "law",
    "te": "Ukraine to change car customs clearance rules: what the new Customs Code entails",
    "xe": "Customs officers will have to substantiate their claims regarding the declared value of a car in more detail, and importers will have more opportunities to defend the price at which they purchased the car abroad. Full text of the news"
-  },
-  {
-   "id": "n4f711a3c5d",
-   "d": "2026-12-08",
-   "tm": "11:47",
-   "t": "Renault проти Tesla. Топ-20 найбільш популярних моделей нових автівок в Україні, і чим він відрізняється від європейського рейтингу",
-   "x": "NV дізнався, які саме нові машини користуються найбільшою популярністю серед співвітчизників, та чи є серед них щось, окрім кросоверів.",
-   "s": "NV Авто",
-   "u": "https://nv.ua/ukr/auto/news/renault-duster-proti-tesla-model-y-yaki-novi-avto-naychastishe-kupuyut-v-ukrajini-ta-yevropi-50666112.html",
-   "k": "auto",
-   "te": "Renault vs. Tesla. The top 20 most popular models of new cars in Ukraine, and how it differs from the European ranking",
-   "xe": "NV found out which new cars are the most popular among Ukrainians, and whether there is anything among them other than crossovers."
   },
   {
    "id": "ncfc769488d",
