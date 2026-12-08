@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-08T05:24:23Z",
+ "updated": "2026-12-08T09:23:42Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "ncfc769488d",
+   "d": "2026-12-08",
+   "tm": "10:34",
+   "t": "Ціни на автогаз летять вниз: скільки коштує заправитися в Україні",
+   "x": "Найнижчу ціну на автогаз зафіксовано в мережі \"БРСМ-Нафта\" в Одесі, 57,49 грн/л.",
+   "s": "УНІАН",
+   "u": "https://www.unian.ua/economics/energetics/dizel-benzin-ta-avtogaz-deshevshayut-na-ochah-skilki-koshtuye-1-l-dizelnogo-paliva-v-ukrajini-13584174.html",
+   "k": "fuel",
+   "te": "Autogas prices are plummeting: how much does it cost to fill up in Ukraine?",
+   "xe": "The lowest price for autogas was recorded in the \"BRSM-Nafta\" network in Odesa, at UAH 57.49/l."
+  },
+  {
+   "id": "n8597bd8c9f",
+   "d": "2026-12-08",
+   "tm": "09:56",
+   "t": "Електромобіль у вогні: Mercedes-Benz здивував новим патентом",
+   "x": "Компанія Mercedes-Benz намагається зробити свої спортивні електромобілі максимально схожими на бензинові у плані відчуттів від їзди та зовнішніх ефектів.",
+   "s": "Autogeek",
+   "u": "https://autogeek.com.ua/elektromobil-u-vogni-mercedes-benz-zdyvuvav-novym-patentom/",
+   "k": "ev",
+   "te": "Electric car on fire: Mercedes-Benz surprises with a new patent",
+   "xe": "Mercedes-Benz strives to make its electric sports cars as similar as possible to gasoline-powered ones in terms of driving experience and external effects."
+  },
   {
    "id": "nb1d9be983d",
    "d": "2026-12-08",
