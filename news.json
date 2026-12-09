@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-09T13:24:16Z",
+ "updated": "2026-12-09T17:23:40Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n0f9fcd47ca",
+   "d": "2026-12-09",
+   "tm": "18:00",
+   "t": "Як працює онлайн-обмін посвідчення водія і скільки це коштує",
+   "x": "Від початку року майже 20 тисяч українських водіїв успішно обміняли або відновили свої посвідчення через інтернет.",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/auto/yak_pratsiuie_onlain_obmin_posvidchennia_vodiia_i_skilky_tse_koshtuie_n78538",
+   "k": "docs",
+   "te": "How does the online driver's license exchange work and how much does it cost?",
+   "xe": "Since the beginning of the year, almost 20,000 Ukrainian drivers have successfully exchanged or renewed their licenses online."
+  },
   {
    "id": "naa4eb0f51b",
    "d": "2026-12-09",
@@ -49,18 +61,6 @@
    "k": "ev",
    "te": "The electric vehicle market has collapsed: models that are still being bought in Ukraine have been named",
    "xe": "Among the new electric vehicles, the BYD Sea Lion 06 EV took the top spot."
-  },
-  {
-   "id": "nb8096ae17b",
-   "d": "2026-12-09",
-   "tm": "02:24",
-   "t": "Дорожній знак з трьома крапками в центрі кола: про що він попереджає водіїв",
-   "x": "Існують дві теорії щодо того, чому цей дорожній знак має саме такий вигляд.",
-   "s": "УНІАН",
-   "u": "https://www.unian.ua/curiosities/dorozhniy-znak-z-troma-krapkami-v-koli-shcho-vin-oznachaye-13584942.html",
-   "k": "road",
-   "te": "A road sign with three dots in the center of a circle: what it warns drivers about",
-   "xe": "There are two theories as to why this road sign looks the way it does."
   },
   {
    "id": "n8083ea0498",
