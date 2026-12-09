@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-09T09:24:31Z",
+ "updated": "2026-12-09T13:24:16Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "naa4eb0f51b",
+   "d": "2026-12-09",
+   "tm": "13:30",
+   "t": "Скручений пробіг та пошкодження на 13 тисяч євро: які електромобілі привозять в Україну",
+   "x": "Купівля вживаного електромобіля, привезеного з-за кордону, пов'язана з більшими ризиками, ніж придбання машини, яка експлуатувалася лише в Україні.",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/auto/skruchenyi_probih_ta_poshkodzhennia_na_13_tysiach_yevro_yaki_elektromobili_pryvoziat_v_ukrainu_n78521",
+   "k": "ev",
+   "te": "Clocked mileage and damage worth €13,000: What electric vehicles are being imported into Ukraine",
+   "xe": "Buying a used electric car imported from abroad involves greater risks than buying a car that has been used only in Ukraine."
+  },
   {
    "id": "n3dfcc72322",
    "d": "2026-12-09",
@@ -37,18 +49,6 @@
    "k": "ev",
    "te": "The electric vehicle market has collapsed: models that are still being bought in Ukraine have been named",
    "xe": "Among the new electric vehicles, the BYD Sea Lion 06 EV took the top spot."
-  },
-  {
-   "id": "n7beb76c148",
-   "d": "2026-12-09",
-   "tm": "06:00",
-   "t": "Як зміняться ціни на пальне, продукти та техніку після переходу НБУ на євро: економіст ошелешив прогнозом",
-   "x": "Олег Пендзин пояснив, чи подорожчають товари після прив’язки гривні до євро, який ризиковий курс бізнес уже закладає в цінники та чому ціни на пальне стануть стабільнішими, а на техніку зі США та Азії, частіше…",
-   "s": "ТСН",
-   "u": "https://tsn.ua/exclusive/iak-zminiatsia-tsiny-na-palne-produkty-ta-tekhniku-pislia-perekhodu-nbu-na-yevro-ekonomist-osheleshyv-prohnozom-3238035.html",
-   "k": "fuel",
-   "te": "How will prices for fuel, groceries, and appliances change after the NBU switches to the euro? An economist has stunned us with his forecast.",
-   "xe": "Oleh Pendzyn explained whether goods will become more expensive after pegging the hryvnia to the euro, what risk exchange rate businesses are already factoring into their price tags, and why fuel prices will become more stable, while prices for equipment from the US and Asia will fluctuate more often..."
   },
   {
    "id": "nb8096ae17b",
