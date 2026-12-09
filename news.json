@@ -1,7 +1,43 @@
 {
- "updated": "2026-12-09T05:23:35Z",
+ "updated": "2026-12-09T09:24:31Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n3dfcc72322",
+   "d": "2026-12-09",
+   "tm": "11:18",
+   "t": "Ринок нових вантажівок у листопаді",
+   "x": "Впродовж минулого місяця на українському ринку нових комерційних автомобілів (вантажні та спец.) було реалізовано 1359 авто, повідомляє Укравтопром.",
+   "s": "Укравтопром",
+   "u": "https://ukrautoprom.com.ua/rynok-novyh-vantazhivok-u-lystopadi-4",
+   "k": "market",
+   "te": "The market for new trucks in November",
+   "xe": "Over the past month, 1,359 vehicles were sold on the Ukrainian market of new commercial vehicles (trucks and special vehicles), Ukravtoprom reports."
+  },
+  {
+   "id": "nb767b326df",
+   "d": "2026-12-09",
+   "tm": "11:11",
+   "t": "Ринок електромобілів в Україні у листопаді: як йшли продажі",
+   "x": "У минулому місяці український автопарк поповнили трохи більше 4,6 тисячі електромобілів. Як повідомляє “Укравтопром”, це на 58% менше, ніж у листопаді минулого року.",
+   "s": "Autogeek",
+   "u": "https://autogeek.com.ua/rynok-elektromobiliv-v-ukrayini-u-lystopadi-yak-jshly-prodazhi/",
+   "k": "ev",
+   "te": "The electric vehicle market in Ukraine in November: how sales went",
+   "xe": "Last month, the Ukrainian vehicle fleet was expanded by just over 4,600 electric vehicles. According to \"Ukravtoprom\", this is 58% less than in November last year."
+  },
+  {
+   "id": "nab29c149ca",
+   "d": "2026-12-09",
+   "tm": "10:47",
+   "t": "На ринку електромобілів стався обвал: названо моделі, які все ще купують в Україні",
+   "x": "Серед нових електромобілів на першому місці опинився BYD Sea Lion 06 EV.",
+   "s": "УНІАН",
+   "u": "https://www.unian.ua/economics/auto/elektromobili-obvalilisya-yaki-naypopulyarnishi-elektromobili-v-ukrajini-13585377.html",
+   "k": "ev",
+   "te": "The electric vehicle market has collapsed: models that are still being bought in Ukraine have been named",
+   "xe": "Among the new electric vehicles, the BYD Sea Lion 06 EV took the top spot."
+  },
   {
    "id": "n7beb76c148",
    "d": "2026-12-09",
