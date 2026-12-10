@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-10T09:24:06Z",
+ "updated": "2026-12-10T13:24:12Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "nccaade9d11",
+   "d": "2026-12-10",
+   "tm": "13:01",
+   "t": "Українські безповітряні шини для НРК увійшли у ТОП інновацій від Popular Science",
+   "x": "Український стартап Рrint&Live UA у співпраці з iSCALE3D створили безповітряні шини для НРК, надруковані на 3D-принтері. Розробка увійшла у ТОП-60 інновацій від Popular Science.",
+   "s": "РБК-Україна",
+   "u": "https://www.rbc.ua/rus/news/ukrayinski-bezpovitryani-shini-nrk-uviyshli-1796900465.html",
+   "k": "auto",
+   "te": "Ukrainian airless tires for unmanned ground vehicles made it into the TOP innovations from Popular Science",
+   "xe": "The Ukrainian startup Print&Live UA, in collaboration with iSCALE3D, has developed airless tires for the National Record of Ukraine, printed on a 3D printer. The development was included in the TOP 60 innovations by Popular Science."
+  },
   {
    "id": "n751c960c00",
    "d": "2026-12-10",
@@ -13,18 +25,6 @@
    "k": "fuel",
    "te": "Fuel prices in Ukraine have pleased motorists: latest monitoring",
    "xe": "The WOG, UKRNAFTA, and SOCAR networks have reduced diesel fuel prices by one hryvnia per liter."
-  },
-  {
-   "id": "n4d62ccf8e9",
-   "d": "2026-12-10",
-   "tm": "10:30",
-   "t": "Китайські автомобілі \"старіють\" за три місяці: чому це відбувається й до чого тут уряд",
-   "x": "Нові автомобілі на ринку Китаю втрачають свою актуальність та темпи продажів всього через три місяці після появи в автосалонах.",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/auto/kytaiski_avtomobili_stariiut_za_try_misiatsi_chomu_tse_vidbuvaietsia_y_do_choho_tut_uriad_n78558",
-   "k": "market",
-   "te": "Chinese cars \"age\" in three months: why this happens and what the government has to do with it",
-   "xe": "New cars in the Chinese market are losing their relevance and sales momentum just three months after appearing in showrooms."
   },
   {
    "id": "ncc21ab49a1",
