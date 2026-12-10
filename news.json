@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-10T13:24:12Z",
+ "updated": "2026-12-10T21:02:35Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n4049f46a02",
+   "d": "2026-12-10",
+   "tm": "20:09",
+   "t": "Які гібридні автівки купували українці у листопаді: рейтинг",
+   "x": "Гібридні автомобілі поєднують двигун внутрішнього згоряння та електротягу, а попит на них в Україні продовжує зростати.",
+   "s": "Finance.ua",
+   "u": "https://news.finance.ua/ua/yaki-hibrydni-avtivky-kupuvaly-ukrainci-u-lystopadi-reytynh",
+   "k": "ev",
+   "te": "What hybrid cars Ukrainians bought in November: ranking",
+   "xe": "Hybrid vehicles combine an internal combustion engine and electric propulsion, and the demand for them in Ukraine continues to grow."
+  },
   {
    "id": "nccaade9d11",
    "d": "2026-12-10",
@@ -49,18 +61,6 @@
    "k": "ev",
    "te": "How businesses can get funding for a generator or a charging station: a guide",
    "xe": "The State Employment Service has already transferred over UAH 212.8 million to support the energy independence of Ukrainian entrepreneurs. The average amount of assistance is UAH 16,500."
-  },
-  {
-   "id": "n1d07d215ff",
-   "d": "2026-12-10",
-   "tm": "07:07",
-   "t": "Чому український водій їхав без фар у темряві й тумані: німецькі копи виявили у бусі несподіваний вантаж",
-   "x": "Німецькі правоохоронці заарештували 23-річного громадянина України, який намагався провезти через кордон два десятки африканських мігрантів у неосвітленому вантажному бусі.",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/auto/chomu_ukrainskyi_vodii_yikhav_bez_far_u_temriavi_y_tumani_nimetski_kopy_vyiavyly_u_busi_nespodivanyi_vantazh_n78553",
-   "k": "auto",
-   "te": "Why a Ukrainian driver was driving without headlights in the dark and fog: German police found an unexpected cargo in the van",
-   "xe": "German law enforcement officers arrested a 23-year-old Ukrainian citizen who tried to smuggle two dozen African migrants across the border in an unlit cargo van."
   },
   {
    "id": "n0f9fcd47ca",
