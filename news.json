@@ -1,7 +1,55 @@
 {
- "updated": "2026-12-10T05:23:50Z",
+ "updated": "2026-12-10T09:24:06Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n751c960c00",
+   "d": "2026-12-10",
+   "tm": "11:11",
+   "t": "Ціни на пальне в Україні порадували автомобілістів: свіжий моніторинг",
+   "x": "Мережі WOG, UKRNAFTA та SOCAR знизили ціни дизпального на гривню за літр.",
+   "s": "УНІАН",
+   "u": "https://www.unian.ua/economics/energetics/benzin-dizel-ta-avtogaz-zminilisya-v-cini-yaka-cina-na-palne-na-azs-v-ukrajini-13586631.html",
+   "k": "fuel",
+   "te": "Fuel prices in Ukraine have pleased motorists: latest monitoring",
+   "xe": "The WOG, UKRNAFTA, and SOCAR networks have reduced diesel fuel prices by one hryvnia per liter."
+  },
+  {
+   "id": "n4d62ccf8e9",
+   "d": "2026-12-10",
+   "tm": "10:30",
+   "t": "Китайські автомобілі \"старіють\" за три місяці: чому це відбувається й до чого тут уряд",
+   "x": "Нові автомобілі на ринку Китаю втрачають свою актуальність та темпи продажів всього через три місяці після появи в автосалонах.",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/auto/kytaiski_avtomobili_stariiut_za_try_misiatsi_chomu_tse_vidbuvaietsia_y_do_choho_tut_uriad_n78558",
+   "k": "market",
+   "te": "Chinese cars \"age\" in three months: why this happens and what the government has to do with it",
+   "xe": "New cars in the Chinese market are losing their relevance and sales momentum just three months after appearing in showrooms."
+  },
+  {
+   "id": "ncc21ab49a1",
+   "d": "2026-12-10",
+   "tm": "09:07",
+   "t": "Крапки біля автомобіля на дорожньому знаку - це не камінці: що вони насправді означають",
+   "x": "Багато водіїв можуть помилково вирішити, що цей знак попереджає про гравій або каміння, але це зовсім не так.",
+   "s": "УНІАН",
+   "u": "https://www.unian.ua/curiosities/dorozhniy-znak-z-avtomobilem-i-chornimi-krapkami-shcho-vin-oznachaye-ta-komu-zaboronyaye-v-jizd-13586415.html",
+   "k": "road",
+   "te": "The dots near the car on the road sign are not pebbles: what they actually mean",
+   "xe": "Many drivers may mistakenly assume that this sign warns of gravel or stones, but this is not the case at all."
+  },
+  {
+   "id": "n5d50e75ce3",
+   "d": "2026-12-10",
+   "tm": "08:00",
+   "t": "Як бізнесу отримати гроші на генератор чи зарядну станцію: інструкція",
+   "x": "Державна служба зайнятості вже перерахувала на енергонезалежність українських підприємців понад 212,8 млн грн. Середній розмір допомоги складає 16,5 тис грн.",
+   "s": "Finance.ua",
+   "u": "https://news.finance.ua/ua/yak-biznesu-otrymaty-hroshi-na-henerator-chy-zaryadnu-stanciyu-instrukciya",
+   "k": "ev",
+   "te": "How businesses can get funding for a generator or a charging station: a guide",
+   "xe": "The State Employment Service has already transferred over UAH 212.8 million to support the energy independence of Ukrainian entrepreneurs. The average amount of assistance is UAH 16,500."
+  },
   {
    "id": "n1d07d215ff",
    "d": "2026-12-10",
@@ -10,17 +58,9 @@
    "x": "Німецькі правоохоронці заарештували 23-річного громадянина України, який намагався провезти через кордон два десятки африканських мігрантів у неосвітленому вантажному бусі.",
    "s": "24 Канал",
    "u": "https://24tv.ua/auto/chomu_ukrainskyi_vodii_yikhav_bez_far_u_temriavi_y_tumani_nimetski_kopy_vyiavyly_u_busi_nespodivanyi_vantazh_n78553",
-   "k": "auto"
-  },
-  {
-   "id": "n0f54bde834",
-   "d": "2026-12-10",
-   "tm": "05:00",
-   "t": "Дорожній знак із колесом у червоному колі: водії часто не знають, що він означає",
-   "x": "Цей знак пов'язаний із зимовими подорожами та має особливе значення.",
-   "s": "УНІАН",
-   "u": "https://www.unian.ua/curiosities/shcho-oznachaye-dorozhniy-znak-koleso-v-chervonomu-koli-cikava-vidpovid-13585647.html",
-   "k": "road"
+   "k": "auto",
+   "te": "Why a Ukrainian driver was driving without headlights in the dark and fog: German police found an unexpected cargo in the van",
+   "xe": "German law enforcement officers arrested a 23-year-old Ukrainian citizen who tried to smuggle two dozen African migrants across the border in an unlit cargo van."
   },
   {
    "id": "n0f9fcd47ca",
