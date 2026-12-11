@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-10T21:02:35Z",
+ "updated": "2026-12-11T05:23:50Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n221d8369c9",
+   "d": "2026-12-11",
+   "tm": "07:10",
+   "t": "Безкоштовний проїзд взимку та бронь водіям: де діятиме програма і які пільги з квітня",
+   "x": "З 15 грудня 2026 року до 15 квітня 2027 року в Києві, Черкасах та десяти областях України запрацює державна програма \"Державні маршрути підтримки\".",
+   "s": "РБК-Україна",
+   "u": "https://www.rbc.ua/rus/news/bezkoshtovniy-proyizd-vzimku-ta-bron-vodiyam-1796965842.html",
+   "k": "auto",
+   "te": "Free travel in winter and deferment for drivers: where the program will apply and what benefits will be available from April",
+   "xe": "From December 15, 2026, to April 15, 2027, the government program \"State Support Routes\" will be launched in Kyiv, Cherkasy, and ten regions of Ukraine."
+  },
+  {
+   "id": "n743d843761",
+   "d": "2026-12-11",
+   "tm": "06:11",
+   "t": "Водій Land Rover відмовився платити 7000 грн за пальне і втік із АЗС: все закінчилось несподівано",
+   "x": "На Київщині суд оштрафував на 34 тисячі гривень водія Land Rover Range Rover Sport, який уночі на АЗС у Гореничах заправив понад 81 літр бензину, пообіцяв взяти гроші з авто і зник.",
+   "s": "ТСН",
+   "u": "https://tsn.ua/exclusive/vodiy-land-rover-vidmovyvsia-platyty-7000-hrn-za-palne-i-vtik-iz-azs-vse-zakinchylos-nespodivano-3240563.html",
+   "k": "fuel",
+   "te": "The driver of a Land Rover refused to pay UAH 7,000 for fuel and fled from the gas station: it all ended unexpectedly",
+   "xe": "In the Kyiv region, a court fined the driver of a Land Rover Range Rover Sport 34,000 hryvnias. The driver had filled up with over 81 liters of gasoline at a gas station in Horenychi at night, promised to get the money from the car, and then disappeared."
+  },
   {
    "id": "n4049f46a02",
    "d": "2026-12-10",
