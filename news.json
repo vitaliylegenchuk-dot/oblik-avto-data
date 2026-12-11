@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-11T05:23:50Z",
+ "updated": "2026-12-11T09:24:01Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n3cc6447d24",
+   "d": "2026-12-11",
+   "tm": "10:30",
+   "t": "Зимові шини для електромобілів: як вони впливають на запас ходу, безпеку та комфорт",
+   "x": "Електромобілі мають особливості експлуатації, які впливають на вимоги до шин.",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/auto/zymovi_shyny_dlia_elektromobiliv_yak_vony_vplyvaiut_na_zapas_khodu_bezpeku_ta_komfort_n78539",
+   "k": "ev",
+   "te": "Winter tires for electric vehicles: how they affect range, safety, and comfort",
+   "xe": "Electric vehicles have operating characteristics that affect tire requirements."
+  },
+  {
+   "id": "n0df0841cb5",
+   "d": "2026-12-11",
+   "tm": "10:03",
+   "t": "Українці розмітають \"німців\": названо бензинові бестселери вітчизняного авторинку",
+   "x": "Особливою популярністю у українців користуються бензинові моделі від Volkswagen.",
+   "s": "УНІАН",
+   "u": "https://www.unian.ua/economics/auto/ukrajinci-rozmitayut-nimciv-nazvano-benzinovi-bestseleri-vitchiznyanogo-avtorinku-13587885.html",
+   "k": "fuel",
+   "te": "Ukrainians are sweeping away \"Germans\": the gasoline bestsellers of the domestic car market have been named",
+   "xe": "Gasoline models from Volkswagen are particularly popular among Ukrainians."
+  },
   {
    "id": "n221d8369c9",
    "d": "2026-12-11",
@@ -13,18 +37,6 @@
    "k": "auto",
    "te": "Free travel in winter and deferment for drivers: where the program will apply and what benefits will be available from April",
    "xe": "From December 15, 2026, to April 15, 2027, the government program \"State Support Routes\" will be launched in Kyiv, Cherkasy, and ten regions of Ukraine."
-  },
-  {
-   "id": "n743d843761",
-   "d": "2026-12-11",
-   "tm": "06:11",
-   "t": "Водій Land Rover відмовився платити 7000 грн за пальне і втік із АЗС: все закінчилось несподівано",
-   "x": "На Київщині суд оштрафував на 34 тисячі гривень водія Land Rover Range Rover Sport, який уночі на АЗС у Гореничах заправив понад 81 літр бензину, пообіцяв взяти гроші з авто і зник.",
-   "s": "ТСН",
-   "u": "https://tsn.ua/exclusive/vodiy-land-rover-vidmovyvsia-platyty-7000-hrn-za-palne-i-vtik-iz-azs-vse-zakinchylos-nespodivano-3240563.html",
-   "k": "fuel",
-   "te": "The driver of a Land Rover refused to pay UAH 7,000 for fuel and fled from the gas station: it all ended unexpectedly",
-   "xe": "In the Kyiv region, a court fined the driver of a Land Rover Range Rover Sport 34,000 hryvnias. The driver had filled up with over 81 liters of gasoline at a gas station in Horenychi at night, promised to get the money from the car, and then disappeared."
   },
   {
    "id": "n4049f46a02",
