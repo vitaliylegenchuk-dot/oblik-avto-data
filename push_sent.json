@@ -1,8 +1,11 @@
 [
+"bila-tserkva:ice:2026-12-12T05",
 "bila-tserkva:snow:2026-12-11T21",
 "chernihiv:snow:2026-12-11T21",
+"chernivtsi:ice:2026-12-12T05",
 "dnipro:fog:2026-12-11T08",
 "kharkiv:fog:2026-12-11T04",
+"kharkiv:fog:2026-12-12T03",
 "khmelnytskyi:ice:2026-12-11T09",
 "khmelnytskyi:ice:2026-12-12T02",
 "kramatorsk:fog:2026-12-11T05",
@@ -29,6 +32,7 @@
 "vinnytsia:ice:2026-12-11T16",
 "vinnytsia:snow:2026-12-11T14",
 "zaporizhzhia:fog:2026-12-11T05",
+"zaporizhzhia:fog:2026-12-11T19",
 "zhytomyr:ice:2026-12-11T19",
 "zhytomyr:snow:2026-12-11T02",
 "zhytomyr:snow:2026-12-11T12"
