@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-11T13:24:09Z",
+ "updated": "2026-12-11T17:24:11Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n990e0f1b54",
+   "d": "2026-12-11",
+   "tm": "17:10",
+   "t": "Польща хоче зобов’язати українців замінити українські номерні знаки автомобілів на польські",
+   "x": "Згідно із законопроєктом, автомобілі з іноземними номерними знаками (крім країн ЄС) зможуть пересуватися польськими дорогами не більше року з моменту в’їзду в країну.",
+   "s": "УНІАН",
+   "u": "https://www.unian.ua/economics/transport/ukrajincyam-u-polshchi-dovedetsya-reyestruvati-svoji-avtomobili-varshava-gotuye-zakonoproyekt-13588635.html",
+   "k": "docs",
+   "te": "Poland wants to oblige Ukrainians to replace Ukrainian car license plates with Polish ones",
+   "xe": "According to the draft law, cars with foreign license plates (except for those from EU countries) will be allowed to travel on Polish roads for no more than one year from the date of entry into the country."
+  },
+  {
+   "id": "n03408ce963",
+   "d": "2026-12-11",
+   "tm": "16:36",
+   "t": "Українець придбав електромобіль Xiaomi, привʼязаний до чужого акаунту в Китаї: як він вирішує проблему",
+   "x": "Автор YouTube-каналу “TECHNOZON Україна” Володимир Крамаренко опублікував відео, в якому поділився досвідом купівлі електромобіля Xiaomi YU7 у мережі “Алло”.",
+   "s": "Autogeek",
+   "u": "https://autogeek.com.ua/ukrayinecz-prydbav-elektromobil-xiaomi-pryv%ca%bcyazanyj-do-chuzhogo-akauntu-v-kytayi-yak-vin-vyrishuye-problemu/",
+   "k": "ev",
+   "te": "A Ukrainian bought a Xiaomi electric car linked to someone else's account in China: how he is solving the problem",
+   "xe": "Volodymyr Kramarenko, the creator of the YouTube channel \"TECHNOZON Ukraine,\" posted a video in which he shared his experience of buying a Xiaomi YU7 electric car from the \"Allo\" retail chain."
+  },
   {
    "id": "nd28533b939",
    "d": "2026-12-11",
@@ -10,19 +34,9 @@
    "x": "Відтепер водії можуть знайти зарядну станцію, розпочати сесію заряджання та навіть оплатити її, і все це безпосередньо в додатку Uber Driver.",
    "s": "Autogeek",
    "u": "https://autogeek.com.ua/zastosunok-uber-driver-otrymav-nyzku-korysnyh-funkczij-dlya-elektromobiliv/",
-   "k": "ev"
-  },
-  {
-   "id": "n3cc6447d24",
-   "d": "2026-12-11",
-   "tm": "10:30",
-   "t": "Зимові шини для електромобілів: як вони впливають на запас ходу, безпеку та комфорт",
-   "x": "Електромобілі мають особливості експлуатації, які впливають на вимоги до шин.",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/auto/zymovi_shyny_dlia_elektromobiliv_yak_vony_vplyvaiut_na_zapas_khodu_bezpeku_ta_komfort_n78539",
    "k": "ev",
-   "te": "Winter tires for electric vehicles: how they affect range, safety, and comfort",
-   "xe": "Electric vehicles have operating characteristics that affect tire requirements."
+   "te": "The Uber Driver app has received a number of useful features for electric vehicle drivers.",
+   "xe": "From now on, drivers can find a charging station, start a charging session, and even pay for it, all directly in the Uber Driver app."
   },
   {
    "id": "n0df0841cb5",
