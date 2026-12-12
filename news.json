@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-11T22:09:33Z",
+ "updated": "2026-12-12T09:24:25Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n6e87a64fdd",
+   "d": "2026-12-12",
+   "tm": "09:18",
+   "t": "Чи вигідно купувати автомобіль у Південній Кореї: порівняли ціни та з'ясували нюанси",
+   "x": "З Південної Кореї українці привозять не лише Hyundai та Kia, а й Audi, BMW та Volkswagen.",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/auto/chy_vyhidno_kupuvaty_avtomobil_u_pivdennii_korei_porivnialy_tsiny_ta_ziasuvaly_niuansy_n78472",
+   "k": "auto",
+   "te": "Is it profitable to buy a car in South Korea: we compared prices and figured out the nuances",
+   "xe": "Ukrainians import from South Korea not only Hyundai and Kia, but also Audi, BMW, and Volkswagen."
+  },
+  {
+   "id": "nb217ddd79b",
+   "d": "2026-12-12",
+   "tm": "07:24",
+   "t": "В Україні дешевшає пальне: у яких мережах АЗС впали ціни",
+   "x": "У суботу, 12 грудня, на українських АЗС зафіксовано нове зниження цін на пальне.",
+   "s": "ТСН",
+   "u": "https://tsn.ua/groshi/v-ukrayini-deshevshaye-palne-u-iakykh-merezakh-azs-vpaly-tsiny-3241983.html",
+   "k": "fuel",
+   "te": "Fuel prices are falling in Ukraine: which gas station chains have lowered their prices",
+   "xe": "On Saturday, December 12, a new drop in fuel prices was recorded at Ukrainian gas stations."
+  },
   {
    "id": "nffad4d7ce4",
    "d": "2026-12-11",
