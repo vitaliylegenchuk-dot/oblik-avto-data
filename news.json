@@ -1,7 +1,43 @@
 {
- "updated": "2026-12-12T09:24:25Z",
+ "updated": "2026-12-12T17:24:13Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n4f6bab67df",
+   "d": "2026-12-12",
+   "tm": "18:45",
+   "t": "Тиша як нова розкіш: що електрифікація змінює у досвіді володіння Range Rover",
+   "x": "Розкіш в автомобілі дедалі менше залежить від демонстративності, вона проявляється у відчуттях, що супроводжують власника у кожній поїздці.",
+   "s": "NV Авто",
+   "u": "https://nv.ua/ukr/auto/articles/range-rover-electric-i-range-rover-sport-electric-v-ukrajini-shcho-zminila-suchasna-elektrifikaciya-50659665.html",
+   "k": "auto",
+   "te": "Silence as a new luxury: what electrification changes in the Range Rover ownership experience",
+   "xe": "Luxury in a car is increasingly less about making a statement; it's about the feelings that accompany the owner on every journey."
+  },
+  {
+   "id": "n7d893fc2f9",
+   "d": "2026-12-12",
+   "tm": "16:45",
+   "t": "Не пристебнулися або їхали без шолома: скільки штрафів виписали водіям на Буковині",
+   "x": "На Буковині від початку року патрульні зафіксували майже 1250 порушень правил користування ременями безпеки та мотошоломами. Скільки штрафів за це сплатили водії та кому дозволено не пристібатися",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/chernivtsi/1462915-ne-pristebnulisa-abo-ihali-bez-soloma-skilki-strafiv-vipisali-vodiam-na-bukovini/",
+   "k": "law",
+   "te": "Not wearing a seatbelt or riding without a helmet: how many fines were issued to drivers in Bukovyna",
+   "xe": "In Bukovyna, since the beginning of the year, patrol officers have recorded almost 1,250 violations of the rules for the use of seat belts and motorcycle helmets. How many fines have drivers paid for this, and who is allowed not to wear a seat belt?"
+  },
+  {
+   "id": "na9f023c7a9",
+   "d": "2026-12-12",
+   "tm": "13:54",
+   "t": "«Дуже гострий дефіцит водіїв»: чи буде безкоштовний транспорт у Павлограді та що кажуть місцеві жителі",
+   "x": "Із 15 грудня у Дніпрі та ще восьми містах України має запрацювати програма безкоштовного проїзду в комунальному транспорті «Державні маршрути підтримки», яку анонсував президент Зеленський.",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/dnipro/1464599-duze-gostrij-deficit-vodiiv-ci-bude-bezkostovnij-transport-u-pavlogradi-ta-so-kazut-miscevi-ziteli/",
+   "k": "auto",
+   "te": "“A very acute shortage of drivers”: Will there be free transportation in Pavlohrad, and what do local residents say?",
+   "xe": "Starting December 15, the free public transport program \"State Support Routes,\" announced by President Zelensky, is set to launch in Dnipro and eight other cities across Ukraine."
+  },
   {
    "id": "n6e87a64fdd",
    "d": "2026-12-12",
