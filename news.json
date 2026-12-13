@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-13T05:23:52Z",
+ "updated": "2026-12-13T09:23:45Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "nbf9f24b189",
+   "d": "2026-12-13",
+   "tm": "09:12",
+   "t": "Хто насправді продає вживані автомобілі в Україні: дилери, власники чи перекупники",
+   "x": "Лише 6,65% вживаних автомобілів в Україні пропонують продавці, які відкрито позиціонують себе як автосалони та дилерські майданчики.",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/auto/khto_naspravdi_prodaie_vzhyvani_avtomobili_v_ukraini_dylery_vlasnyky_chy_perekupnyky_n78515",
+   "k": "market",
+   "te": "Who actually sells used cars in Ukraine: dealers, owners, or resellers",
+   "xe": "Only 6.65% of used cars in Ukraine are offered by sellers who openly position themselves as car dealerships and dealer sites."
+  },
+  {
+   "id": "ncc12426507",
+   "d": "2026-12-13",
+   "tm": "08:21",
+   "t": "Не робіть цього після снігопаду: ТОП-7 помилок водіїв, які можуть призвести до проблем",
+   "x": "Спочатку водієві здається, що сніг - це святково і ошатно, але враження змінюється, як тільки машина зрушить з місця - якщо ще взагалі зрушить. Як не потрапити в ДТП через сніг і не буксувати даремно?",
+   "s": "РБК-Україна",
+   "u": "https://auto.rbc.ua/rus/news/robit-tsogo-pislya-snigopadu-7-pomilok-ki-1796917712.html",
+   "k": "auto",
+   "te": "Don't do this after snowfall: The top 7 mistakes drivers make that can lead to problems",
+   "xe": "At first, it seems to the driver that snow is festive and elegant, but the impression changes as soon as the car starts moving - if it starts moving at all. How to avoid getting into an accident because of snow and not spinning your wheels in vain?"
+  },
   {
    "id": "n2075eea4be",
    "d": "2026-12-13",
@@ -10,7 +34,9 @@
    "x": "Купуючи бюджетний автомобіль, водії зазвичай розраховують заощадити не лише на його вартості, а й на подальшому обслуговуванні.",
    "s": "Finance.ua",
    "u": "https://news.finance.ua/ua/nazvani-nedorohi-avto-u-yakyh-duzhe-vysoka-vytrata-pal-noho",
-   "k": "fuel"
+   "k": "fuel",
+   "te": "Inexpensive cars with very high fuel consumption have been identified",
+   "xe": "When buying a budget car, drivers usually expect to save not only on its cost but also on subsequent maintenance."
   },
   {
    "id": "n4f6bab67df",
