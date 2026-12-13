@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-13T09:23:45Z",
+ "updated": "2026-12-13T17:24:26Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n86a5d56381",
+   "d": "2026-12-13",
+   "tm": "19:19",
+   "t": "Засніжений дорожній знак: чи можна його ігнорувати в Україні та Європі",
+   "x": "Авто24 з’ясував, чи втрачають чинність дорожні знаки, коли їх повністю засипає сніг, і чи може водій уникнути штрафу через погану видимість.",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/auto/zasnizhenyi_dorozhnii_znak_chy_mozhna_yoho_ihnoruvaty_v_ukraini_ta_yevropi_n78625",
+   "k": "road",
+   "te": "Snow-covered road sign: can it be ignored in Ukraine and Europe?",
+   "xe": "Auto24 has investigated whether road signs lose their validity when they are completely covered with snow, and whether a driver can avoid a fine due to poor visibility."
+  },
+  {
+   "id": "nf4c4fbe966",
+   "d": "2026-12-13",
+   "tm": "19:02",
+   "t": "Попит на електромобілі в Україні знизився на 58%: ТОП-5 нових та вживаних моделей",
+   "x": "У листопаді український автопарк поповнили понад 4,6 тис. електромобілів (BEV). Це на 58% менше, ніж за аналогічний місяць минулого року.",
+   "s": "Finance.ua",
+   "u": "https://news.finance.ua/ua/popyt-na-elektromobili-v-ukraini-znyzyvsya-na-58-top-5-novyh-ta-vzhyvanyh-modeley",
+   "k": "ev",
+   "te": "Demand for electric vehicles in Ukraine has dropped by 58%: TOP 5 new and used models",
+   "xe": "In November, more than 4,600 electric vehicles (BEVs) were added to the Ukrainian vehicle fleet. This is 58% less than in the same month last year."
+  },
   {
    "id": "nbf9f24b189",
    "d": "2026-12-13",
