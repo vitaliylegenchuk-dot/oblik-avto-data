@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-14T09:24:22Z",
+ "updated": "2026-12-14T13:24:23Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "nd55cec0355",
+   "d": "2026-12-14",
+   "tm": "13:30",
+   "t": "Від Cybertruck до Miata: названо 10 автомобілів, якими американські водії задоволені найбільше",
+   "x": "Американська організація Consumer Reports оприлюднила новий рейтинг задоволеності водіїв, у якому пікап Tesla Cybertruck посідає перше місце з показником 91%.",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/auto/vid_cybertruck_do_miata_nazvano_10_avtomobiliv_yakymy_amerykanski_vodii_zadovoleni_naibilshe_n78671",
+   "k": "auto",
+   "te": "From Cybertruck to Miata: 10 cars that American drivers are most satisfied with",
+   "xe": "The American organization Consumer Reports has published a new driver satisfaction rating, in which the Tesla Cybertruck pickup ranks first with a score of 91%."
+  },
   {
    "id": "n634eed15dc",
    "d": "2026-12-14",
@@ -10,7 +22,9 @@
    "x": "Компанія Tesla підвищила ціну на найдорожчу версію Model Y, що продається в Сполучених Штатах. Tesla Model Y L зі збільшеною колісною базою тепер коштує на 2000 доларів дорожче, ніж минулого тижня.",
    "s": "Autogeek",
    "u": "https://autogeek.com.ua/najdorozhchyj-tesla-model-y-znovu-dodala-u-czini-skilky-teper-koshtuye-elektromobil/",
-   "k": "ev"
+   "k": "ev",
+   "te": "The most expensive Tesla Model Y has increased in price again: how much does the electric car cost now?",
+   "xe": "Tesla has raised the price of the most expensive version of the Model Y sold in the United States. The Tesla Model Y L with an extended wheelbase now costs $2,000 more than it did last week."
   },
   {
    "id": "n97bffba2c7",
@@ -20,7 +34,9 @@
    "x": "У Словаччині набули чинності зміни до Закону про дорожній рух, які дозволяють водіям авто з автоматизованим керуванням не стежити за дорогою щомиті.",
    "s": "24 Канал",
    "u": "https://24tv.ua/auto/za_kermom_teper_mozhna_vidvolikatysia_u_susidnii_kraini_suttievo_zminyly_pdr_n78658",
-   "k": "law"
+   "k": "law",
+   "te": "Now you can get distracted while driving: traffic rules have been significantly changed in a neighboring country",
+   "xe": "Amendments to the Road Traffic Act have come into force in Slovakia, allowing drivers of automated vehicles not to monitor the road at all times."
   },
   {
    "id": "n4268fca20d",
