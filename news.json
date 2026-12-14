@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-13T17:24:26Z",
+ "updated": "2026-12-14T05:23:49Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n4268fca20d",
+   "d": "2026-12-14",
+   "tm": "07:14",
+   "t": "Ціни на пальне сьогодні: одна з мереж раптово знімила прайс",
+   "x": "У понеділок, 14 грудня, на українських АЗС зафіксовано точкове коригування прайсів.",
+   "s": "ТСН",
+   "u": "https://tsn.ua/groshi/tsiny-na-palne-syohodni-odna-z-merez-raptovo-znimyla-prays-3243131.html",
+   "k": "fuel",
+   "te": "Fuel prices today: one of the chains suddenly lowered its prices",
+   "xe": "On Monday, December 14, a point adjustment of prices was recorded at Ukrainian gas stations."
+  },
   {
    "id": "n86a5d56381",
    "d": "2026-12-13",
