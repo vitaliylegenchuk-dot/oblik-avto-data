@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-14T13:24:23Z",
+ "updated": "2026-12-14T17:24:07Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n6ead4e0c96",
+   "d": "2026-12-14",
+   "tm": "17:39",
+   "t": "Дорожній знак з помаранчевою вантажівкою в синьому колі: що він означає",
+   "x": "Знак R-415 не обмежується лише інформуванням водіїв.",
+   "s": "УНІАН",
+   "u": "https://www.unian.ua/curiosities/dorozhnyy-znak-s-oranzhevym-gruzovikom-o-chem-on-preduprezhdaet-voditeley-13591107.html",
+   "k": "road",
+   "te": "Road sign with an orange truck in a blue circle: what does it mean?",
+   "xe": "The R-415 sign is not limited to informing drivers."
+  },
   {
    "id": "nd55cec0355",
    "d": "2026-12-14",
