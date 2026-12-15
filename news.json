@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-15T09:23:53Z",
+ "updated": "2026-12-15T13:24:22Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n5f87f6bc03",
+   "d": "2026-12-15",
+   "tm": "14:08",
+   "t": "За фари, які засліплюють водіїв, пропонують карати жорсткіше: суть петиції до КМУ",
+   "x": "Кабінет міністрів просять переглянути відповідальність водіїв в Україні за використання нештатних сліпучих фар, посилити контроль поліції та врегулювати обіг несертифікованих ламп.",
+   "s": "РБК-Україна",
+   "u": "https://www.rbc.ua/rus/news/fari-ki-zasliplyuyut-vodiyiv-proponuyut-karati-1797335684.html",
+   "k": "law",
+   "te": "Stricter penalties are proposed for headlights that blind drivers: the essence of the petition to the Cabinet of Ministers of Ukraine",
+   "xe": "The Cabinet of Ministers is asked to review the liability of drivers in Ukraine for the use of non-standard blinding headlights, to strengthen police control, and to regulate the circulation of uncertified lamps."
+  },
   {
    "id": "n93295cbdb5",
    "d": "2026-12-15",
