@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-15T13:24:22Z",
+ "updated": "2026-12-15T17:24:30Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n9dffb73ea2",
+   "d": "2026-12-15",
+   "tm": "19:04",
+   "t": "Де в Україні найчастіше купують вживані автомобілі (інфографіка)",
+   "x": "У листопаді 2026 року в Україні зменшилася кількість операцій із переоформлення вживаних легкових автомобілів. Найбільше таких угод традиційно зареєстрували в Києві, Дніпропетровській та Київській областях.",
+   "s": "Finance.ua",
+   "u": "https://news.finance.ua/ua/de-v-ukraini-naychastishe-kupuyut-vzhyvani-avtomobili-infohrafika",
+   "k": "market"
+  },
   {
    "id": "n5f87f6bc03",
    "d": "2026-12-15",
@@ -13,18 +23,6 @@
    "k": "law",
    "te": "Stricter penalties are proposed for headlights that blind drivers: the essence of the petition to the Cabinet of Ministers of Ukraine",
    "xe": "The Cabinet of Ministers is asked to review the liability of drivers in Ukraine for the use of non-standard blinding headlights, to strengthen police control, and to regulate the circulation of uncertified lamps."
-  },
-  {
-   "id": "n93295cbdb5",
-   "d": "2026-12-15",
-   "tm": "11:06",
-   "t": "Тримайтесь міцніше: електричний сітікар Fiat Topolino відкликають через несправні двері",
-   "x": "Компактний електромобіль Fiat Topolino підпав під кампанію з відкликання. Виявляється, що двері цього крихітного двомісного авто можуть несподівано відчинитися, навіть під час руху.",
-   "s": "Autogeek",
-   "u": "https://autogeek.com.ua/trymajtes-micznishe-elektrychnyj-sitikar-fiat-topolino-vidklykayut-cherez-nespravni-dveri/",
-   "k": "ev",
-   "te": "Hold on tight: The Fiat Topolino electric city car is being recalled due to faulty doors",
-   "xe": "The Fiat Topolino compact electric car has been subject to a recall campaign. It turns out that the doors of this tiny two-seater car can unexpectedly open, even while driving."
   },
   {
    "id": "n9df4e99c36",
