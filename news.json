@@ -1,18 +1,54 @@
 {
- "updated": "2026-12-15T05:24:03Z",
+ "updated": "2026-12-15T09:23:53Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
   {
-   "id": "nb216ada3f8",
+   "id": "n93295cbdb5",
    "d": "2026-12-15",
-   "tm": "05:30",
-   "t": "Що означає знак із вантажівкою та стрілкою: яких правил повинні дотримуватися водії",
-   "x": "Розбираємося, на кого поширюється ця вимога, чи можна обганяти та які штрафи загрожують за порушення правил.",
+   "tm": "11:06",
+   "t": "Тримайтесь міцніше: електричний сітікар Fiat Topolino відкликають через несправні двері",
+   "x": "Компактний електромобіль Fiat Topolino підпав під кампанію з відкликання. Виявляється, що двері цього крихітного двомісного авто можуть несподівано відчинитися, навіть під час руху.",
+   "s": "Autogeek",
+   "u": "https://autogeek.com.ua/trymajtes-micznishe-elektrychnyj-sitikar-fiat-topolino-vidklykayut-cherez-nespravni-dveri/",
+   "k": "ev",
+   "te": "Hold on tight: The Fiat Topolino electric city car is being recalled due to faulty doors",
+   "xe": "The Fiat Topolino compact electric car has been subject to a recall campaign. It turns out that the doors of this tiny two-seater car can unexpectedly open, even while driving."
+  },
+  {
+   "id": "n9df4e99c36",
+   "d": "2026-12-15",
+   "tm": "11:00",
+   "t": "Тест зимового дизеля на 18 мережах АЗС: де наливають якісне пальне, а де вдесятеро більше сірки",
+   "x": "Експерти перевірили якість зимового дизельного пального на українських заправках. Усі зразки пройшли тест на морозостійкість, проте у третині з них виявили порушення інших нормативів.",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/auto/test_zymovoho_dyzelia_na_18_merezhakh_azs_de_nalyvaiut_yakisne_palne_a_de_vdesiatero_bilshe_sirky_n78702",
+   "k": "fuel",
+   "te": "Winter diesel test at 18 gas station networks: where they sell high-quality fuel, and where they sell fuel with ten times more sulfur",
+   "xe": "Experts have checked the quality of winter diesel fuel at Ukrainian gas stations. All samples passed the frost resistance test, but a third of them were found to be in violation of other standards."
+  },
+  {
+   "id": "n014595d48e",
+   "d": "2026-12-15",
+   "tm": "10:47",
+   "t": "Названо китайські автомобілі, які підкорили український ринок",
+   "x": "Серед нових легковиків китайського походження перше місце посів BYD Sea Lion 06 EV.",
    "s": "УНІАН",
-   "u": "https://www.unian.ua/curiosities/shcho-oznachaye-dorozhniy-znak-iz-vantazhivkoyu-ta-strilkoyu-pravila-dorozhnogo-ruhu-ta-shtrafi-13590492.html",
-   "k": "auto",
-   "te": "What does the sign with a truck and an arrow mean: what rules should drivers follow?",
-   "xe": "We are figuring out who is subject to this requirement, whether it is allowed to overtake, and what penalties are imposed for violating the rules."
+   "u": "https://www.unian.ua/economics/auto/avto-z-kitayu-yaki-pidkorili-ukrajinciv-yakiy-kitayskiy-avtomobil-krashche-kupiti-13591656.html",
+   "k": "market",
+   "te": "Chinese cars that have conquered the Ukrainian market have been named",
+   "xe": "Among the new passenger cars of Chinese origin, the BYD Sea Lion 06 EV took first place."
+  },
+  {
+   "id": "n2ab6f4e178",
+   "d": "2026-12-15",
+   "tm": "09:45",
+   "t": "Штраф у 330 євро через 5 років: чому водіям приходять старі постанови навіть після продажу авто",
+   "x": "У Словаччині водії масово почали отримувати офіційні листи зі штрафами на 330 євро за прострочений техогляд п'ятирічної давності.",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/auto/shtraf_u_330_yevro_cherez_5_rokiv_chomu_vodiiam_prykhodiat_stari_postanovy_navit_pislia_prodazhu_avto_n78706",
+   "k": "law",
+   "te": "A fine of €330 after 5 years: Why drivers receive old notices even after selling their cars",
+   "xe": "In Slovakia, drivers have started receiving official letters in large numbers, imposing fines of €330 for overdue vehicle inspections dating back five years."
   },
   {
    "id": "n6ead4e0c96",
