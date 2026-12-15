@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-14T22:59:02Z",
+ "updated": "2026-12-15T05:24:03Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "nb216ada3f8",
+   "d": "2026-12-15",
+   "tm": "05:30",
+   "t": "Що означає знак із вантажівкою та стрілкою: яких правил повинні дотримуватися водії",
+   "x": "Розбираємося, на кого поширюється ця вимога, чи можна обганяти та які штрафи загрожують за порушення правил.",
+   "s": "УНІАН",
+   "u": "https://www.unian.ua/curiosities/shcho-oznachaye-dorozhniy-znak-iz-vantazhivkoyu-ta-strilkoyu-pravila-dorozhnogo-ruhu-ta-shtrafi-13590492.html",
+   "k": "auto",
+   "te": "What does the sign with a truck and an arrow mean: what rules should drivers follow?",
+   "xe": "We are figuring out who is subject to this requirement, whether it is allowed to overtake, and what penalties are imposed for violating the rules."
+  },
   {
    "id": "n6ead4e0c96",
    "d": "2026-12-14",
