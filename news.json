@@ -1,18 +1,16 @@
 {
- "updated": "2026-12-16T05:23:58Z",
+ "updated": "2026-12-16T09:23:50Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
   {
-   "id": "n0628c9af0b",
+   "id": "n00fe92cd03",
    "d": "2026-12-16",
-   "tm": "05:37",
-   "t": "На Вінниччині викрили схему переправлення військовозобов’язаних за кордон автомобілем «швидкої»",
-   "x": "На Вінниччині правоохоронці викрили схему переправлення чоловіків призовного віку за кордон із використанням автомобіля швидкої допомоги.",
-   "s": "Укрінформ",
-   "u": "https://www.ukrinform.ua/rubric-regions/4195691-na-vinniccini-vikrili-shemu-perepravlenna-vijskovozobovazanih-za-kordon-avtomobilem-svidkoi.html",
-   "k": "auto",
-   "te": "A scheme for smuggling conscripts abroad in an ambulance vehicle was uncovered in Vinnytsia region.",
-   "xe": "In Vinnytsia region, law enforcement officers uncovered a scheme for smuggling men of conscription age abroad using an ambulance."
+   "tm": "11:15",
+   "t": "Несподіваний крок. ЄС може відмовитися від заборони на використання бензинових авто з 2035 року",
+   "x": "Європейський парламент голосує за відхід від поточної поступової відмови та вимагає значного послаблення лімітів викидів CO2.",
+   "s": "NV Авто",
+   "u": "https://nv.ua/ukr/auto/news/vikidi-co2-v-yes-yevroparlament-pom-yakshiv-obmezhennya-dlya-avto-pislya-2035-roku-50668488.html",
+   "k": "fuel"
   },
   {
    "id": "n9dffb73ea2",
