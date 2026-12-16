@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-16T01:24:02Z",
+ "updated": "2026-12-16T05:23:58Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n0628c9af0b",
+   "d": "2026-12-16",
+   "tm": "05:37",
+   "t": "На Вінниччині викрили схему переправлення військовозобов’язаних за кордон автомобілем «швидкої»",
+   "x": "На Вінниччині правоохоронці викрили схему переправлення чоловіків призовного віку за кордон із використанням автомобіля швидкої допомоги.",
+   "s": "Укрінформ",
+   "u": "https://www.ukrinform.ua/rubric-regions/4195691-na-vinniccini-vikrili-shemu-perepravlenna-vijskovozobovazanih-za-kordon-avtomobilem-svidkoi.html",
+   "k": "auto",
+   "te": "A scheme for smuggling conscripts abroad in an ambulance vehicle was uncovered in Vinnytsia region.",
+   "xe": "In Vinnytsia region, law enforcement officers uncovered a scheme for smuggling men of conscription age abroad using an ambulance."
+  },
   {
    "id": "n9dffb73ea2",
    "d": "2026-12-15",
