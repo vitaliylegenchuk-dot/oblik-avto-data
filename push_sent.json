@@ -1,8 +1,10 @@
 [
+"bila-tserkva:fog:2026-12-16T20",
 "chernivtsi:ice:2026-12-16T07",
 "ivano-frankivsk:fog:2026-12-16T17",
 "ivano-frankivsk:ice:2026-12-16T05",
 "khmelnytskyi:ice:2026-12-16T08",
+"kramatorsk:fog:2026-12-16T20",
 "kyiv:fog:2026-12-16T19",
 "lutsk:fog:2026-12-16T08",
 "lutsk:ice:2026-12-16T04",
@@ -12,5 +14,6 @@
 "sumy:fog:2026-12-16T05",
 "ternopil:ice:2026-12-16T05",
 "uzhhorod:ice:2026-12-16T12",
+"vinnytsia:fog:2026-12-16T19",
 "zhytomyr:ice:2026-12-16T11"
 ]
