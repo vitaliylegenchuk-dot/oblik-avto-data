@@ -1,16 +1,30 @@
 {
- "updated": "2026-12-16T09:23:50Z",
+ "updated": "2026-12-16T13:24:01Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
   {
-   "id": "n00fe92cd03",
+   "id": "nab661de9e5",
    "d": "2026-12-16",
-   "tm": "11:15",
-   "t": "Несподіваний крок. ЄС може відмовитися від заборони на використання бензинових авто з 2035 року",
-   "x": "Європейський парламент голосує за відхід від поточної поступової відмови та вимагає значного послаблення лімітів викидів CO2.",
-   "s": "NV Авто",
-   "u": "https://nv.ua/ukr/auto/news/vikidi-co2-v-yes-yevroparlament-pom-yakshiv-obmezhennya-dlya-avto-pislya-2035-roku-50668488.html",
-   "k": "fuel"
+   "tm": "12:53",
+   "t": "АЗС знизили ціни на бензин та дизель: де вигідніше заправлятись",
+   "x": "Подекуди найпопулярніше в Україні пальне здешевшало на 2 грн за літр.",
+   "s": "УНІАН",
+   "u": "https://www.unian.ua/economics/energetics/benzin-ta-dizel-v-ukrajini-deshevshayut-yaka-cina-dizelya-na-sogodni-16-grudnya-13593039.html",
+   "k": "fuel",
+   "te": "Gas stations have lowered prices for gasoline and diesel: where it is more cost-effective to refuel",
+   "xe": "In some places, the most popular fuel in Ukraine has become UAH 2 cheaper per liter."
+  },
+  {
+   "id": "na9a2a91b36",
+   "d": "2026-12-16",
+   "tm": "12:21",
+   "t": "Європейський парламент пом’якшує обмеження щодо ДВЗ, проте біопаливо та Закон про промислове прискорення й надалі викликають суперечки",
+   "x": "15 грудня Європейський парламент схвалив пропозицію щодо пом’якшення цільових показників викидів CO₂ для транспортних засобів: 363 із 654 депутатів підтримали цей компромісний варіант, повідомляє Automobilwoche.",
+   "s": "Укравтопром",
+   "u": "https://ukrautoprom.com.ua/yevropejskyj-parlament-pomyakshuye-obmezhennya-shhodo-dvz-prote-biopalyvo-ta-zakon-pro-promyslove-pryskorennya-j-nadali-vyklykayut-superechky",
+   "k": "law",
+   "te": "The European Parliament is easing restrictions on ICEs, but biofuels and the Industrial Acceleration Act continue to be controversial",
+   "xe": "On December 15, the European Parliament approved a proposal to relax CO₂ emission targets for vehicles: 363 out of 654 MEPs supported this compromise, reports Automobilwoche."
   },
   {
    "id": "n9dffb73ea2",
