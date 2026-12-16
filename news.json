@@ -1,7 +1,43 @@
 {
- "updated": "2026-12-16T13:24:01Z",
+ "updated": "2026-12-16T23:28:43Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n442c5d6dcd",
+   "d": "2026-12-16",
+   "tm": "21:01",
+   "t": "ПДР переклали на жестову мову: МВС запустило унікальний курс для майбутніх кермувальників",
+   "x": "Міністерство внутрішніх справ України розробило спеціалізований відеокурс \"Жестовий словник Правил дорожнього руху\", створений спеціально для людей із порушеннями слуху та мовлення.",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/auto/pdr_pereklaly_na_zhestovu_movu_mvs_zapustylo_unikalnyi_kurs_dlia_maibutnikh_kermuvalnykiv_n78781",
+   "k": "law",
+   "te": "Traffic rules translated into sign language: The Ministry of Internal Affairs has launched a unique course for future drivers",
+   "xe": "The Ministry of Internal Affairs of Ukraine has developed a specialized video course titled \"Sign Language Dictionary of Traffic Rules,\" created specifically for individuals with hearing and speech impairments."
+  },
+  {
+   "id": "nf090b48f40",
+   "d": "2026-12-16",
+   "tm": "21:01",
+   "t": "Що означає дорожній знак із перевернутим автомобілем: чим він загрожує водіям",
+   "x": "За ігнорування цього знака можна отримати штраф у розмірі до 5000 злотих.",
+   "s": "УНІАН",
+   "u": "https://www.unian.ua/curiosities/dorozhniy-znak-iz-perevernutim-avtomobilem-shcho-vin-oznachaye-ta-yakiy-shtraf-za-yogo-porushennya-13593534.html",
+   "k": "road",
+   "te": "What does a road sign with an overturned car mean: what danger does it pose to drivers?",
+   "xe": "Ignoring this sign can result in a fine of up to PLN 5,000."
+  },
+  {
+   "id": "n7e78d1111a",
+   "d": "2026-12-16",
+   "tm": "20:55",
+   "t": "Літня омивайка взимку: які деталі автомобіля може пошкодити мороз",
+   "x": "Через одну помилку можна залишитися без склоомивача, а згодом витратитися на ремонт автомобіля Перед зимовими холодами водіям потрібно перевірити не лише шини й акумулятор, а й рідину в бачку склоомивача.",
+   "s": "РБК-Україна",
+   "u": "https://styler.rbc.ua/rus/useful/litnya-omivayka-vzimku-ki-detali-avtomobilya-1797439803.html",
+   "k": "auto",
+   "te": "Summer windshield washer fluid in winter: which car parts can be damaged by frost",
+   "xe": "One mistake can leave you without a windshield washer, and later you will have to spend money on car repairs. Before the winter cold, drivers need to check not only the tires and the battery, but also the fluid in the windshield washer reservoir."
+  },
   {
    "id": "nab661de9e5",
    "d": "2026-12-16",
