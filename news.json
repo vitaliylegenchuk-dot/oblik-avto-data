@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T17:24:30Z",
+ "updated": "2026-12-16T01:24:02Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
   {
@@ -10,7 +10,9 @@
    "x": "У листопаді 2026 року в Україні зменшилася кількість операцій із переоформлення вживаних легкових автомобілів. Найбільше таких угод традиційно зареєстрували в Києві, Дніпропетровській та Київській областях.",
    "s": "Finance.ua",
    "u": "https://news.finance.ua/ua/de-v-ukraini-naychastishe-kupuyut-vzhyvani-avtomobili-infohrafika",
-   "k": "market"
+   "k": "market",
+   "te": "Where in Ukraine used cars are most often bought (infographic)",
+   "xe": "In November 2026, the number of transactions for the re-registration of used passenger cars decreased in Ukraine. Traditionally, the largest number of such transactions were registered in Kyiv, Dnipropetrovsk, and Kyiv regions."
   },
   {
    "id": "n5f87f6bc03",
