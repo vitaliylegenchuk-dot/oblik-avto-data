@@ -5,11 +5,13 @@
 "chernivtsi:ice:2026-12-16T18",
 "ivano-frankivsk:fog:2026-12-16T17",
 "ivano-frankivsk:ice:2026-12-16T05",
+"ivano-frankivsk:ice:2026-12-16T14",
 "kharkiv:fog:2026-12-16T21",
 "khmelnytskyi:ice:2026-12-16T08",
 "kramatorsk:fog:2026-12-16T20",
 "kyiv:fog:2026-12-16T19",
 "lutsk:fog:2026-12-16T08",
+"lutsk:fog:2026-12-16T17",
 "lutsk:ice:2026-12-16T04",
 "lviv:ice:2026-12-16T03",
 "mukachevo:ice:2026-12-16T10",
@@ -20,5 +22,6 @@
 "uzhhorod:ice:2026-12-16T12",
 "vinnytsia:fog:2026-12-16T19",
 "vinnytsia:ice:2026-12-16T21",
-"zhytomyr:ice:2026-12-16T11"
+"zhytomyr:ice:2026-12-16T11",
+"zhytomyr:ice:2026-12-17T01"
 ]
