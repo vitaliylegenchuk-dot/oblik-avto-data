@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-17T05:23:35Z",
+ "updated": "2026-12-17T09:23:55Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n604e022778",
+   "d": "2026-12-17",
+   "tm": "10:27",
+   "t": "Автомобілі, які хочуть усі: названо найпопулярніші в Україні моделі",
+   "x": "Приватні покупці найчастіше віддавали перевагу кросоверам Toyota RAV4, Hyundai Tucson та BYD Sea Lion 06.",
+   "s": "УНІАН",
+   "u": "https://www.unian.ua/economics/auto/avtomobili-yaki-hochut-usi-nazvano-naypopulyarnishi-v-ukrajini-modeli-13593966.html",
+   "k": "auto",
+   "te": "Cars that everyone wants: the most popular models in Ukraine have been named",
+   "xe": "Private buyers most often preferred the Toyota RAV4, Hyundai Tucson, and BYD Sea Lion 06 crossovers."
+  },
+  {
+   "id": "n1ba2361fd2",
+   "d": "2026-12-17",
+   "tm": "08:41",
+   "t": "Що означає дорожній знак із гайковим ключем: він може виручити у дальній поїздці",
+   "x": "Знання значення цього знака може заощадити водіям час у разі непередбачених обставин під час поїздки.",
+   "s": "УНІАН",
+   "u": "https://www.unian.ua/curiosities/dorozhniy-znak-iz-gaykovim-klyuchem-yak-vin-dopomagaye-vodiyam-na-dorozi-13593882.html",
+   "k": "road",
+   "te": "What does a road sign with a wrench mean? It can come in handy on a long trip.",
+   "xe": "Knowing the meaning of this sign can save drivers time in case of unforeseen circumstances during a trip."
+  },
   {
    "id": "nb8e6ca4c36",
    "d": "2026-12-17",
