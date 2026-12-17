@@ -4,6 +4,7 @@
 "chernivtsi:fog:2026-12-17T02",
 "chernivtsi:fog:2026-12-17T16",
 "ivano-frankivsk:fog:2026-12-17T07",
+"ivano-frankivsk:fog:2026-12-17T17",
 "khmelnytskyi:fog:2026-12-17T17",
 "kramatorsk:fog:2026-12-17T07",
 "kramatorsk:frost:2026-12-17T08",
@@ -15,5 +16,6 @@
 "ternopil:fog:2026-12-17T15",
 "uman:ice:2026-12-17T06",
 "vinnytsia:fog:2026-12-18T02",
+"zhytomyr:fog:2026-12-18T05",
 "zhytomyr:ice:2026-12-17T01"
 ]
