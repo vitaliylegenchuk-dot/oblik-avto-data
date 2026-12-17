@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-16T23:28:43Z",
+ "updated": "2026-12-17T05:23:35Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "nb8e6ca4c36",
+   "d": "2026-12-17",
+   "tm": "04:54",
+   "t": "Водіям і пішоходам нагадали правила безпеки під час ожеледиці",
+   "x": "Через слизьке покриття в Україні зростає ризик падінь і ДТП, тому водіям і пішоходам важливо подбати про власну безпеку та уважно стежити за ситуацією навколо.",
+   "s": "Укрінформ",
+   "u": "https://www.ukrinform.ua/rubric-society/4196062-vodiam-i-pisohodam-nagadali-pravila-bezpeki-pid-cas-ozeledici.html",
+   "k": "auto",
+   "te": "Drivers and pedestrians were reminded of safety rules during icy conditions",
+   "xe": "Due to slippery surfaces in Ukraine, the risk of falls and traffic accidents increases, so it is important for drivers and pedestrians to take care of their own safety and closely monitor the situation around them."
+  },
+  {
+   "id": "nec7fa64215",
+   "d": "2026-12-17",
+   "tm": "02:11",
+   "t": "Купили вживане авто: що робити зі старою автоцивілкою та чи потрібно купувати нову",
+   "x": "Придбання автомобіля завжди супроводжується низкою організаційних питань, і одне з найважливіших, наявність чинного поліса обов’язкового страхування цивільно-правової відповідальності (ОСЦПВ).",
+   "s": "Finance.ua",
+   "u": "https://news.finance.ua/ua/kupyly-vzhyvane-avto-shho-robyty-zi-staroyu-avtocyvilkoyu-ta-chy-potribno-kupuvaty-novu",
+   "k": "docs",
+   "te": "Bought a used car: what to do with the old Compulsory Motor Third Party Liability Insurance and whether to buy a new one",
+   "xe": "The purchase of a car is always accompanied by a number of organizational issues, and one of the most important is the presence of a valid Compulsory Motor Third Party Liability Insurance (CMTPL) policy."
+  },
   {
    "id": "n442c5d6dcd",
    "d": "2026-12-16",
