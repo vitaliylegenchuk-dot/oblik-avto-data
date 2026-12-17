@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-17T13:23:44Z",
+ "updated": "2026-12-17T17:23:32Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n923ca1d596",
+   "d": "2026-12-17",
+   "tm": "18:59",
+   "t": "Скасування цінових меж вигідніше для бізнесу, ніж робота на дизель-генераторах,: експерт",
+   "x": "Українська енергосистема технологічно синхронізована з європейською, однак комерційної синхронізації досі немає / фото УНІАН, Микола ТисЧинні граничні ціни (прайс-кепи) обмежують імпорт електроенергії...",
+   "s": "УНІАН",
+   "u": "https://www.unian.ua/economics/energetics/skasuvannya-cinovih-mezh-vigidnishe-dlya-biznesu-nizh-robota-na-dizel-generatorah-ekspert-13594704.html",
+   "k": "fuel",
+   "te": "Lifting price caps is more beneficial for businesses than operating on diesel generators, says expert",
+   "xe": "The Ukrainian power system is technologically synchronized with the European one, but there is still no commercial synchronization / Photo by UNIAN, Mykola Tys. The current price caps limit electricity imports..."
+  },
+  {
+   "id": "n06753bf672",
+   "d": "2026-12-17",
+   "tm": "18:30",
+   "t": "Податки рахуватимуть інакше: Кабмін змінив метод оцінки вартості автомобілів",
+   "x": "Кабмін затвердив нову модель розрахунку середньоринкової вартості легкових авто, мотоциклів і мопедів для точного визначення податкової бази при їхньому продажу чи обміні.",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/auto/podatky_rakhuvatymut_inakshe_kabmin_zminyv_metod_otsinky_vartosti_avtomobiliv_n78811",
+   "k": "law",
+   "te": "Taxes will be calculated differently: The Cabinet of Ministers has changed the method of assessing the value of cars",
+   "xe": "The Cabinet of Ministers has approved a new model for calculating the average market value of passenger cars, motorcycles, and mopeds to accurately determine the tax base when they are sold or exchanged."
+  },
   {
    "id": "n4d4674846a",
    "d": "2026-12-17",
@@ -13,18 +37,6 @@
    "k": "ev",
    "te": "The most popular electric vehicles in Ukraine in November (infographic)",
    "xe": "In November 2026, the Ukrainian electric vehicle market showed a notable change in its structure: the number of imported used cars almost equaled the number of cars resold domestically."
-  },
-  {
-   "id": "n604e022778",
-   "d": "2026-12-17",
-   "tm": "10:27",
-   "t": "Автомобілі, які хочуть усі: названо найпопулярніші в Україні моделі",
-   "x": "Приватні покупці найчастіше віддавали перевагу кросоверам Toyota RAV4, Hyundai Tucson та BYD Sea Lion 06.",
-   "s": "УНІАН",
-   "u": "https://www.unian.ua/economics/auto/avtomobili-yaki-hochut-usi-nazvano-naypopulyarnishi-v-ukrajini-modeli-13593966.html",
-   "k": "auto",
-   "te": "Cars that everyone wants: the most popular models in Ukraine have been named",
-   "xe": "Private buyers most often preferred the Toyota RAV4, Hyundai Tucson, and BYD Sea Lion 06 crossovers."
   },
   {
    "id": "n1ba2361fd2",
@@ -49,18 +61,6 @@
    "k": "auto",
    "te": "Drivers and pedestrians were reminded of safety rules during icy conditions",
    "xe": "Due to slippery surfaces in Ukraine, the risk of falls and traffic accidents increases, so it is important for drivers and pedestrians to take care of their own safety and closely monitor the situation around them."
-  },
-  {
-   "id": "nec7fa64215",
-   "d": "2026-12-17",
-   "tm": "02:11",
-   "t": "Купили вживане авто: що робити зі старою автоцивілкою та чи потрібно купувати нову",
-   "x": "Придбання автомобіля завжди супроводжується низкою організаційних питань, і одне з найважливіших, наявність чинного поліса обов’язкового страхування цивільно-правової відповідальності (ОСЦПВ).",
-   "s": "Finance.ua",
-   "u": "https://news.finance.ua/ua/kupyly-vzhyvane-avto-shho-robyty-zi-staroyu-avtocyvilkoyu-ta-chy-potribno-kupuvaty-novu",
-   "k": "docs",
-   "te": "Bought a used car: what to do with the old Compulsory Motor Third Party Liability Insurance and whether to buy a new one",
-   "xe": "The purchase of a car is always accompanied by a number of organizational issues, and one of the most important is the presence of a valid Compulsory Motor Third Party Liability Insurance (CMTPL) policy."
   },
   {
    "id": "n442c5d6dcd",
