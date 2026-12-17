@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-17T09:23:55Z",
+ "updated": "2026-12-17T13:23:44Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n4d4674846a",
+   "d": "2026-12-17",
+   "tm": "14:01",
+   "t": "Найпопулярніші електромобілі в Україні листопаді (інфографіка)",
+   "x": "У листопаді 2026 року український ринок електромобілів продемонстрував помітну зміну структури: кількість імпортованих вживаних авто майже зрівнялася з кількістю машин, перепроданих усередині країни.",
+   "s": "Finance.ua",
+   "u": "https://news.finance.ua/ua/naypopulyarnishi-elektromobili-v-ukraini-lystopadi-infohrafika",
+   "k": "ev",
+   "te": "The most popular electric vehicles in Ukraine in November (infographic)",
+   "xe": "In November 2026, the Ukrainian electric vehicle market showed a notable change in its structure: the number of imported used cars almost equaled the number of cars resold domestically."
+  },
   {
    "id": "n604e022778",
    "d": "2026-12-17",
