@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-18T09:24:37Z",
+ "updated": "2026-12-18T11:28:41Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "nf5c5cd591c",
+   "d": "2026-12-18",
+   "tm": "13:23",
+   "t": "Покладіть це на лобове скло звечора: вранці на автомобілі не буде криги",
+   "x": "У морозні дні водіям часто доводиться витрачати багато часу на зішкрібання льоду з лобового скла. Простий підручний предмет і базова профілактика допоможуть захистити поверхню від замерзання. Повний текст новини",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/yak-zahistiti-lobove-sklo-vid-lodu-vzimku-prosti-hitroshhi-dlya_n3228586",
+   "k": "auto",
+   "te": "Put it on the windshield in the evening: in the morning, there will be no ice on the car",
+   "xe": "On frosty days, drivers often have to spend a lot of time scraping ice off the windshield. A simple everyday item and basic preventive measures will help protect the surface from freezing. Full text of the news item"
+  },
   {
    "id": "nbdb82f3415",
    "d": "2026-12-18",
