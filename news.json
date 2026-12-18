@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-17T17:23:32Z",
+ "updated": "2026-12-18T05:24:08Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n23da2a7f6d",
+   "d": "2026-12-18",
+   "tm": "07:07",
+   "t": "Польща створить власний електрокар разом із Foxconn: що відомо про новий завод",
+   "x": "Польща та технологічний гігант Foxconn домовилися про створення спільного підприємства з серійного виробництва електромобілів.",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/auto/polshcha_stvoryt_vlasnyi_elektrokar_razom_iz_foxconn_shcho_vidomo_pro_novyi_zavod_n78819",
+   "k": "ev",
+   "te": "Poland to develop its own electric car in collaboration with Foxconn: what we know about the new plant",
+   "xe": "Poland and the tech giant Foxconn have agreed to establish a joint venture for the mass production of electric vehicles."
+  },
   {
    "id": "n923ca1d596",
    "d": "2026-12-17",
@@ -1366,19 +1378,6 @@
    "ed": 1,
    "te": "Sales of new cars in October: down 37% year-on-year",
    "xe": "Ukrainians bought about 4,900 new cars, almost as many as in September. The most popular brands: Toyota (693), Skoda (569) and Volkswagen (470)."
-  },
-  {
-   "id": "e-med-adapt",
-   "d": "2026-11-02",
-   "tm": "12:00",
-   "k": "docs",
-   "s": "Медплатформа",
-   "u": "https://medplatforma.com.ua/news/130394-1-lystopada-2026-roku-nabraly-chynnosti-zminy-u-medogliadakh-dlia-vodiiv",
-   "t": "З 1 листопада на медогляді водія визначають, чи потрібне пристосоване авто",
-   "x": "Лікар тепер оцінює, чи потребує людина адаптованого керування, і зазначає це в медичній довідці. Яке саме обладнання потрібне (ручне керування чи інші пристрої), визначають фахівці сервісних центрів МВС.",
-   "ed": 1,
-   "te": "Starting from November 1, during the driver's medical examination, it is determined whether an adapted vehicle is needed.",
-   "xe": "The doctor now assesses whether a person needs adapted driving controls and notes this in the medical certificate. The specific equipment required (manual controls or other devices) is determined by specialists at the Ministry of Internal Affairs service centers."
   }
  ]
 }
