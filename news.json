@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-19T10:53:57Z",
+ "updated": "2026-12-19T13:23:50Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "nd4f79df41a",
+   "d": "2026-12-19",
+   "tm": "15:01",
+   "t": "Що таке пускова потужність техніки і чому її важливо знати перед покупкою зарядної станції",
+   "x": "Багато побутових приладів у момент увімкнення потребують набагато більше електроенергії, ніж під час звичайної роботи. Це явище називається пусковою потужністю і може в кілька разів перевищувати номінальні показники.",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/puskova-potuzhnist-tehniki-formula-rozrahunku-koefitsiyenti_n2972553",
+   "k": "ev",
+   "te": "What is the starting power of equipment, and why is it important to know it before purchasing a charging station?",
+   "xe": "Many household appliances require much more electricity at the moment of switching on than during normal operation. This phenomenon is called starting power and can be several times higher than the rated values."
+  },
+  {
+   "id": "na45a81fbd2",
+   "d": "2026-12-19",
+   "tm": "14:22",
+   "t": "Водіям назвали швидкість, за якої авто споживає найменше пального: більшість їздить інакше",
+   "x": "Виявилося, що після 97 км/год паливна ефективність помітно падає, а рух зі швидкістю 129 км/год може збільшити витрату пального на десятки відсотків.",
+   "s": "УНІАН",
+   "u": "https://www.unian.ua/economics/auto/na-yakiy-shvidkosti-avtomobil-vitrachaye-naymenshe-palnogo-vidpovid-dali-pislya-perevirki-74-mashin-13596447.html",
+   "k": "fuel",
+   "te": "Drivers were told the speed at which a car consumes the least fuel: most drive differently",
+   "xe": "It turned out that after 97 km/h, fuel efficiency drops significantly, and driving at 129 km/h can increase fuel consumption by dozens of percent."
+  },
   {
    "id": "n4e91f18775",
    "d": "2026-12-19",
@@ -37,18 +61,6 @@
    "k": "auto",
    "te": "In Zakarpattia, vehicle traffic will be temporarily suspended at the \"Solotvyno: Sighetu Marmației\" border crossing point.",
    "xe": "From December 21 to 24, vehicular traffic will be temporarily restricted at the Ukrainian-Romanian border crossing point \"Solotvyno, Sighetu Marmației.\" The reason is repair work on the bridge over the Tisza River."
-  },
-  {
-   "id": "n6c8032c620",
-   "d": "2026-12-19",
-   "tm": "02:10",
-   "t": "У Криму після атаки на міст побоюються дефіциту продуктів і пального - Центр нацспротиву",
-   "x": "У тимчасово окупованого Криму після атаки вночі 18 грудня на Кримський міст місцеве населення побоюється дефіциту продуктів і пального.",
-   "s": "Укрінформ",
-   "u": "https://www.ukrinform.ua/rubric-regions/4196751-u-krimu-pisla-ataki-na-mist-pobouutsa-deficitu-produktiv-i-palnogo-centr-nacsprotivu.html",
-   "k": "fuel",
-   "te": "In Crimea, after the attack on the bridge, there are fears of a shortage of food and fuel - National Resistance Center",
-   "xe": "In the temporarily occupied Crimea, following the attack on the Crimean Bridge on the night of December 18, the local population fears a shortage of food and fuel."
   },
   {
    "id": "nf5c5cd591c",
