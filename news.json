@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-18T11:28:41Z",
+ "updated": "2026-12-19T05:24:28Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n6c8032c620",
+   "d": "2026-12-19",
+   "tm": "02:10",
+   "t": "У Криму після атаки на міст побоюються дефіциту продуктів і пального - Центр нацспротиву",
+   "x": "У тимчасово окупованого Криму після атаки вночі 18 грудня на Кримський міст місцеве населення побоюється дефіциту продуктів і пального.",
+   "s": "Укрінформ",
+   "u": "https://www.ukrinform.ua/rubric-regions/4196751-u-krimu-pisla-ataki-na-mist-pobouutsa-deficitu-produktiv-i-palnogo-centr-nacsprotivu.html",
+   "k": "fuel",
+   "te": "In Crimea, after the attack on the bridge, there are fears of a shortage of food and fuel - National Resistance Center",
+   "xe": "In the temporarily occupied Crimea, following the attack on the Crimean Bridge on the night of December 18, the local population fears a shortage of food and fuel."
+  },
   {
    "id": "nf5c5cd591c",
    "d": "2026-12-18",
@@ -1389,19 +1401,6 @@
    "ed": 1,
    "te": "The electric vehicle market shrank by 52% year-on-year in October",
    "xe": "Over the month, 5,033 electric vehicles were registered. Over 91% of passenger cars were used, and 82% fewer new ones were purchased compared to October 2025. Among new cars, the BYD Sea Lion 06 leads, while among used cars, the Tesla Model Y (603), Nissan Leaf (524), and Tesla Model 3 (491) are the most popular."
-  },
-  {
-   "id": "e-infocar-new",
-   "d": "2026-11-03",
-   "tm": "12:00",
-   "k": "market",
-   "s": "Інфокар",
-   "u": "https://news.infocar.ua/prodazhi_novykh_avtomobiliv_v_ukrayini_skorotylysya_na_37_vidsotkiv_u_zhovtni_193613.html",
-   "t": "Продажі нових авто в жовтні: мінус 37% за рік",
-   "x": "Українці купили близько 4,9 тис. нових легковиків, майже стільки ж, як у вересні. Найпопулярніші марки: Toyota (693), Skoda (569) і Volkswagen (470).",
-   "ed": 1,
-   "te": "Sales of new cars in October: down 37% year-on-year",
-   "xe": "Ukrainians bought about 4,900 new cars, almost as many as in September. The most popular brands: Toyota (693), Skoda (569) and Volkswagen (470)."
   }
  ]
 }
