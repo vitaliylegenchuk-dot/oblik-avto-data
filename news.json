@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-19T05:24:28Z",
+ "updated": "2026-12-19T09:23:47Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n7482d66bf0",
+   "d": "2026-12-19",
+   "tm": "09:55",
+   "t": "Психологи розкрили несподіваний секрет людей, які дякують водіям на переходах",
+   "x": "Психологи пояснили, чому звичайний помах рукою або усмішка водієві, який зупинився перед пішохідним переходом, можуть мати несподіваний ефект.",
+   "s": "УНІАН",
+   "u": "https://www.unian.ua/curiosities/odin-prostiy-zhest-na-dorozi-bagato-govorit-pro-lyudinu-psihologi-poyasnili-chomu-13596183.html",
+   "k": "auto",
+   "te": "Psychologists have revealed an unexpected secret about people who thank drivers at pedestrian crossings.",
+   "xe": "Psychologists have explained why an ordinary wave of the hand or a smile to a driver who has stopped at a pedestrian crossing can have an unexpected effect."
+  },
+  {
+   "id": "n7389735162",
+   "d": "2026-12-19",
+   "tm": "09:07",
+   "t": "На Закарпатті тимчасово призупинятимуть автомобільний рух через пункт пропуску «Солотвино: Сігету-Мармацієй»",
+   "x": "З 21 до 24 грудня на українсько-румунському кордоні тимчасово обмежуватимуть автомобільний рух через пункт пропуску «Солотвино, Сігету-Мармацієй». Причина, ремонтні роботи на мосту через річку Тиса",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/uzhhorod/1467542-na-zakarpatti-timcasovo-prizupinatimut-avtomobilnij-ruh-cerez-punkt-propusku-solotvino-sigetu-marmaciej-2/",
+   "k": "auto",
+   "te": "In Zakarpattia, vehicle traffic will be temporarily suspended at the \"Solotvyno: Sighetu Marmației\" border crossing point.",
+   "xe": "From December 21 to 24, vehicular traffic will be temporarily restricted at the Ukrainian-Romanian border crossing point \"Solotvyno, Sighetu Marmației.\" The reason is repair work on the bridge over the Tisza River."
+  },
   {
    "id": "n6c8032c620",
    "d": "2026-12-19",
