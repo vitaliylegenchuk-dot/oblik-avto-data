@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-19T13:23:50Z",
+ "updated": "2026-12-19T17:24:36Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
   {
-   "id": "nd4f79df41a",
+   "id": "nd5bcb09f27",
    "d": "2026-12-19",
-   "tm": "15:01",
-   "t": "Що таке пускова потужність техніки і чому її важливо знати перед покупкою зарядної станції",
-   "x": "Багато побутових приладів у момент увімкнення потребують набагато більше електроенергії, ніж під час звичайної роботи. Це явище називається пусковою потужністю і може в кілька разів перевищувати номінальні показники.",
+   "tm": "18:34",
+   "t": "Водій після пива повіз хвору дружину: чому суд скасував штраф у 17 000 грн",
+   "x": "Алкотестер показав 0,72 проміле, і районний суд позбавив чоловіка права керування на рік. Апеляція скасувала постанову, врахувавши стан жінки та спроби родини знайти інший спосіб доправити її до лікарів.",
    "s": "24 Канал",
-   "u": "https://24tv.ua/puskova-potuzhnist-tehniki-formula-rozrahunku-koefitsiyenti_n2972553",
-   "k": "ev",
-   "te": "What is the starting power of equipment, and why is it important to know it before purchasing a charging station?",
-   "xe": "Many household appliances require much more electricity at the moment of switching on than during normal operation. This phenomenon is called starting power and can be several times higher than the rated values."
+   "u": "https://24tv.ua/auto/vodii_pislia_pyva_poviz_khvoru_druzhynu_chomu_sud_skasuvav_shtraf_u_17_000_hrn_n78858",
+   "k": "law",
+   "te": "A driver took his sick wife to the hospital after having a beer: why did the court cancel the fine of UAH 17,000?",
+   "xe": "The breathalyzer showed 0.72 ppm, and the district court disqualified the man from driving for one year. The appeal overturned the decision, taking into account the woman's condition and the family's attempts to find another way to get her to the doctors."
   },
   {
    "id": "na45a81fbd2",
