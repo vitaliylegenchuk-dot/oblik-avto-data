@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-19T09:23:47Z",
+ "updated": "2026-12-19T10:53:57Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n4e91f18775",
+   "d": "2026-12-19",
+   "tm": "12:42",
+   "t": "В Україні цьогоріч вперше зареєстрували понад 416 тисяч автомобілів",
+   "x": "В Україні з початку цього року вперше зареєстрували понад 416,8 тисяч транспортних засобів, з них понад 142 тисячі - це нові авто з автосалонів.",
+   "s": "Укрінформ",
+   "u": "https://www.ukrinform.ua/rubric-economy/4196988-v-ukraini-cogoric-vperse-zareestruvali-ponad-416-tisac-avtomobiliv.html",
+   "k": "auto",
+   "te": "This year, for the first time, more than 416,000 cars were registered in Ukraine",
+   "xe": "Since the beginning of this year, more than 416.8 thousand vehicles have been registered in Ukraine for the first time, of which more than 142 thousand are new cars from car dealerships."
+  },
   {
    "id": "n7482d66bf0",
    "d": "2026-12-19",
