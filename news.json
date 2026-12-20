@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-20T09:24:47Z",
+ "updated": "2026-12-20T13:23:36Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "ne9c925afcd",
+   "d": "2026-12-20",
+   "tm": "13:45",
+   "t": "Зимова проблема водіїв: що робити, якщо не відкривається лючок бензобака",
+   "x": "У мороз навіть звичайна заправка може перетворитися на проблему, якщо кришка паливного бака не піддається Узимку водії можуть зіткнутися з неприємною ситуацією: потрібно заправити автомобіль, але лючок бензобака не…",
+   "s": "РБК-Україна",
+   "u": "https://styler.rbc.ua/rus/useful/zimova-problema-vodiyiv-shcho-robiti-kshcho-1797545595.html",
+   "k": "auto",
+   "te": "A winter problem for drivers: what to do if the fuel tank flap doesn't open",
+   "xe": "In freezing weather, even a routine refueling can turn into a problem if the fuel tank cap doesn't open. In winter, drivers may face an unpleasant situation: they need to refuel the car, but the fuel tank flap doesn't..."
+  },
   {
    "id": "n90b7ba9ec9",
    "d": "2026-12-20",
