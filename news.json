@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-20T05:24:23Z",
+ "updated": "2026-12-20T09:24:47Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n90b7ba9ec9",
+   "d": "2026-12-20",
+   "tm": "09:27",
+   "t": "Кабмін закликали жорстко карати водіїв за яскраві фари: в петиції назвали суму штрафу",
+   "x": "Українці закликали Кабінет Міністрів кардинально посилити покарання за використання нештатних LED та ксенонових ламп у фарах.",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/kabmin-zaklikali-zrobiti-shtrafi-za-slipuchi-fari-ksenon-shho_n3226787",
+   "k": "law",
+   "te": "The Cabinet of Ministers was urged to impose severe penalties on drivers for bright headlights: the petition specified the amount of the fine",
+   "xe": "Ukrainians have called on the Cabinet of Ministers to radically increase penalties for the use of non-standard LED and xenon lamps in headlights."
+  },
+  {
+   "id": "n04a22c2ee0",
+   "d": "2026-12-20",
+   "tm": "07:34",
+   "t": "Що слід зробити в авто перед сильними морозами: водії часто забувають про один елемент",
+   "x": "Ця деталь під час сильних морозів може коштувати водіям серйозних поломок двигуна та дорогого ремонту.",
+   "s": "УНІАН",
+   "u": "https://www.unian.ua/economics/auto/yak-pidgotuvati-avtomobil-do-silnih-moroziv-povniy-perelik-perevirok-vid-ekspertiv-13596837.html",
+   "k": "auto",
+   "te": "What to do in the car before severe frosts: drivers often forget about one thing",
+   "xe": "During severe frosts, this part can cost drivers serious engine breakdowns and expensive repairs."
+  },
   {
    "id": "n7aca8708b2",
    "d": "2026-12-20",
@@ -10,7 +34,9 @@
    "x": "Захисний чохол здається простим способом уберегти автомобіль, який стоїть просто неба, від пилу, опадів та сонця. Проте на практиці така накидка нерідко шкодить кузову.",
    "s": "Finance.ua",
    "u": "https://news.finance.ua/ua/chomu-ne-varto-korystuvatysya-avtomobil-nymy-chohlamy",
-   "k": "auto"
+   "k": "auto",
+   "te": "Why you shouldn't use car covers",
+   "xe": "A protective cover seems like an easy way to protect a car parked outdoors from dust, precipitation, and the sun. However, in practice, such a cover often damages the body."
   },
   {
    "id": "nd5bcb09f27",
