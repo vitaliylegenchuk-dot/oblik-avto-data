@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-18",
-  "checked": "2026-12-19",
+  "checked": "2026-12-20",
   "currency": "UAH",
   "unit": "л",
   "source": "Середні ціни по Україні, Консалтингова група А-95 (за даними kurs.com.ua)",
@@ -1372,9 +1372,9 @@
     }
   ],
   "a100": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "source": "Середня по мережах UPG, ОККО, WOG, SOCAR, KLO (Главком); Мінфін середню ціну А-100 не рахує",
-    "source_url": "https://glavcom.ua/economics/personal-money/tsini-na-palne-19-hrudnja-2026-skilki-koshtujut-benzin-dizel-ta-haz-na-azs-1163303.html"
+    "source_url": "https://glavcom.ua/economics/personal-money/tsini-na-palne-20-hrudnja-2026-skilki-koshtujut-benzin-dizel-ta-haz-na-azs-1163462.html"
   },
   "history_note": "Середні ціни Мінфіну (Консалтингова група А-95): до 14.09.2026 — один запис на тиждень і перший день місяця, далі — щодня (робочі дні)."
 }
