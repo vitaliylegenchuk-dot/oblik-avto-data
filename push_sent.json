@@ -3,7 +3,9 @@
 "cherkasy:fog:2026-12-21T07",
 "chernihiv:fog:2026-12-21T10",
 "chernivtsi:fog:2026-12-21T08",
+"chernivtsi:fog:2026-12-21T17",
 "ivano-frankivsk:fog:2026-12-21T07",
+"ivano-frankivsk:fog:2026-12-21T17",
 "ivano-frankivsk:ice:2026-12-21T03",
 "kharkiv:fog:2026-12-21T07",
 "kharkiv:fog:2026-12-21T21",
@@ -19,6 +21,7 @@
 "rivne:fog:2026-12-21T19",
 "sumy:fog:2026-12-21T10",
 "ternopil:fog:2026-12-21T09",
+"ternopil:fog:2026-12-21T17",
 "uman:fog:2026-12-21T07",
 "zaporizhzhia:fog:2026-12-21T07",
 "zhytomyr:fog:2026-12-21T07"
