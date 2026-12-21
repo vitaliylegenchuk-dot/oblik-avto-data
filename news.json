@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-21T05:24:15Z",
+ "updated": "2026-12-21T09:24:22Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n4e50ba8195",
+   "d": "2026-12-21",
+   "tm": "09:02",
+   "t": "Зі Швейцарії до Тростянця: чому водіям 13 автобусів на метані заборонили брати плату за проїзд",
+   "x": "Швейцарський Берн продовжує допомагати українському Тростянцю відновлювати громадський транспорт. 17 грудня 2026 року зі столиці Швейцарії до міста на Сумщині вирушили ще три автобуси комунального перевізника Bernmobil.",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/auto/zi_shveitsarii_do_trostiantsia_chomu_vodiiam_13_avtobusiv_na_metani_zaboronyly_braty_platu_za_proizd_n78872",
+   "k": "auto",
+   "te": "From Switzerland to Trostyanets: why drivers of 13 methane-powered buses were banned from charging fares",
+   "xe": "The Swiss city of Bern continues to help the Ukrainian town of Trostyanets restore its public transport. On December 17, 2023, three more buses from the public transport operator Bernmobil departed from the Swiss capital to the town in the Sumy region."
+  },
+  {
+   "id": "na217067188",
+   "d": "2026-12-21",
+   "tm": "08:19",
+   "t": "Ксенон і LED у фарах авто сліплять водіїв: чи є законна альтернатива",
+   "x": "Стрічками новин прокотилося повідомлення про посилення відповідальності за фари, які засліплюють інших водіїв. Чи розуміє сам автор петиції до Кабміну, яку купу проблем він розворушив і чому це стосується кожного водія?",
+   "s": "РБК-Україна",
+   "u": "https://auto.rbc.ua/rus/news/ksenon-i-led-shcho-sliplyat-vodiyiv-chi-e-1797630555.html",
+   "k": "law",
+   "te": "Xenon and LED lights in car headlights blind drivers: is there a legal alternative?",
+   "xe": "News feeds have been filled with reports about increased liability for headlights that blind other drivers. Does the author of the petition to the Cabinet of Ministers himself understand what a lot of problems he has stirred up and why this concerns every driver?"
+  },
   {
    "id": "n2ac9ca42c4",
    "d": "2026-12-21",
@@ -27,6 +51,18 @@
    "xe": "With the onset of winter, emergency responders are increasingly warning drivers and pedestrians about deteriorating weather conditions that can cause road accidents."
   },
   {
+   "id": "n8494492f28",
+   "d": "2026-12-20",
+   "tm": "20:15",
+   "t": "Після ударів по мосту через Керченську протоку в Криму зросла потреба в продуктах, воді та пальному: ЦНС",
+   "x": "Порушення транспортного сполучення після серії ударів по мосту через Керченську протоку спричинило зростання попиту на пальне, продукти харчування та питну воду у Криму. Місцеві жителі намагаються робити запаси",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/crimea/1467895-pisla-udariv-po-mostu-cerez-kercensku-protoku-v-krimu-zrosla-potreba-v-produktah-vodi-ta-palnomu-cns/",
+   "k": "fuel",
+   "te": "Following the strikes on the bridge over the Kerch Strait, the need for food, water, and fuel has increased in Crimea: CACI",
+   "xe": "The disruption of transport links following a series of strikes on the bridge across the Kerch Strait has led to an increase in demand for fuel, food, and drinking water in Crimea. Local residents are trying to stockpile supplies."
+  },
+  {
    "id": "nea6189b786",
    "d": "2026-12-20",
    "tm": "20:14",
@@ -37,18 +73,6 @@
    "k": "auto",
    "te": "Hazardous weather to affect Kyiv and the region: rescuers appeal to drivers",
    "xe": "The fog warning in the capital will be in effect until the end of the day on December 20, as well as during the night and morning of December 21."
-  },
-  {
-   "id": "n94776baf0e",
-   "d": "2026-12-20",
-   "tm": "17:47",
-   "t": "Lamborghini за 25,5 млн і Skoda за 20 тисяч: які авто розмитнювали на Волині у 2026 році",
-   "x": "У 2026 році на Волинській митниці оформили майже 69,5 тисячі автомобілів. Найдорожчим став Lamborghini за 25,56 млн грн. Які марки найпопулярніші?",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/lutsk/1466720-lamborghini-za-255-mln-i-skoda-za-20-tisac-aki-avto-rozmitnuvali-na-volini-u-2026-roci/",
-   "k": "market",
-   "te": "A Lamborghini for 25.5 million and a Škoda for 20 thousand: what cars were cleared through customs in Volyn in 2023",
-   "xe": "In 2026, almost 69,500 cars were cleared at the Volyn Customs. The most expensive was a Lamborghini, priced at UAH 25.56 million. Which brands are the most popular?"
   },
   {
    "id": "ne9c925afcd",
