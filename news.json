@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T13:18:10Z",
+ "updated": "2026-12-21T13:24:53Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
   {
@@ -10,7 +10,9 @@
    "x": "Український паливний ринок зіткнувся з несподіваними викликами на тлі коливань світових котирувань та зимових холодів. Ситуація на заправках найближчим часом може розвиватися за непростим для гаманців водіїв сценарієм.",
    "s": "24 Канал",
    "u": "https://24tv.ua/tsini-dizpalne-ukrayini-chomu-palne-dorozhchaye-yakoyi-vono-yakosti_n3230278",
-   "k": "fuel"
+   "k": "fuel",
+   "te": "Fuel prices in Ukraine: why diesel is getting more expensive and whether it can withstand the cold",
+   "xe": "The Ukrainian fuel market has faced unexpected challenges amid fluctuations in global prices and winter cold. In the near future, the situation at gas stations may develop according to a scenario that is not easy on drivers' wallets."
   },
   {
    "id": "n67ff8cedde",
@@ -20,7 +22,9 @@
    "x": "Volvo прагне зробити заряджання електромобілів або плагін-гібридів у домашніх умовах доступнішим, пропонуючи водіям кешбек за підключення автомобіля до мережі.",
    "s": "Autogeek",
    "u": "https://autogeek.com.ua/volvo-vprovadzhuye-keshbek-za-domashnyu-zaryadku-elektromobiliv-pro-yaki-sumy-jdetsya/",
-   "k": "ev"
+   "k": "ev",
+   "te": "Volvo introduces cashback for home charging of electric vehicles: what amounts are involved",
+   "xe": "Volvo aims to make charging electric vehicles or plug-in hybrids at home more affordable by offering drivers cashback for connecting their car to the grid."
   },
   {
    "id": "n4e50ba8195",
