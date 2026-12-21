@@ -1,7 +1,43 @@
 {
- "updated": "2026-12-20T17:24:16Z",
+ "updated": "2026-12-21T05:24:15Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n2ac9ca42c4",
+   "d": "2026-12-21",
+   "tm": "06:46",
+   "t": "У Німеччині запровадять обмеження цін на пальне",
+   "x": "У Німеччині запровадять нові правила формування цін на пальне. З 6 січня автозаправні станції працюватимуть за обмеженнями, покликаними стримувати різке подорожчання бензину та дизеля.",
+   "s": "Finance.ua",
+   "u": "https://news.finance.ua/ua/u-nimechchyni-zaprovadyat-obmezhennya-cin-na-pal-ne",
+   "k": "fuel",
+   "te": "Germany to introduce fuel price caps",
+   "xe": "New rules for fuel pricing will be introduced in Germany. Starting from January 6, gas stations will operate under restrictions designed to curb a sharp rise in gasoline and diesel prices."
+  },
+  {
+   "id": "n13c8badb41",
+   "d": "2026-12-21",
+   "tm": "03:24",
+   "t": "Як швидкість і стан дороги впливають на гальмування автомобіля",
+   "x": "З приходом зими рятувальники все частіше попереджають водіїв та пішоходів про погіршення погодних умов, які можуть стати причиною аварій на дорозі.",
+   "s": "Finance.ua",
+   "u": "https://news.finance.ua/ua/yak-shvydkist-i-stan-dorohy-vplyvayut-na-hal-muvannya-avtomobilya",
+   "k": "road",
+   "te": "How speed and road conditions affect vehicle braking",
+   "xe": "With the onset of winter, emergency responders are increasingly warning drivers and pedestrians about deteriorating weather conditions that can cause road accidents."
+  },
+  {
+   "id": "nea6189b786",
+   "d": "2026-12-20",
+   "tm": "20:14",
+   "t": "Небезпечна погода накриє Київ та область: рятувальники звернулися до водіїв",
+   "x": "Попередження про туман у столиці діятиме до кінця доби 20 грудня, а також уночі та вранці 21 грудня.",
+   "s": "ТСН",
+   "u": "https://kyiv.tsn.ua/kyiv/nebezpechna-pohoda-nakryye-kyyiv-ta-oblast-riatuvalnyky-zvernulysia-do-vodiyiv-3248783.html",
+   "k": "auto",
+   "te": "Hazardous weather to affect Kyiv and the region: rescuers appeal to drivers",
+   "xe": "The fog warning in the capital will be in effect until the end of the day on December 20, as well as during the night and morning of December 21."
+  },
   {
    "id": "n94776baf0e",
    "d": "2026-12-20",
