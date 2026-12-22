@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-21T13:24:53Z",
+ "updated": "2026-12-22T05:24:20Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "nff14c21356",
+   "d": "2026-12-22",
+   "tm": "06:22",
+   "t": "Скільки коштує отримати водійське посвідчення у 2027 році: навчання, іспити та оформлення документів",
+   "x": "Майбутні водії можуть самостійно вивчати теорію, а загальна вартість отримання посвідчення залежить від розцінок автошколи та кількості спроб складання іспитів Витрати на отримання першого водійського посвідчення в…",
+   "s": "РБК-Україна",
+   "u": "https://styler.rbc.ua/rus/useful/skilki-koshtue-otrimati-vodiyske-posvidchennya-1797857304.html",
+   "k": "docs",
+   "te": "How much does it cost to get a driver's license in 2027: training, exams, and paperwork",
+   "xe": "Future drivers can study the theory on their own, and the total cost of obtaining a license depends on the driving school's rates and the number of attempts to pass the exams. The cost of obtaining the first driver's license in…"
+  },
+  {
+   "id": "n35f3a78cd3",
+   "d": "2026-12-22",
+   "tm": "06:20",
+   "t": "Українські трейдери поскаржилися на якість грецького дизельного пального",
+   "x": "Учасники паливного ринку України заявили, що морозостійкість дизелю з Греції не відповідає заявленим характеристикам.",
+   "s": "Finance.ua",
+   "u": "https://news.finance.ua/ua/ukrains-ki-treydery-poskarzhylysya-na-yakist-hrec-koho-dyzel-noho-pal-noho",
+   "k": "fuel",
+   "te": "Ukrainian traders complained about the quality of Greek diesel fuel",
+   "xe": "Participants in the Ukrainian fuel market have stated that the cold resistance of diesel fuel from Greece does not meet the declared specifications."
+  },
   {
    "id": "nc1226725c8",
    "d": "2026-12-21",
