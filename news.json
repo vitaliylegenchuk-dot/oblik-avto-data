@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-22T09:23:31Z",
+ "updated": "2026-12-22T17:24:03Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n1a2a84d2cf",
+   "d": "2026-12-22",
+   "tm": "18:15",
+   "t": "Бійці ГУР вивели з ладу автомобільний міст між Генічеськом та Арабатською стрілкою",
+   "x": "Оператори далекобійних засобів Департаменту активних дій Головного управління розвідки Міністерства оборони України 21 грудня завдали успішних ударів по автомобільному мосту між Генічеськом та Арабатською стрілкою, рух…",
+   "s": "Укрінформ",
+   "u": "https://www.ukrinform.ua/rubric-ato/4197977-bijci-gur-viveli-z-ladu-avtomobilnij-mist-miz-geniceskom-ta-arabatskou-strilkou.html",
+   "k": "auto",
+   "te": "GUR fighters disabled the road bridge between Henichesk and the Arabat Spit.",
+   "xe": "On December 21, operators of long-range weapons from the Department of Active Operations of the Main Intelligence Directorate of the Ministry of Defense of Ukraine successfully struck the road bridge between Henichesk and the Arabat Spit, disrupting traffic…"
+  },
+  {
+   "id": "n3b02f86cdd",
+   "d": "2026-12-22",
+   "tm": "16:42",
+   "t": "Бронювання до 95%: уряд розширив можливості бронювання водіїв громадського транспорту",
+   "x": "Критично важливі перевізники, які працюють у межах програми, зможуть бронювати не менше 95% працівників замість загального ліміту до 50%. Нові правила поширюються на автобусні маршрути та міський електротранспорт",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/1468758-bronuvanna-do-95-urad-rozsiriv-mozlivosti-bronuvanna-vodiiv-gromadskogo-transportu/",
+   "k": "auto",
+   "te": "Deferments up to 95%: The government has expanded deferment options for public transport drivers",
+   "xe": "Critically important carriers operating within the program will be able to reserve at least 95% of their employees instead of the general limit of up to 50%. The new rules apply to bus routes and urban electric transport"
+  },
   {
    "id": "n3a9dd50cac",
    "d": "2026-12-22",
