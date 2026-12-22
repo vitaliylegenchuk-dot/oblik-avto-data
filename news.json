@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-22T05:24:20Z",
+ "updated": "2026-12-22T09:23:31Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n3a9dd50cac",
+   "d": "2026-12-22",
+   "tm": "10:00",
+   "t": "В яких регіонах України найбільше купують електромобілі (інфографіка)",
+   "x": "У листопаді 2026 року український автопарк поповнили понад 4,6 тисячі автомобілів на електротязі (BEV).",
+   "s": "Finance.ua",
+   "u": "https://news.finance.ua/ua/v-yakyh-rehionah-ukrainy-naybil-she-kupuyut-elektromobili-infohrafika",
+   "k": "ev",
+   "te": "Which regions of Ukraine buy the most electric vehicles (infographic)",
+   "xe": "In November 2026, the Ukrainian vehicle fleet was expanded by over 4,600 battery electric vehicles (BEVs)."
+  },
   {
    "id": "nff14c21356",
    "d": "2026-12-22",
