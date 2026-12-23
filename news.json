@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-23T12:30:55Z",
+ "updated": "2026-12-23T13:23:59Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
   {
-   "id": "n6fde4dd39e",
+   "id": "n4e3585581b",
    "d": "2026-12-23",
-   "tm": "14:05",
-   "t": "Безкоштовний транспорт в Україні дивує: водії та кондуктори ошелешили змінами: відео",
-   "x": "На Дніпропетровщині за тиждень безкоштовним транспортом скористалися понад 3 млн пасажирів. Як працюють кондуктори в Кам’янському, чому в Павлограді проїзд досі платний та що кажуть у міськраді Дніпра",
-   "s": "ТСН",
-   "u": "https://tsn.ua/exclusive/bezkoshtovnyy-transport-v-ukrayini-dyvuye-vodiyi-ta-konduktory-osheleshyly-zminamy-video-3251087.html",
+   "tm": "15:05",
+   "t": "Продавці, водії та різноробочі очолили рейтинги найбільш затребуваних професій у 2026 році: яку зарплату пропонують",
+   "x": "Продавці та водії стали найзатребуванішими працівниками в Україні у 2026 році.",
+   "s": "Finance.ua",
+   "u": "https://news.finance.ua/ua/prodavci-vodii-ta-riznorobochi-ocholyly-reytynhy-naybil-sh-zatrebuvanyh-profesiy-u-2026-roci-yaku-zarplatu-proponuyut",
    "k": "auto",
-   "te": "Free transportation in Ukraine is surprising: drivers and conductors are stunned by the changes: video",
-   "xe": "In the Dnipropetrovsk region, over 3 million passengers used free transport in a week. How conductors work in Kamianske, why fares are still charged in Pavlohrad, and what the Dnipro City Council says"
+   "te": "Salespeople, drivers, and general laborers top the list of the most in-demand professions in 2026: what salaries are being offered?",
+   "xe": "Salespeople and drivers became the most sought-after workers in Ukraine in 2026."
   },
   {
    "id": "nd9665c1a45",
