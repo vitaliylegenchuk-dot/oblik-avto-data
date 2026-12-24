@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-24T09:24:44Z",
+ "updated": "2026-12-24T19:36:27Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n635a16c348",
+   "d": "2026-12-24",
+   "tm": "21:00",
+   "t": "Старі шини в Україні: як заробити на вживаній гумі та не влетіти на штрафи",
+   "x": "Сезонна заміна гуми щороку змушує автовласників шукати способи позбутися накопичених у гаражі покришок.",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/stari-shini-ukrayini-yak-zarobiti-vzhivaniy-gumi-uniknuti-shtrafiv_n3231227",
+   "k": "law",
+   "te": "Used tires in Ukraine: how to make money on used tires and avoid fines",
+   "xe": "Seasonal tire replacement every year forces car owners to look for ways to get rid of the tires accumulated in the garage."
+  },
   {
    "id": "nad8fd7a09b",
    "d": "2026-12-24",
@@ -25,18 +37,6 @@
    "k": "auto",
    "te": "Drivers are warned by an unusual sign with a black cross: what does it mean?",
    "xe": "Even experienced drivers don't always know the meaning of all road signs."
-  },
-  {
-   "id": "n4b6d29b145",
-   "d": "2026-12-24",
-   "tm": "10:45",
-   "t": "Ми просто не розуміємо? Volvo стверджує, що сенсорні екрани майже не відволікають водіїв",
-   "x": "Мікаель Люнг Ауст, старший технічний керівник з безпеки Volvo, розповів, що час, який водії витрачають, відводячи погляд від дороги, не змінився порівняно з часами до появи сенсорних екранів.",
-   "s": "NV Авто",
-   "u": "https://nv.ua/ukr/auto/news/sensorni-ekrani-v-avto-yak-vplivayut-na-uvagu-vodijiv-ta-bezpeku-dosvid-volvo-50670639.html",
-   "k": "auto",
-   "te": "Do we just not understand? Volvo claims that touchscreens hardly distract drivers",
-   "xe": "Mikael Ljung Aust, Volvo's Senior Technical Safety Manager, said that the time drivers spend looking away from the road has not changed compared to the time before the advent of touchscreens."
   },
   {
    "id": "n2ccd0724c2",
