@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-23T13:23:59Z",
+ "updated": "2026-12-24T05:24:41Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n21d60dc284",
+   "d": "2026-12-24",
+   "tm": "01:58",
+   "t": "Дорожній вказівник зі знаком питання вводить водіїв в оману: що він насправді означає",
+   "x": "Він часто спантеличує водіїв у дорозі, хоча насправді він дуже корисний для туристів.",
+   "s": "УНІАН",
+   "u": "https://www.unian.ua/curiosities/siniy-dorozhniy-vkazivnik-zi-znakom-zapitannya-shcho-vin-oznachaye-na-dorogah-13600695.html",
+   "k": "road",
+   "te": "A road sign with a question mark confuses drivers: what it actually means",
+   "xe": "It often confuses drivers on the road, although in reality it is very useful for tourists."
+  },
+  {
+   "id": "na3ff67209f",
+   "d": "2026-12-24",
+   "tm": "00:32",
+   "t": "Toyota планує виробити 10 млн автомобілів у 2027 році",
+   "x": "Компанія Toyota Motor планує виробити 10 млн автомобілів у світі у 2027 році, що приблизно на 3% перевищує прогнозований показник цьогорічного випуску (9,7 млн машин).",
+   "s": "Finance.ua",
+   "u": "https://news.finance.ua/ua/toyota-planuye-vyrobyty-10-mln-avtomobiliv-u-2027-roci",
+   "k": "auto",
+   "te": "Toyota plans to produce 10 million cars in 2027",
+   "xe": "Toyota Motor plans to produce 10 million cars worldwide in 2027, which is about 3% higher than the projected figure for this year's production (9.7 million cars)."
+  },
   {
    "id": "n4e3585581b",
    "d": "2026-12-23",
