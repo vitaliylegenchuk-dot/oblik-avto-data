@@ -1,7 +1,55 @@
 {
- "updated": "2026-12-24T05:24:41Z",
+ "updated": "2026-12-24T09:24:44Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "nad8fd7a09b",
+   "d": "2026-12-24",
+   "tm": "11:23",
+   "t": "Кабмін виділить одній області 46 млн гривень на пальне для генераторів",
+   "x": "Херсонська область отримає 46 млн гривень із резервного фонду державного бюджету на закупівлю пального для генераторів на тлі постійних російських атак по місцевій ТЕЦ.",
+   "s": "Finance.ua",
+   "u": "https://news.finance.ua/ua/kabmin-vydilyt-odniy-oblasti-46-mln-hryven-na-pal-ne-dlya-heneratoriv",
+   "k": "fuel",
+   "te": "The Cabinet of Ministers will allocate UAH 46 million to one region for fuel for generators",
+   "xe": "The Kherson region will receive UAH 46 million from the reserve fund of the state budget to purchase fuel for generators amid constant Russian attacks on the local thermal power plant."
+  },
+  {
+   "id": "n180108f3f4",
+   "d": "2026-12-24",
+   "tm": "11:00",
+   "t": "Водіїв попереджають незвичайним знаком із чорним хрестом: що він означає",
+   "x": "Навіть досвідчені водії не завжди знають значення всіх дорожніх знаків.",
+   "s": "УНІАН",
+   "u": "https://www.unian.ua/curiosities/dorozhniy-znak-iz-chornim-hrestom-u-chervonomu-trikutniku-shcho-vin-oznachaye-i-yak-ruhatisya-13601211.html",
+   "k": "auto",
+   "te": "Drivers are warned by an unusual sign with a black cross: what does it mean?",
+   "xe": "Even experienced drivers don't always know the meaning of all road signs."
+  },
+  {
+   "id": "n4b6d29b145",
+   "d": "2026-12-24",
+   "tm": "10:45",
+   "t": "Ми просто не розуміємо? Volvo стверджує, що сенсорні екрани майже не відволікають водіїв",
+   "x": "Мікаель Люнг Ауст, старший технічний керівник з безпеки Volvo, розповів, що час, який водії витрачають, відводячи погляд від дороги, не змінився порівняно з часами до появи сенсорних екранів.",
+   "s": "NV Авто",
+   "u": "https://nv.ua/ukr/auto/news/sensorni-ekrani-v-avto-yak-vplivayut-na-uvagu-vodijiv-ta-bezpeku-dosvid-volvo-50670639.html",
+   "k": "auto",
+   "te": "Do we just not understand? Volvo claims that touchscreens hardly distract drivers",
+   "xe": "Mikael Ljung Aust, Volvo's Senior Technical Safety Manager, said that the time drivers spend looking away from the road has not changed compared to the time before the advent of touchscreens."
+  },
+  {
+   "id": "n2ccd0724c2",
+   "d": "2026-12-24",
+   "tm": "07:36",
+   "t": "Обмін першого посвідчення водія після двох років: кому доведеться повторно складати іспити",
+   "x": "Кількість порушень правил дорожнього руху протягом перших двох років впливає на процедуру отримання постійного посвідчення Перше водійське посвідчення в Україні видають строком на два роки незалежно від відкритої…",
+   "s": "РБК-Україна",
+   "u": "https://styler.rbc.ua/rus/useful/obmin-pershogo-posvidchennya-vodiya-pislya-1798031469.html",
+   "k": "docs",
+   "te": "Renewal of the first driver's license after two years: who will have to retake the exams",
+   "xe": "The number of traffic violations during the first two years affects the procedure for obtaining a permanent driver's license. The first driver's license in Ukraine is issued for a period of two years, regardless of the category obtained…"
+  },
   {
    "id": "n21d60dc284",
    "d": "2026-12-24",
@@ -13,18 +61,6 @@
    "k": "road",
    "te": "A road sign with a question mark confuses drivers: what it actually means",
    "xe": "It often confuses drivers on the road, although in reality it is very useful for tourists."
-  },
-  {
-   "id": "na3ff67209f",
-   "d": "2026-12-24",
-   "tm": "00:32",
-   "t": "Toyota планує виробити 10 млн автомобілів у 2027 році",
-   "x": "Компанія Toyota Motor планує виробити 10 млн автомобілів у світі у 2027 році, що приблизно на 3% перевищує прогнозований показник цьогорічного випуску (9,7 млн машин).",
-   "s": "Finance.ua",
-   "u": "https://news.finance.ua/ua/toyota-planuye-vyrobyty-10-mln-avtomobiliv-u-2027-roci",
-   "k": "auto",
-   "te": "Toyota plans to produce 10 million cars in 2027",
-   "xe": "Toyota Motor plans to produce 10 million cars worldwide in 2027, which is about 3% higher than the projected figure for this year's production (9.7 million cars)."
   },
   {
    "id": "n4e3585581b",
