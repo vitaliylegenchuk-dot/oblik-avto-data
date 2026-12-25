@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-24T19:36:27Z",
+ "updated": "2026-12-25T05:24:31Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n99490b4b13",
+   "d": "2026-12-25",
+   "tm": "04:33",
+   "t": "Audi знімає з продажу ще одне авто (причини)",
+   "x": "Audi вирішила припинити продажі електричних кросоверів Q4 e-tron і Q4 Sportback e-tron на американському ринку з 2027 модельного року.",
+   "s": "Finance.ua",
+   "u": "https://news.finance.ua/ua/audi-znimaye-z-prodazhu-shhe-odne-avto-prychyny",
+   "k": "market",
+   "te": "Audi withdraws another car from sale (reasons)",
+   "xe": "Audi has decided to discontinue sales of the Q4 e-tron and Q4 Sportback e-tron electric crossovers in the U.S. market starting from the 2027 model year."
+  },
+  {
+   "id": "n550001acea",
+   "d": "2026-12-25",
+   "tm": "01:20",
+   "t": "У Мінінфраструктури пояснили умови бронювання водіїв вантажних автомобілів",
+   "x": "Водії, які виконують вантажні перевезення в межах України, мають право на бронювання від мобілізації за умови, що їхній роботодавець відповідає галузевим вимогам щодо критичності.",
+   "s": "Укрінформ",
+   "u": "https://www.ukrinform.ua/rubric-society/4198731-u-mininfrastrukturi-poasnili-umovi-bronuvanna-vodiiv-vantaznih-avtomobiliv.html",
+   "k": "auto",
+   "te": "The Ministry of Infrastructure explained the conditions for deferment of truck drivers",
+   "xe": "Drivers who carry out freight transportation within Ukraine are eligible for deferment from mobilization, provided that their employer meets the industry requirements for critical importance."
+  },
   {
    "id": "n635a16c348",
    "d": "2026-12-24",
