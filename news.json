@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-25T12:25:21Z",
+ "updated": "2026-12-25T17:23:42Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n6280094718",
+   "d": "2026-12-25",
+   "tm": "19:00",
+   "t": "Як заощадити до 600 гривень на заправці: чому на одних АЗС пальне значно дорожче, ніж на інших",
+   "x": "На українських АЗС однакове пальне продають за різними цінами. Як формується цінова політика операторів і чи зміниться ситуація на паливному ринку з початку 2027 року, читайте далі. Повний текст новини",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/tsini-bak-palnogo-ukrayini-chomu-azs-rizni-tsini-palne_n3232968",
+   "k": "fuel"
+  },
+  {
+   "id": "nf928a0c89f",
+   "d": "2026-12-25",
+   "tm": "18:00",
+   "t": "Справи про порушення ПДР в Україні розглядатиме судовий ШІ-помічник",
+   "x": "Уряд підтримав запуск пілотного проєкту судового ШІ-помічника, який дозволить розглядати типові справи щодо порушення правил дорожнього руху без участі водіїв у залі суду.",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/auto/spravy_z_porushennia_pdr_v_ukraini_rozhliadatyme_sudovyi_shi_pomichnyk_n79071",
+   "k": "law"
+  },
   {
    "id": "n045795437c",
    "d": "2026-12-25",
@@ -25,30 +45,6 @@
    "k": "law",
    "te": "AI will help judges fine Ukrainians for traffic violations",
    "xe": "Drivers will not have to attend hearings for common violations if they agree with the report. Everything can be resolved online, and the draft decision of the judge will be prepared by artificial intelligence."
-  },
-  {
-   "id": "n1b54c5a893",
-   "d": "2026-12-25",
-   "tm": "09:05",
-   "t": "Нафта може суттєво подешевшати у 2027 році: чи відчують це українські водії",
-   "x": "Світовий ринок \"чорного золота\" у 2027 році може зіткнутися із суттєвим надлишком пропозиції, що створюватиме передумови для поступового зниження цін.",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/tsini-naftu-2027-mozhe-podeshevshati-brent-chogo-chekati-ukrayintsyam_n3230437",
-   "k": "market",
-   "te": "Oil prices may drop significantly in 2027: Will Ukrainian drivers feel it?",
-   "xe": "The global market for \"black gold\" may face a significant oversupply in 2027, which will create the preconditions for a gradual decline in prices."
-  },
-  {
-   "id": "nc08eaf1a04",
-   "d": "2026-12-25",
-   "tm": "09:02",
-   "t": "Бензин чи гібрид: коли окупиться доплата за вживаний Toyota RAV4",
-   "x": "Гібридний Toyota RAV4 2020 року за пробігу 20 тис. км може заощадити близько 28 тис. грн на бензині за рік.",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/auto/benzyn_chy_hibryd_koly_okupytsia_doplata_za_vzhyvanyi_toyota_rav4_n79027",
-   "k": "fuel",
-   "te": "Gasoline or hybrid: when will the extra cost for a used Toyota RAV4 pay off?",
-   "xe": "A 2020 Toyota RAV4 hybrid with a mileage of 20,000 km can save about UAH 28,000 on gasoline per year."
   },
   {
    "id": "n550001acea",
