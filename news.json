@@ -1,18 +1,42 @@
 {
- "updated": "2026-12-25T05:24:31Z",
+ "updated": "2026-12-25T09:24:10Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
   {
-   "id": "n99490b4b13",
+   "id": "na3e5b07266",
    "d": "2026-12-25",
-   "tm": "04:33",
-   "t": "Audi знімає з продажу ще одне авто (причини)",
-   "x": "Audi вирішила припинити продажі електричних кросоверів Q4 e-tron і Q4 Sportback e-tron на американському ринку з 2027 модельного року.",
-   "s": "Finance.ua",
-   "u": "https://news.finance.ua/ua/audi-znimaye-z-prodazhu-shhe-odne-avto-prychyny",
+   "tm": "10:54",
+   "t": "ШІ допомагатиме суддям штрафувати українців за порушення ПДР",
+   "x": "Водіям не доведеться їхати на засідання через типові порушення, якщо вони згодні з протоколом. Усе можна буде вирішити онлайн, а чернетку рішення судді підготує штучний інтелект.",
+   "s": "РБК-Україна",
+   "u": "https://www.rbc.ua/rus/news/shi-dopomagatime-suddyam-shtrafuvati-ukrayintsiv-1798188840.html",
+   "k": "law",
+   "te": "AI will help judges fine Ukrainians for traffic violations",
+   "xe": "Drivers will not have to attend hearings for common violations if they agree with the report. Everything can be resolved online, and the draft decision of the judge will be prepared by artificial intelligence."
+  },
+  {
+   "id": "n1b54c5a893",
+   "d": "2026-12-25",
+   "tm": "09:05",
+   "t": "Нафта може суттєво подешевшати у 2027 році: чи відчують це українські водії",
+   "x": "Світовий ринок \"чорного золота\" у 2027 році може зіткнутися із суттєвим надлишком пропозиції, що створюватиме передумови для поступового зниження цін.",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/tsini-naftu-2027-mozhe-podeshevshati-brent-chogo-chekati-ukrayintsyam_n3230437",
    "k": "market",
-   "te": "Audi withdraws another car from sale (reasons)",
-   "xe": "Audi has decided to discontinue sales of the Q4 e-tron and Q4 Sportback e-tron electric crossovers in the U.S. market starting from the 2027 model year."
+   "te": "Oil prices may drop significantly in 2027: Will Ukrainian drivers feel it?",
+   "xe": "The global market for \"black gold\" may face a significant oversupply in 2027, which will create the preconditions for a gradual decline in prices."
+  },
+  {
+   "id": "nc08eaf1a04",
+   "d": "2026-12-25",
+   "tm": "09:02",
+   "t": "Бензин чи гібрид: коли окупиться доплата за вживаний Toyota RAV4",
+   "x": "Гібридний Toyota RAV4 2020 року за пробігу 20 тис. км може заощадити близько 28 тис. грн на бензині за рік.",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/auto/benzyn_chy_hibryd_koly_okupytsia_doplata_za_vzhyvanyi_toyota_rav4_n79027",
+   "k": "fuel",
+   "te": "Gasoline or hybrid: when will the extra cost for a used Toyota RAV4 pay off?",
+   "xe": "A 2020 Toyota RAV4 hybrid with a mileage of 20,000 km can save about UAH 28,000 on gasoline per year."
   },
   {
    "id": "n550001acea",
