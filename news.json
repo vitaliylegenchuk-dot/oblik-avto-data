@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:48:41Z",
+ "updated": "2026-12-26T13:23:50Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
   {
@@ -59,7 +59,8 @@
    "s": "24 Канал",
    "u": "https://24tv.ua/tsini-bak-palnogo-ukrayini-chomu-azs-rizni-tsini-palne_n3232968",
    "k": "fuel",
-   "te": "How to save up to UAH 600 at the gas station: why fuel is much more expensive at some gas stations than at others"
+   "te": "How to save up to UAH 600 at the gas station: why fuel is much more expensive at some gas stations than at others",
+   "xe": "At Ukrainian gas stations, the same fuel is sold at different prices. Read on to find out how operators' pricing policies are shaped and whether the situation in the fuel market will change from the beginning of 2027. Full text of the news item"
   },
   {
    "id": "nf928a0c89f",
@@ -69,7 +70,9 @@
    "x": "Уряд підтримав запуск пілотного проєкту судового ШІ-помічника, який дозволить розглядати типові справи щодо порушення правил дорожнього руху без участі водіїв у залі суду.",
    "s": "24 Канал",
    "u": "https://24tv.ua/auto/spravy_z_porushennia_pdr_v_ukraini_rozhliadatyme_sudovyi_shi_pomichnyk_n79071",
-   "k": "law"
+   "k": "law",
+   "te": "Cases of traffic violations in Ukraine will be handled by an AI judicial assistant",
+   "xe": "The government has supported the launch of a pilot project for an AI judicial assistant, which will enable the handling of typical traffic violation cases without the drivers' presence in the courtroom."
   },
   {
    "id": "n045795437c",
