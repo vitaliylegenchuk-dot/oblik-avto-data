@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-26T05:24:02Z",
+ "updated": "2026-12-26T11:48:41Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "nc7b87a421b",
+   "d": "2026-12-26",
+   "tm": "13:46",
+   "t": "Бензин може подешевшати до 60 грн за літр: експерт спрогнозував падіння цін у 2027 році",
+   "x": "З початку листопада вартість пального в Україні вже знизилася на 15 гривень за літр.",
+   "s": "УНІАН",
+   "u": "https://www.unian.ua/economics/energetics/cini-na-benzin-v-ukrajini-mozhut-vpasti-ekspert-zrobiv-prognoz-13603314.html",
+   "k": "fuel",
+   "te": "Gasoline could drop to UAH 60 per liter: expert predicts price decline in 2027",
+   "xe": "Since the beginning of November, the price of fuel in Ukraine has already dropped by 15 hryvnias per liter."
+  },
+  {
+   "id": "nf7a49feab4",
+   "d": "2026-12-26",
+   "tm": "12:15",
+   "t": "До 50 тисяч гривень на місяць: скільки насправді заробляють водії маршруток в Україні",
+   "x": "Водіям автобусів і маршруток в Україні пропонують до 50 тисяч гривень на місяць. Однак такі суми доступні не в усіх містах і не завжди відповідають реальному заробітку.",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/skilki-zaroblyayut-vodiyi-avtobusiv-marshrutok-ukrayini-zarplati_n3232424",
+   "k": "auto",
+   "te": "Up to UAH 50,000 per month: How much do minibus drivers actually earn in Ukraine?",
+   "xe": "Bus and minibus drivers in Ukraine are offered up to UAH 50,000 per month. However, such amounts are not available in all cities and do not always correspond to actual earnings."
+  },
   {
    "id": "nae98b47fe2",
    "d": "2026-12-26",
@@ -10,7 +34,9 @@
    "x": "Кабінет міністрів підтримав запуск пілотного проєкту судового ШІ-помічника, який аналізуватиме справи та готуватиме проєкти постанов для суддів.",
    "s": "Укрінформ",
    "u": "https://www.ukrinform.ua/rubric-society/4199004-v-ukraini-zapuskaut-sudovogo-sipomicnika-dla-sprav-pro-porusenna-pdr.html",
-   "k": "law"
+   "k": "law",
+   "te": "Ukraine is launching an AI-powered legal assistant for traffic violation cases",
+   "xe": "The Cabinet of Ministers has supported the launch of a pilot project for an AI-powered judicial assistant that will analyze cases and prepare draft rulings for judges."
   },
   {
    "id": "nc4edf3ba3b",
@@ -20,7 +46,9 @@
    "x": "Влітку електромобіль приймав 200 кВт, а з настанням холодів на тій самій станції заряджається з потужністю лише 40 кВт. До того ж водієві іноді доводиться платити за більшу кількість електроенергії, ніж отримала батарея.",
    "s": "Finance.ua",
    "u": "https://news.finance.ua/ua/chomu-elektromobil-vzymku-zaryadzhayet-sya-povil-nishe",
-   "k": "ev"
+   "k": "ev",
+   "te": "Why does an electric vehicle charge more slowly in winter?",
+   "xe": "In summer, the electric car received 200 kW, but with the onset of cold weather, it charges at the same station with only 40 kW. Moreover, the driver sometimes has to pay for more electricity than the battery received."
   },
   {
    "id": "n6280094718",
@@ -30,7 +58,8 @@
    "x": "На українських АЗС однакове пальне продають за різними цінами. Як формується цінова політика операторів і чи зміниться ситуація на паливному ринку з початку 2027 року, читайте далі. Повний текст новини",
    "s": "24 Канал",
    "u": "https://24tv.ua/tsini-bak-palnogo-ukrayini-chomu-azs-rizni-tsini-palne_n3232968",
-   "k": "fuel"
+   "k": "fuel",
+   "te": "How to save up to UAH 600 at the gas station: why fuel is much more expensive at some gas stations than at others"
   },
   {
    "id": "nf928a0c89f",
@@ -1774,32 +1803,6 @@
    "k": "market",
    "te": "Europeans are moving away from ICE vehicles: October results for the new car market",
    "xe": "According to ACEA, in October 2026, the market for new passenger cars in the EU grew by 2.6% year-on-year to 939,447 units, Ukravtoprom reports. Once again, the electric vehicle segment showed the largest growth."
-  },
-  {
-   "id": "e-hsc-user",
-   "d": "2026-11-25",
-   "tm": "11:00",
-   "k": "docs",
-   "s": "ГСЦ МВС",
-   "u": "https://hsc.gov.ua/2026/11/25/na-yakij-strok-mozhna-priznachiti-nalezhnogo-koristuvacha-ta-yak-skasuvati-roz-yasnennya-servisnih-tsentriv-mvs/",
-   "t": "Належний користувач авто: на який строк і як скасувати",
-   "x": "Строк власник і користувач обирають самі, але не довший, ніж діє посвідчення водія користувача, а категорія має відповідати авто. Оформити можна в Кабінеті водія чи Дії за кілька хвилин або в сервісному центрі МВС. Скасувати достроково може будь-хто з двох.",
-   "ed": 1,
-   "te": "Authorized car user: for what period and how to cancel",
-   "xe": "The owner and the user choose the term themselves, but it cannot be longer than the validity period of the user's driver's license, and the category must correspond to the vehicle. You can register in the Driver's Account or in Diia in a few minutes, or at the Ministry of Internal Affairs service center. Either party can cancel it early."
-  },
-  {
-   "id": "e-minfin-used5",
-   "d": "2026-11-24",
-   "tm": "12:00",
-   "k": "market",
-   "s": "Мінфін",
-   "u": "https://minfin.com.ua/ua/2026/11/24/186305013/",
-   "t": "У жовтні ввезли 7,4 тис. вживаних авто, молодших за 5 років",
-   "x": "Це близько третини всіх ввезених вживаних легковиків, хоча за перші дев’ять місяців року частка була близько 26%. Серед «молодих» авто лідирують електромобілі (близько 3 тис.), бензинових близько 2,8 тис. Найпопулярніші Tesla Model Y і Model 3: разом 956 реєстрацій.",
-   "ed": 1,
-   "te": "In October, 7,400 used cars less than 5 years old were imported",
-   "xe": "This is about one-third of all imported used cars, although in the first nine months of the year, the share was about 26%. Among the \"young\" cars, electric vehicles lead the way (about 3 thousand), with gasoline-powered cars accounting for about 2.8 thousand. The most popular are the Tesla Model Y and Model 3: 956 registrations in total."
   }
  ]
 }
