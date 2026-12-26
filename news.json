@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-26T13:23:50Z",
+ "updated": "2026-12-26T18:13:59Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "ncb70e24c4b",
+   "d": "2026-12-26",
+   "tm": "19:36",
+   "t": "Як правильно обдувати лобове скло взимку, щоб не спровокувати тріщину: поради водіям",
+   "x": "Одна звичка під час прогрівання автомобіля може створити зайві проблеми Взимку водії намагаються якомога швидше очистити лобове скло від льоду та запотівання.",
+   "s": "РБК-Україна",
+   "u": "https://styler.rbc.ua/rus/useful/k-pravilno-obduvati-lobove-sklo-vzimku-shchob-1798298445.html",
+   "k": "auto",
+   "te": "How to properly defrost the windshield in winter to avoid causing a crack: tips for drivers",
+   "xe": "One habit when warming up the car can create unnecessary problems. In winter, drivers try to clear the windshield of ice and fog as quickly as possible."
+  },
   {
    "id": "nc7b87a421b",
    "d": "2026-12-26",
@@ -1794,18 +1806,6 @@
    "ed": 1,
    "te": "Fake \"MIA Service Centers\" on social media: how not to lose money",
    "xe": "Scammers promise driver's licenses without training and exams or \"fast\" car registration. The money disappears, and the forged documents have no legal force and can lead to criminal liability. Official channels: hsc.gov.ua, Driver's Account and Diia."
-  },
-  {
-   "id": "n3201918f95",
-   "d": "2026-11-25",
-   "tm": "11:52",
-   "t": "Європейці відмовляються від машин з ДВЗ: підсумки жовтневого ринку нових авто",
-   "x": "За даними АСЕА, у жовтні 2026 р. ринок нових легкових авто в ЄС зріс в річному обчисленні на 2,6%, до 939 447 од., повідомляє Укравтопром. Найбільший приріст знову продемонстрував сегмент електромобілів.",
-   "s": "Укравтопром",
-   "u": "https://ukrautoprom.com.ua/yevropejczi-vidmovlyayutsya-vid-mashyn-z-dvz-pidsumky-zhovtnevogo-rynku-novyh-avto",
-   "k": "market",
-   "te": "Europeans are moving away from ICE vehicles: October results for the new car market",
-   "xe": "According to ACEA, in October 2026, the market for new passenger cars in the EU grew by 2.6% year-on-year to 939,447 units, Ukravtoprom reports. Once again, the electric vehicle segment showed the largest growth."
   }
  ]
 }
