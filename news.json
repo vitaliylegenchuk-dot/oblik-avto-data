@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-25T17:23:42Z",
+ "updated": "2026-12-26T05:24:02Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "nae98b47fe2",
+   "d": "2026-12-26",
+   "tm": "02:51",
+   "t": "В Україні запускають судового ШІ-помічника для справ про порушення ПДР",
+   "x": "Кабінет міністрів підтримав запуск пілотного проєкту судового ШІ-помічника, який аналізуватиме справи та готуватиме проєкти постанов для суддів.",
+   "s": "Укрінформ",
+   "u": "https://www.ukrinform.ua/rubric-society/4199004-v-ukraini-zapuskaut-sudovogo-sipomicnika-dla-sprav-pro-porusenna-pdr.html",
+   "k": "law"
+  },
+  {
+   "id": "nc4edf3ba3b",
+   "d": "2026-12-26",
+   "tm": "01:13",
+   "t": "Чому електромобіль взимку заряджається повільніше",
+   "x": "Влітку електромобіль приймав 200 кВт, а з настанням холодів на тій самій станції заряджається з потужністю лише 40 кВт. До того ж водієві іноді доводиться платити за більшу кількість електроенергії, ніж отримала батарея.",
+   "s": "Finance.ua",
+   "u": "https://news.finance.ua/ua/chomu-elektromobil-vzymku-zaryadzhayet-sya-povil-nishe",
+   "k": "ev"
+  },
   {
    "id": "n6280094718",
    "d": "2026-12-25",
@@ -1780,31 +1800,6 @@
    "ed": 1,
    "te": "In October, 7,400 used cars less than 5 years old were imported",
    "xe": "This is about one-third of all imported used cars, although in the first nine months of the year, the share was about 26%. Among the \"young\" cars, electric vehicles lead the way (about 3 thousand), with gasoline-powered cars accounting for about 2.8 thousand. The most popular are the Tesla Model Y and Model 3: 956 registrations in total."
-  },
-  {
-   "id": "n452fe6ed76",
-   "d": "2026-11-24",
-   "tm": "09:29",
-   "t": "Mercedes випереджає Tesla у гонці за успіхом у сфері автономного водіння в Європі",
-   "x": "Компанія Mercedes-Benz отримала німецьку сертифікацію для своєї системи MB.Drive Assist Pro, розробленої спільно з Nvidia, що відкриває шлях до її впровадження в усьому ЄС на початку 2027 року.",
-   "s": "Укравтопром",
-   "u": "https://ukrautoprom.com.ua/mercedes-vyperedzhaye-tesla-u-gonczi-za-uspihom-u-sferi-avtonomnogo-vodinnya-v-yevropi",
-   "k": "auto",
-   "te": "Mercedes is ahead of Tesla in the race for success in autonomous driving in Europe",
-   "xe": "Mercedes-Benz has received German certification for its MB.Drive Assist Pro system, developed in collaboration with Nvidia, paving the way for its rollout across the EU in early 2027."
-  },
-  {
-   "id": "e-minfin-ev",
-   "d": "2026-11-16",
-   "tm": "12:00",
-   "k": "ev",
-   "s": "Мінфін",
-   "u": "https://minfin.com.ua/ua/2026/11/16/185687392/",
-   "t": "Ринок електромобілів у жовтні скоротився на 52% за рік",
-   "x": "За місяць зареєстрували 5 033 електромобілі. Понад 91% легкових були вживаними, а нових купили на 82% менше, ніж у жовтні 2025-го. Серед нових лідирує BYD Sea Lion 06, серед вживаних Tesla Model Y (603), Nissan Leaf (524) і Tesla Model 3 (491).",
-   "ed": 1,
-   "te": "The electric vehicle market shrank by 52% year-on-year in October",
-   "xe": "Over the month, 5,033 electric vehicles were registered. Over 91% of passenger cars were used, and 82% fewer new ones were purchased compared to October 2025. Among new cars, the BYD Sea Lion 06 leads, while among used cars, the Tesla Model Y (603), Nissan Leaf (524), and Tesla Model 3 (491) are the most popular."
   }
  ]
 }
