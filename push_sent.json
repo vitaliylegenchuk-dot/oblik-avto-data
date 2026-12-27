@@ -1,13 +1,19 @@
 [
 "bila-tserkva:fog:2026-12-27T14",
+"bila-tserkva:ice:2026-12-27T15",
 "cherkasy:fog:2026-12-27T12",
 "cherkasy:ice:2026-12-27T07",
+"cherkasy:ice:2026-12-27T17",
+"chernihiv:snow:2026-12-27T11",
+"ivano-frankivsk:fog:2026-12-27T20",
+"kharkiv:ice:2026-12-27T20",
 "kherson:fog:2026-12-27T13",
 "kramatorsk:fog:2026-12-27T10",
 "kramatorsk:ice:2026-12-27T13",
 "kropyvnytskyi:fog:2026-12-27T11",
 "kropyvnytskyi:ice:2026-12-27T10",
 "kyiv:fog:2026-12-27T13",
+"kyiv:ice:2026-12-27T18",
 "lviv:fog:2026-12-27T07",
 "mukachevo:fog:2026-12-27T09",
 "mykolaiv:fog:2026-12-27T14",
@@ -18,5 +24,6 @@
 "uman:fog:2026-12-27T12",
 "uman:ice:2026-12-27T16",
 "uzhhorod:fog:2026-12-27T17",
+"vinnytsia:fog:2026-12-27T20",
 "zhytomyr:fog:2026-12-27T18"
 ]
