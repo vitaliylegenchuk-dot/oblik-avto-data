@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-26T18:13:59Z",
+ "updated": "2026-12-27T05:24:03Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "nfec9ad0335",
+   "d": "2026-12-27",
+   "tm": "03:08",
+   "t": "На якій швидкості авто витрачає найменше пального",
+   "x": "Довгий час вважалося, що найменше пального автомобіль споживає під час руху зі швидкістю 90 км/год.",
+   "s": "Finance.ua",
+   "u": "https://news.finance.ua/ua/na-yakiy-shvydkosti-avto-vytrachaye-naymenshe-pal-noho",
+   "k": "fuel",
+   "te": "At what speed does the car consume the least fuel?",
+   "xe": "For a long time, it was believed that a car consumes the least amount of fuel when driving at a speed of 90 km/h."
+  },
   {
    "id": "ncb70e24c4b",
    "d": "2026-12-26",
@@ -1793,19 +1805,6 @@
    "ed": 1,
    "te": "It is not possible to pass the theory test for category B at the age of 17",
    "xe": "You can take the theoretical exam independently at the MIA Service Center only from the age of 18. The practical exam is taken after completing driving school training and passing the internal exam. Minimum age: 16 years for A1 and A, 18 for B1, B, C1 and C, 19 for BE, C1E and CE, 21 for D."
-  },
-  {
-   "id": "e-hsc-fake",
-   "d": "2026-11-25",
-   "tm": "15:00",
-   "k": "docs",
-   "s": "ГСЦ МВС",
-   "u": "https://hsc.gov.ua/2026/11/25/fejkovi-servisni-tsentri-mvs-v-sotsmerezhah-yak-ne-vtratiti-groshi-ta-ne-otrimati-pidrobleni-dokumenti/",
-   "t": "Фейкові «сервісні центри МВС» у соцмережах: як не втратити гроші",
-   "x": "Шахраї обіцяють права без навчання й іспитів або «швидке» оформлення авто. Гроші зникають, а підроблені документи не мають сили й можуть обернутися кримінальною відповідальністю. Офіційні канали: hsc.gov.ua, Кабінет водія і Дія.",
-   "ed": 1,
-   "te": "Fake \"MIA Service Centers\" on social media: how not to lose money",
-   "xe": "Scammers promise driver's licenses without training and exams or \"fast\" car registration. The money disappears, and the forged documents have no legal force and can lead to criminal liability. Official channels: hsc.gov.ua, Driver's Account and Diia."
   }
  ]
 }
