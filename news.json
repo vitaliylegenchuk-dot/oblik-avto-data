@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-28T05:24:03Z",
+ "updated": "2026-12-28T09:24:04Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n20e9555d4f",
+   "d": "2026-12-28",
+   "tm": "09:29",
+   "t": "Бронювання водіїв вантажівок: від 5 січня зміняться вимоги до перевізників",
+   "x": "Наразі діє попередній галузевий критерій для міжнародних вантажних перевізників.",
+   "s": "ТСН",
+   "u": "https://tsn.ua/ukrayina/broniuvannia-vodiyiv-vantazivok-vid-5-sichnia-zminiatsia-vymohy-do-pereviznykiv-3254235.html",
+   "k": "auto",
+   "te": "Reservation of truck drivers: from January 5, the requirements for carriers will change",
+   "xe": "Currently, a preliminary industry criterion for international freight carriers is in effect."
+  },
   {
    "id": "n181cc97ae5",
    "d": "2026-12-28",
@@ -1792,18 +1804,6 @@
    "ed": 1,
    "te": "Fines for \"tailgating\" and new speed limits: the bill is being prepared for the second reading",
    "xe": "The Parliamentary Committee supported Draft Law No. 15358. A fine of UAH 1,700 (UAH 3,400 during martial law) is proposed for loud exhaust, and for a repeat offense, a fine of up to UAH 5,100 and disqualification from driving for a period of 3 to 6 months. Speeding: 20 km/h over the limit – UAH 680, 40 km/h over the limit – UAH 2,040, 60 km/h over the limit – UAH 2,720, 80 km/h over the limit – UAH 3,400, 100 km/h over the limit – UAH 4,080. This is not yet a law: it requires a vote and a signature."
-  },
-  {
-   "id": "n07929d7060",
-   "d": "2026-11-26",
-   "tm": "17:41",
-   "t": "Як вивести запах сигарет із салону автомобіля в домашніх умовах: дієві поради водіям",
-   "x": "Запах сигарет може залишатися в машині навіть після провітрювання. Запах тютюну в автомобілі швидко вбирається в тканину, килимове покриття та інші матеріали.",
-   "s": "РБК-Україна",
-   "u": "https://styler.rbc.ua/rus/useful/k-vivesti-zapah-sigaret-iz-salonu-avtomobilya-1795707562.html",
-   "k": "auto",
-   "te": "How to remove the smell of cigarettes from the car interior at home: practical tips for drivers",
-   "xe": "The smell of cigarettes can linger in the car even after airing it out. The smell of tobacco in the car is quickly absorbed by fabric, carpeting, and other materials."
   }
  ]
 }
