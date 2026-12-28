@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-28T13:23:51Z",
+ "updated": "2026-12-28T14:36:37Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "nae1764185f",
+   "d": "2026-12-28",
+   "tm": "15:44",
+   "t": "Німеччина змінює прикордонний контроль з 1 січня: що чекає на водіїв",
+   "x": "З 1 січня 2027 року Німеччина зменшить кількість стаціонарних пунктів прикордонного контролю. Натомість федеральна поліція частіше використовуватиме мобільні патрулі в прикордонній зоні.",
+   "s": "РБК-Україна",
+   "u": "https://www.rbc.ua/rus/news/nimechchina-zminyue-prikordonniy-kontrol-1798464717.html",
+   "k": "auto",
+   "te": "Germany is changing border controls from January 1: what awaits drivers",
+   "xe": "From January 1, 2027, Germany will reduce the number of permanent border control points. Instead, the Federal Police will more frequently deploy mobile patrols in the border area."
+  },
   {
    "id": "n90bc8d2256",
    "d": "2026-12-28",
@@ -1790,19 +1802,6 @@
    "ed": 1,
    "te": "Did you buy a car under a contract? Re-register it by the end of the year",
    "xe": "The sale and purchase agreement has no expiration date, but you must register the car in your name within 10 days of purchase. You need a passport, TIN, vehicle registration certificate, and the contract. The date and price of the transaction affect the e-declaration, so it's not worth postponing it until next year."
-  },
-  {
-   "id": "e-glavcom-fuel",
-   "d": "2026-11-27",
-   "tm": "10:00",
-   "k": "fuel",
-   "s": "Главком",
-   "u": "https://glavcom.ua/economics/personal-money/tsini-na-palne-27-listopada-2026-roku-skilki-koshtujut-benzin-dizel-ta-haz-na-azs-1158180.html",
-   "t": "Пальне дешевшає: дизель у KLO за місяць подешевшав на 10,70 грн",
-   "x": "Окремі мережі АЗС знову знизили ціни на дизель і автогаз. Середні ціни 27 листопада: А-95 близько 81,59 грн, дизель 96,89 грн, автогаз 61,41 грн за літр.",
-   "ed": 1,
-   "te": "Fuel prices are falling: diesel at KLO has dropped by UAH 10.70 in a month",
-   "xe": "Some gas station chains have once again lowered prices for diesel and autogas. Average prices on November 27: A-95 about UAH 81.59, diesel UAH 96.89, autogas UAH 61.41 per liter."
   }
  ]
 }
