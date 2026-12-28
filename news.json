@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-27T13:23:45Z",
+ "updated": "2026-12-28T05:24:03Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n181cc97ae5",
+   "d": "2026-12-28",
+   "tm": "03:20",
+   "t": "Витрати авіакомпаній на пальне у 2027 році сягнуть рекордних $438 млрд",
+   "x": "У 2027 році світові авіакомпанії можуть витратити на пальне рекордні $438 млрд, майже на 20% більше, ніж роком раніше.",
+   "s": "Finance.ua",
+   "u": "https://news.finance.ua/ua/vytraty-aviakompaniy-na-pal-ne-u-2027-roci-syahnut-rekordnyh-438-mlrd",
+   "k": "fuel",
+   "te": "Airlines' fuel costs to reach a record $438 billion in 2027",
+   "xe": "In 2027, global airlines could spend a record $438 billion on fuel, almost 20% more than a year earlier."
+  },
   {
    "id": "n75a7b40f9e",
    "d": "2026-12-27",
@@ -1792,18 +1804,6 @@
    "k": "auto",
    "te": "How to remove the smell of cigarettes from the car interior at home: practical tips for drivers",
    "xe": "The smell of cigarettes can linger in the car even after airing it out. The smell of tobacco in the car is quickly absorbed by fabric, carpeting, and other materials."
-  },
-  {
-   "id": "nb5a35cbf91",
-   "d": "2026-11-26",
-   "tm": "15:48",
-   "t": "Тираж менше сотні: Bentley Blower 1929 року перетворили на електромобіль",
-   "x": "Компанія Hedley Studios завершила виробництво перших 25 екземплярів Bentley Blower Jnr. Ці електричні міні-автомобілі, зібрані вручну, вже прямують до своїх власників.",
-   "s": "Autogeek",
-   "u": "https://autogeek.com.ua/tyrazh-menshe-sotni-bentley-blower-1929-roku-peretvoryly-na-elektromobil/",
-   "k": "ev",
-   "te": "A limited edition of less than a hundred: The 1929 Bentley Blower has been converted into an electric car",
-   "xe": "Hedley Studios has completed the production of the first 25 Bentley Blower Jnr units. These hand-assembled electric mini-cars are already on their way to their owners."
   }
  ]
 }
