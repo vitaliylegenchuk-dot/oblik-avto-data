@@ -1,7 +1,43 @@
 {
- "updated": "2026-12-29T13:45:28Z",
+ "updated": "2026-12-29T17:23:37Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "nbf05dabde8",
+   "d": "2026-12-29",
+   "tm": "18:22",
+   "t": "Шахраї розсилають водіям фейкові штрафи за порушення ПДР від імені поліції",
+   "x": "Українцям надсилають фейкові повідомлення про штрафи нібито від патрульної поліції.",
+   "s": "РБК-Україна",
+   "u": "https://www.rbc.ua/rus/news/shahrayi-rozsilayut-vodiyam-feykovi-shtrafi-1798558039.html",
+   "k": "law",
+   "te": "Scammers send drivers fake traffic violation fines on behalf of the police",
+   "xe": "Ukrainians are receiving fake messages about fines allegedly from the patrol police."
+  },
+  {
+   "id": "n368707be6f",
+   "d": "2026-12-29",
+   "tm": "17:04",
+   "t": "Фейкові повідомлення про штраф ПДР: як шахраї дурять водіїв",
+   "x": "Шахраї запустили нову хвилю розсилки фальшивих повідомлень про несплачені штрафи нібито від імені силовиків.",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/auto/feikovi_povidomlennia_pro_shtraf_pdr_yak_shakhrai_duriat_vodiiv_n79177",
+   "k": "law",
+   "te": "Fake traffic fine notices: How scammers trick drivers",
+   "xe": "Scammers have launched a new wave of fake messages about unpaid fines, allegedly on behalf of law enforcement agencies."
+  },
+  {
+   "id": "nc9013e6035",
+   "d": "2026-12-29",
+   "tm": "17:00",
+   "t": "Ціна на нафту може обвалитись втричі: скільки коштуватиме пальне на українських АЗС",
+   "x": "Якщо війна в Ірані завершиться, а країни Перської затоки збільшать видобуток, світові ціни на нафту можуть обвалитися, створивши передумови для нового здешевлення пального в Україні.",
+   "s": "ТСН",
+   "u": "https://tsn.ua/groshi/tsina-na-naftu-moze-vpasty-do-30-dolariv-za-barel-shcho-bude-z-tsinamy-na-ukrayinskykh-azs-3255619.html",
+   "k": "fuel",
+   "te": "Oil prices could plummet by three times: how much will fuel cost at Ukrainian gas stations?",
+   "xe": "If the war in Iran ends and the Gulf countries increase production, world oil prices could plummet, creating the preconditions for a new drop in fuel prices in Ukraine."
+  },
   {
    "id": "n977f17e510",
    "d": "2026-12-29",
@@ -13,18 +49,6 @@
    "k": "docs",
    "te": "How much does it cost to get a driver's license in 2027?",
    "xe": "Starting from November 22, 2023, Ukrainians can prepare for the theoretical exam independently at the Ministry of Internal Affairs Service Center without mandatory attendance at a driving school."
-  },
-  {
-   "id": "nb7f1e85a98",
-   "d": "2026-12-29",
-   "tm": "04:19",
-   "t": "Honda відмовиться від бензинових двигунів",
-   "x": "Honda планує перевести кілька ключових моделей на виключно гібридні силові установки.",
-   "s": "Finance.ua",
-   "u": "https://news.finance.ua/ua/honda-vidmovyt-sya-vid-benzynovyh-dvyhuniv",
-   "k": "fuel",
-   "te": "Honda to abandon gasoline engines",
-   "xe": "Honda plans to transition several key models to exclusively hybrid powertrains."
   },
   {
    "id": "n777ac17c0b",
@@ -1777,30 +1801,6 @@
    "k": "auto",
    "te": "In Vinnytsia, starting December 1, parking will be restricted in four areas: where it will not be allowed to leave cars",
    "xe": "Starting from December 1, 2026, parking will be restricted on four road sections in Vinnytsia. The ban will be in effect until March 1, 2027, to allow municipal vehicles to clear snow. We'll tell you where you won't be able to park your cars."
-  },
-  {
-   "id": "n69f240911d",
-   "d": "2026-11-28",
-   "tm": "07:23",
-   "t": "Як прибрати лід з вікна автомобіля всього за кілька кроків: доступні хитрощі",
-   "x": "Для багатьох водіїв стрес починається ще до початку поїздки.",
-   "s": "УНІАН",
-   "u": "https://www.unian.ua/curiosities/yak-vidaliti-lid-z-vikna-avtomobilya-vsogo-za-kilka-krokiv-13573608.html",
-   "k": "auto",
-   "te": "How to remove ice from a car window in just a few steps: handy tricks",
-   "xe": "For many drivers, stress begins even before the trip starts."
-  },
-  {
-   "id": "n58032a8d73",
-   "d": "2026-11-28",
-   "tm": "06:18",
-   "t": "Міноборони оновлює вимоги до пального",
-   "x": "Міністерство оборони України працює над оновленням стандартів до пально-мастильних матеріалів (ПММ), спеціальних рідин, спиртів і компонентів рідкого ракетного палива.",
-   "s": "Укрінформ",
-   "u": "https://www.ukrinform.ua/rubric-economy/4189457-minoboroni-onovlue-vimogi-do-palnogo.html",
-   "k": "fuel",
-   "te": "The Ministry of Defense is updating the fuel requirements",
-   "xe": "The Ministry of Defense of Ukraine is working on updating the standards for petroleum, oil, and lubricants (POL), special fluids, alcohols, and liquid rocket propellant components."
   }
  ]
 }
