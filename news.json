@@ -1,7 +1,43 @@
 {
- "updated": "2026-12-28T14:36:37Z",
+ "updated": "2026-12-29T01:11:34Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n777ac17c0b",
+   "d": "2026-12-29",
+   "tm": "00:37",
+   "t": "Автомобілі з люком у даху мають приховані недоліки: про що варто знати водіям",
+   "x": "Зокрема, може вийти з ладу механізм відкриття та закриття люка.",
+   "s": "УНІАН",
+   "u": "https://www.unian.ua/curiosities/lyuk-u-dahu-avtomobilya-yaki-v-nogo-nedoliki-13605516.html",
+   "k": "auto",
+   "te": "Cars with sunroofs have hidden downsides: what drivers should know",
+   "xe": "In particular, the mechanism for opening and closing the hatch may fail."
+  },
+  {
+   "id": "nc77799fe7c",
+   "d": "2026-12-28",
+   "tm": "23:40",
+   "t": "Що робити, якщо автомобіль застряг у снігу: як вибратися і не пошкодити машину.",
+   "x": "Покрокові поради для водіїв, що перевірити насамперед.",
+   "s": "УНІАН",
+   "u": "https://www.unian.ua/curiosities/avto-zastryaglo-v-snigu-yak-pravilno-vijihati-i-ne-poshkoditi-mashinu-13605489.html",
+   "k": "auto",
+   "te": "What to do if your car is stuck in the snow: how to get out without damaging the car.",
+   "xe": "Step-by-step tips for drivers on what to check first."
+  },
+  {
+   "id": "n7607922ed5",
+   "d": "2026-12-28",
+   "tm": "20:22",
+   "t": "Бензин і дизель у Дніпрі додали в ціні до п'яти гривень: яка причина та чого очікувати водіям у січні",
+   "x": "28 грудня пальне на АЗС Дніпра подорожчало на 2–5 грн за літр. Паливний експерт пояснив причини зростання цін і розповів про можливе підвищення вартості після 1 січня 2027 року",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/dnipro/1470972-benzin-i-dizel-u-dnipri-dodali-v-cini-do-pati-griven-aka-pricina-ta-cogo-ocikuvati-vodiam-u-sicni/",
+   "k": "fuel",
+   "te": "Gasoline and diesel prices in Dnipro have increased by up to five hryvnias: what is the reason and what should drivers expect in January?",
+   "xe": "On December 28, fuel prices at gas stations in Dnipro rose by UAH 2–5 per liter. A fuel expert explained the reasons for the price increase and spoke about a possible rise in prices after January 1, 2027."
+  },
   {
    "id": "nae1764185f",
    "d": "2026-12-28",
@@ -37,18 +73,6 @@
    "k": "auto",
    "te": "Reservation of truck drivers: from January 5, the requirements for carriers will change",
    "xe": "Currently, a preliminary industry criterion for international freight carriers is in effect."
-  },
-  {
-   "id": "n181cc97ae5",
-   "d": "2026-12-28",
-   "tm": "03:20",
-   "t": "Витрати авіакомпаній на пальне у 2027 році сягнуть рекордних $438 млрд",
-   "x": "У 2027 році світові авіакомпанії можуть витратити на пальне рекордні $438 млрд, майже на 20% більше, ніж роком раніше.",
-   "s": "Finance.ua",
-   "u": "https://news.finance.ua/ua/vytraty-aviakompaniy-na-pal-ne-u-2027-roci-syahnut-rekordnyh-438-mlrd",
-   "k": "fuel",
-   "te": "Airlines' fuel costs to reach a record $438 billion in 2027",
-   "xe": "In 2027, global airlines could spend a record $438 billion on fuel, almost 20% more than a year earlier."
   },
   {
    "id": "n75a7b40f9e",
@@ -1777,31 +1801,6 @@
    "k": "auto",
    "te": "Why battery terminals oxidize and how to clean them: a simple guide for drivers",
    "xe": "White or greenish deposits on the terminals can significantly affect engine starting. White, blue or greenish deposits sometimes appear on the terminals of a car battery. This is not just a sign of corrosion."
-  },
-  {
-   "id": "n8bbbd16bbf",
-   "d": "2026-11-27",
-   "tm": "14:43",
-   "t": "Що означає дорожній знак з окулярами: він часто ставить водіїв у глухий кут",
-   "x": "Такий знак можна побачити в Литві, Хорватії чи в Україні.",
-   "s": "УНІАН",
-   "u": "https://www.unian.ua/curiosities/dorozhniy-znak-z-okulyarami-stavit-vodijiv-u-bezvihid-shcho-vin-oznachaye-13572936.html",
-   "k": "road",
-   "te": "What does the road sign with glasses mean? It often baffles drivers.",
-   "xe": "This sign can be seen in Lithuania, Croatia, or Ukraine."
-  },
-  {
-   "id": "e-hsc-dkp",
-   "d": "2026-11-27",
-   "tm": "12:00",
-   "k": "docs",
-   "s": "ГСЦ МВС",
-   "u": "https://hsc.gov.ua/2026/11/27/dogovir-kupivli-prodazhu-bezstrokovij-ale-z-perereyestratsiyeyu-avto-ne-varto-zvolikati-podbajte-pro-dokumenti-do-kintsya-roku/",
-   "t": "Купили авто за договором? Перереєструйте його до кінця року",
-   "x": "Договір купівлі-продажу не має строку дії, але зареєструвати авто на себе треба протягом 10 днів після купівлі. Потрібні паспорт, ІПН, техпаспорт і договір. Дата й ціна угоди впливають на е-декларацію, тож не варто відкладати це на наступний рік.",
-   "ed": 1,
-   "te": "Did you buy a car under a contract? Re-register it by the end of the year",
-   "xe": "The sale and purchase agreement has no expiration date, but you must register the car in your name within 10 days of purchase. You need a passport, TIN, vehicle registration certificate, and the contract. The date and price of the transaction affect the e-declaration, so it's not worth postponing it until next year."
   }
  ]
 }
