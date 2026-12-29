@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-29T05:24:16Z",
+ "updated": "2026-12-29T13:45:28Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n977f17e510",
+   "d": "2026-12-29",
+   "tm": "15:33",
+   "t": "Скільки коштує отримати водійське посвідчення у 2027 році",
+   "x": "З 22 листопада 2023 року українці можуть самостійно готуватися до теоретичного іспиту в сервісному центрі МВС без обов’язкового відвідування автошколи.",
+   "s": "Finance.ua",
+   "u": "https://news.finance.ua/ua/skil-ky-koshtuye-otrymaty-vodiys-ke-posvidchennya-u-2027-roci",
+   "k": "docs",
+   "te": "How much does it cost to get a driver's license in 2027?",
+   "xe": "Starting from November 22, 2023, Ukrainians can prepare for the theoretical exam independently at the Ministry of Internal Affairs Service Center without mandatory attendance at a driving school."
+  },
   {
    "id": "nb7f1e85a98",
    "d": "2026-12-29",
@@ -1789,18 +1801,6 @@
    "k": "fuel",
    "te": "The Ministry of Defense is updating the fuel requirements",
    "xe": "The Ministry of Defense of Ukraine is working on updating the standards for petroleum, oil, and lubricants (POL), special fluids, alcohols, and liquid rocket propellant components."
-  },
-  {
-   "id": "nd61ca0894a",
-   "d": "2026-11-28",
-   "tm": "00:23",
-   "t": "Як завести автомобіль, якщо сіла батарейка в ключі: водіям розкрили простий спосіб",
-   "x": "Якщо розрядилася батарейка в автомобільному ключі, не поспішайте викликати евакуатор.",
-   "s": "УНІАН",
-   "u": "https://www.unian.ua/curiosities/sila-batareyka-v-avtomobilnomu-klyuchi-prihovana-funkciya-dopomozhe-vidchiniti-avto-13573371.html",
-   "k": "auto",
-   "te": "How to start a car if the battery in the key is dead: drivers have been shown a simple way",
-   "xe": "If the battery in your car key is dead, don't rush to call a tow truck."
   }
  ]
 }
