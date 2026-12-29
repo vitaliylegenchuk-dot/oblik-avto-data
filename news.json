@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-29T01:11:34Z",
+ "updated": "2026-12-29T05:24:16Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "nb7f1e85a98",
+   "d": "2026-12-29",
+   "tm": "04:19",
+   "t": "Honda відмовиться від бензинових двигунів",
+   "x": "Honda планує перевести кілька ключових моделей на виключно гібридні силові установки.",
+   "s": "Finance.ua",
+   "u": "https://news.finance.ua/ua/honda-vidmovyt-sya-vid-benzynovyh-dvyhuniv",
+   "k": "fuel",
+   "te": "Honda to abandon gasoline engines",
+   "xe": "Honda plans to transition several key models to exclusively hybrid powertrains."
+  },
   {
    "id": "n777ac17c0b",
    "d": "2026-12-29",
@@ -1789,18 +1801,6 @@
    "k": "auto",
    "te": "How to start a car if the battery in the key is dead: drivers have been shown a simple way",
    "xe": "If the battery in your car key is dead, don't rush to call a tow truck."
-  },
-  {
-   "id": "n2f70fa843e",
-   "d": "2026-11-27",
-   "tm": "18:22",
-   "t": "Чому окислюються клеми акумулятора і як їх очистити: проста інструкція для водіїв",
-   "x": "Білий або зеленуватий наліт на контактах може відчутно позначитись на запуску двигуна. На контактах автомобільного акумулятора іноді з'являється білий, блакитний або зеленуватий наліт. Це не лише ознака корозії.",
-   "s": "РБК-Україна",
-   "u": "https://styler.rbc.ua/rus/useful/chomu-okislyuyutsya-klemi-akumulyatora-i-1795793226.html",
-   "k": "auto",
-   "te": "Why battery terminals oxidize and how to clean them: a simple guide for drivers",
-   "xe": "White or greenish deposits on the terminals can significantly affect engine starting. White, blue or greenish deposits sometimes appear on the terminals of a car battery. This is not just a sign of corrosion."
   }
  ]
 }
