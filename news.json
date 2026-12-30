@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-30T13:23:36Z",
+ "updated": "2026-12-30T17:24:16Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "ncff091a5b6",
+   "d": "2026-12-30",
+   "tm": "17:01",
+   "t": "З 31 грудня в Україні побільшає камер автофіксації: де штрафуватимуть водіїв",
+   "x": "Перевищення швидкості залишається однією з основних причин аварійності в Україні.",
+   "s": "УНІАН",
+   "u": "https://www.unian.ua/economics/transport/z-31-grudnya-v-ukrajini-pobilshaye-kamer-avtofiksaciji-de-shtrafuvatimut-vodijiv-13607595.html",
+   "k": "law",
+   "te": "Starting December 31, the number of automatic speed cameras in Ukraine will increase: where drivers will be fined",
+   "xe": "Speeding remains one of the main causes of accidents in Ukraine."
+  },
   {
    "id": "ne1630d0976",
    "d": "2026-12-30",
@@ -13,18 +25,6 @@
    "k": "market",
    "te": "The era of vibrant cars is over: why over 80% of drivers choose dull colors",
    "xe": "A recent analysis of new car sales in the U.S. for 2026 revealed that 80.5% of buyers opted for white, black, gray, or silver body colors."
-  },
-  {
-   "id": "n877ebabc6c",
-   "d": "2026-12-30",
-   "tm": "14:45",
-   "t": "Гібрид майбутнього: анонсовано кросовер Mazda CX-3 нового покоління",
-   "x": "Японський автовиробник анонсував кросовер Mazda CX-3 другого покоління. Відомо, що новинка дебютує у 2027 році.",
-   "s": "Autogeek",
-   "u": "https://autogeek.com.ua/gibryd-majbutnogo-anonsovano-krosover-mazda-cx-3-novogo-pokolinnya/",
-   "k": "ev",
-   "te": "The hybrid of the future: the next-generation Mazda CX-3 crossover has been announced",
-   "xe": "The Japanese automaker has announced the second-generation Mazda CX-3 crossover. It is known that the new model will debut in 2027."
   },
   {
    "id": "n9701fd9dd0",
