@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-30T09:23:33Z",
+ "updated": "2026-12-30T12:58:38Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n877ebabc6c",
+   "d": "2026-12-30",
+   "tm": "14:45",
+   "t": "Гібрид майбутнього: анонсовано кросовер Mazda CX-3 нового покоління",
+   "x": "Японський автовиробник анонсував кросовер Mazda CX-3 другого покоління. Відомо, що новинка дебютує у 2027 році.",
+   "s": "Autogeek",
+   "u": "https://autogeek.com.ua/gibryd-majbutnogo-anonsovano-krosover-mazda-cx-3-novogo-pokolinnya/",
+   "k": "ev",
+   "te": "The hybrid of the future: the next-generation Mazda CX-3 crossover has been announced",
+   "xe": "The Japanese automaker has announced the second-generation Mazda CX-3 crossover. It is known that the new model will debut in 2027."
+  },
   {
    "id": "n9701fd9dd0",
    "d": "2026-12-30",
@@ -49,18 +61,6 @@
    "k": "fuel",
    "te": "Where in Europe is diesel the most expensive and the cheapest: the difference at gas stations is twofold",
    "xe": "In mid-December, a liter of diesel cost €2.57 in Norway and €1.21 in Malta. The difference for a 50-liter tank reached €68. Among Ukraine's neighbors, Poland had the lowest price in the sample. Full text of the news item"
-  },
-  {
-   "id": "n0ce56b6ae6",
-   "d": "2026-12-30",
-   "tm": "04:43",
-   "t": "Pirelli почала випускати розумні шини: деталі",
-   "x": "Компанія Pirelli представила технологію Cyber Tire, яка перетворює звичайні автомобільні шини на розумну систему контролю дорожніх умов.",
-   "s": "Finance.ua",
-   "u": "https://news.finance.ua/ua/pirelli-pochala-vypuskaty-rozumni-shyny-detali",
-   "k": "auto",
-   "te": "Pirelli has started producing smart tires: details",
-   "xe": "Pirelli has introduced Cyber Tire technology, which transforms ordinary car tires into a smart system for monitoring road conditions."
   },
   {
    "id": "nbf05dabde8",
