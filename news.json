@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-29T17:23:37Z",
+ "updated": "2026-12-30T05:23:50Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n110b6e6e1d",
+   "d": "2026-12-30",
+   "tm": "07:15",
+   "t": "Де в Європі найдорожчий і найдешевший дизель: різниця на АЗС вдвічі",
+   "x": "У середині грудня літр дизеля в Норвегії коштував €2,57, а на Мальті, €1,21. Різниця за бак обʼємом 50 літрів сягнула €68. Серед сусідів України найнижчу ціну у вибірці мала Польща. Повний текст новини",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/auto/de_v_yevropi_naidorozhchyi_i_naideshevshyi_dyzel_riznytsia_na_azs_vdvichi_n79152",
+   "k": "fuel",
+   "te": "Where in Europe is diesel the most expensive and the cheapest: the difference at gas stations is twofold",
+   "xe": "In mid-December, a liter of diesel cost €2.57 in Norway and €1.21 in Malta. The difference for a 50-liter tank reached €68. Among Ukraine's neighbors, Poland had the lowest price in the sample. Full text of the news item"
+  },
+  {
+   "id": "n0ce56b6ae6",
+   "d": "2026-12-30",
+   "tm": "04:43",
+   "t": "Pirelli почала випускати розумні шини: деталі",
+   "x": "Компанія Pirelli представила технологію Cyber Tire, яка перетворює звичайні автомобільні шини на розумну систему контролю дорожніх умов.",
+   "s": "Finance.ua",
+   "u": "https://news.finance.ua/ua/pirelli-pochala-vypuskaty-rozumni-shyny-detali",
+   "k": "auto",
+   "te": "Pirelli has started producing smart tires: details",
+   "xe": "Pirelli has introduced Cyber Tire technology, which transforms ordinary car tires into a smart system for monitoring road conditions."
+  },
   {
    "id": "nbf05dabde8",
    "d": "2026-12-29",
@@ -1777,30 +1801,6 @@
    "k": "fuel",
    "te": "Forget about saving money: 9 inexpensive cars with surprisingly high fuel consumption",
    "xe": "The fuel consumption of these cars will definitely not please their owners."
-  },
-  {
-   "id": "nf564f50316",
-   "d": "2026-11-28",
-   "tm": "15:21",
-   "t": "Як перевірити рівень моторної оливи та коли її доливати: інструкція для водіїв-початківців",
-   "x": "Для цього не потрібні інструменти чи досвід автомеханіка Моторну оливу потрібно періодично перевіряти, навіть якщо на панелі приладів немає попереджень.",
-   "s": "РБК-Україна",
-   "u": "https://styler.rbc.ua/rus/useful/k-pereviriti-riven-motornoyi-olivi-ta-koli-1795866657.html",
-   "k": "auto",
-   "te": "How to check the engine oil level and when to top it up: a guide for novice drivers",
-   "xe": "This does not require tools or the expertise of a car mechanic. The engine oil needs to be checked periodically, even if there are no warnings on the dashboard."
-  },
-  {
-   "id": "n00ef003786",
-   "d": "2026-11-28",
-   "tm": "09:15",
-   "t": "У Вінниці з 1 грудня обмежать паркування на чотирьох ділянках: де не можна буде залишати авто",
-   "x": "З 1 грудня 2026 року у Вінниці обмежать паркування на чотирьох ділянках доріг. Заборона діятиме до 1 березня 2027 року, щоб комунальна техніка могла прибирати сніг. Розповідаємо, де не можна буде залишати автомобілі",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/vinnytsia/1457911-u-vinnici-z-1-grudna-obmezat-parkuvanna-na-cotiroh-dilankah-de-ne-mozna-bude-zalisati-avto/",
-   "k": "auto",
-   "te": "In Vinnytsia, starting December 1, parking will be restricted in four areas: where it will not be allowed to leave cars",
-   "xe": "Starting from December 1, 2026, parking will be restricted on four road sections in Vinnytsia. The ban will be in effect until March 1, 2027, to allow municipal vehicles to clear snow. We'll tell you where you won't be able to park your cars."
   }
  ]
 }
