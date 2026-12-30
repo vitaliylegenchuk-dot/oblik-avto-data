@@ -1,7 +1,43 @@
 {
- "updated": "2026-12-30T05:23:50Z",
+ "updated": "2026-12-30T09:23:33Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n9701fd9dd0",
+   "d": "2026-12-30",
+   "tm": "09:27",
+   "t": "Що означає літера L на коробці передач: функція, про яку забувають багато водіїв",
+   "x": "Не ігноруйте цю букву на автоматі, вона допомагає на складних дорогах.",
+   "s": "УНІАН",
+   "u": "https://www.unian.ua/curiosities/shcho-oznachaye-litera-l-na-korobci-peredach-koli-jiji-vmikati-13606929.html",
+   "k": "auto",
+   "te": "What does the letter L on the gearbox mean: a function that many drivers forget about",
+   "xe": "Don't ignore this letter on an automatic transmission; it helps on difficult roads."
+  },
+  {
+   "id": "ncb2145d2b6",
+   "d": "2026-12-30",
+   "tm": "08:51",
+   "t": "В Україні почав працювати електричний сідловий тягач Sinotruk HOWO V7-X: фото",
+   "x": "В Україні розпочав експлуатації один з перших електричних сідлових тягачів Sinotruk HOWO V7-X. Електромобіль китайського виробництва може проїжджати на одному заряді до 400 кілометрів.",
+   "s": "Autogeek",
+   "u": "https://autogeek.com.ua/v-ukrayini-pochav-praczyuvaty-elektrychnyj-sidlovyj-tyagach-sinotruk-howo-v7-x-foto/",
+   "k": "ev",
+   "te": "The Sinotruk HOWO V7-X electric tractor unit has started operating in Ukraine: photos",
+   "xe": "One of the first Sinotruk HOWO V7-X electric tractor units has entered into service in Ukraine. The Chinese-made electric vehicle can travel up to 400 kilometers on a single charge."
+  },
+  {
+   "id": "n978c1ce15b",
+   "d": "2026-12-30",
+   "tm": "08:07",
+   "t": "У Києві хочуть штрафувати водіїв громадського транспорту за пропуск зупинок: деталі петиції",
+   "x": "У Києві зареєстрували петицію з вимогою штрафувати водіїв громадського транспорту за навмисне перешкоджання перевезенню пасажирів.",
+   "s": "РБК-Україна",
+   "u": "https://www.rbc.ua/rus/news/kievi-hochut-shtrafuvati-vodiyiv-gromadskogo-1798559060.html",
+   "k": "law",
+   "te": "In Kyiv, they want to fine public transport drivers for skipping stops: details of the petition",
+   "xe": "A petition has been registered in Kyiv demanding that public transport drivers be fined for deliberately obstructing the transportation of passengers."
+  },
   {
    "id": "n110b6e6e1d",
    "d": "2026-12-30",
@@ -1765,42 +1801,6 @@
    "k": "law",
    "te": "Speeding fine: €120,000: How drivers are penalized in different European countries",
    "xe": "Imagine that you were charged 120 thousand euros for speeding by 29 km/h. Not for an accident, not for fleeing from the police, and not even for particularly dangerous driving. Just for pressing the accelerator pedal almost to the floor."
-  },
-  {
-   "id": "n85405afa78",
-   "d": "2026-11-29",
-   "tm": "16:50",
-   "t": "Не покинули гармату після підриву броньовика: історія двох водіїв бригади «Помста» (відео)",
-   "x": "Майже два місяці військові не могли забрати пошкоджену гаубицю з-під обстрілів. Як Андрій та Ігор із бригади «Помста» врятували гармату попри вибух",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/donbas/1458493-ne-pokinuli-garmatu-pisla-pidrivu-bronovika-istoria-dvoh-vodiiv-brigadi-pomsta-video/",
-   "k": "auto",
-   "te": "They did not abandon the gun after the armored vehicle was blown up: the story of two drivers from the \"Revenge\" brigade (video)",
-   "xe": "For almost two months, the military could not retrieve the damaged howitzer from under enemy fire. How Andrii and Ihor from the \"Revenge\" brigade saved the howitzer despite the explosion"
-  },
-  {
-   "id": "nc328b681fe",
-   "d": "2026-11-29",
-   "tm": "12:00",
-   "t": "В Україні запустили безплатний сервіс для аналізу цін на автомобілі",
-   "x": "Визначити адекватну ціну вживаного автомобіля тепер можна без тривалого перегляду сотень оголошень. Новий онлайн-інструмент дозволяє порівняти ціни аналогічних машин, оцінити конкуренцію та активність пропозиції.",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/auto/v_ukraini_zapustyly_bezplatnyi_servis_dlia_analizu_tsin_na_avtomobili_n78067",
-   "k": "market",
-   "te": "A free service for analyzing car prices has been launched in Ukraine",
-   "xe": "You can now determine the fair price of a used car without spending hours browsing through hundreds of listings. The new online tool allows you to compare the prices of similar cars, assess the competition, and evaluate the activity of offers."
-  },
-  {
-   "id": "n7e33f04541",
-   "d": "2026-11-29",
-   "tm": "07:30",
-   "t": "Про економію можна забути: 9 недорогих автомобілів із напрочуд високою витратою пального",
-   "x": "Витрата пального цих автомобілів точно не порадує їхніх власників.",
-   "s": "УНІАН",
-   "u": "https://www.unian.ua/curiosities/avtomobili-z-visokoyu-vitratoyu-palnogo-eksperti-nazvali-modeli-yakih-krashche-unikati-13574415.html",
-   "k": "fuel",
-   "te": "Forget about saving money: 9 inexpensive cars with surprisingly high fuel consumption",
-   "xe": "The fuel consumption of these cars will definitely not please their owners."
   }
  ]
 }
