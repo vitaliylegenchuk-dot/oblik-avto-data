@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-30T12:58:38Z",
+ "updated": "2026-12-30T13:23:36Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "ne1630d0976",
+   "d": "2026-12-30",
+   "tm": "15:15",
+   "t": "Ера яскравих авто закінчилася: чому понад 80% водіїв обирають нудні кольори",
+   "x": "Свіжий аналіз продажів нових автомобілів у США за 2026 рік показав, що 80,5% покупців обрали білий, чорний, сірий або сріблястий кольори кузова.",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/auto/era_yaskravykh_avto_zakinchylasia_chomu_ponad_80_vodiiv_obyraiut_nudni_kolory_n79191",
+   "k": "market",
+   "te": "The era of vibrant cars is over: why over 80% of drivers choose dull colors",
+   "xe": "A recent analysis of new car sales in the U.S. for 2026 revealed that 80.5% of buyers opted for white, black, gray, or silver body colors."
+  },
   {
    "id": "n877ebabc6c",
    "d": "2026-12-30",
@@ -25,18 +37,6 @@
    "k": "auto",
    "te": "What does the letter L on the gearbox mean: a function that many drivers forget about",
    "xe": "Don't ignore this letter on an automatic transmission; it helps on difficult roads."
-  },
-  {
-   "id": "ncb2145d2b6",
-   "d": "2026-12-30",
-   "tm": "08:51",
-   "t": "В Україні почав працювати електричний сідловий тягач Sinotruk HOWO V7-X: фото",
-   "x": "В Україні розпочав експлуатації один з перших електричних сідлових тягачів Sinotruk HOWO V7-X. Електромобіль китайського виробництва може проїжджати на одному заряді до 400 кілометрів.",
-   "s": "Autogeek",
-   "u": "https://autogeek.com.ua/v-ukrayini-pochav-praczyuvaty-elektrychnyj-sidlovyj-tyagach-sinotruk-howo-v7-x-foto/",
-   "k": "ev",
-   "te": "The Sinotruk HOWO V7-X electric tractor unit has started operating in Ukraine: photos",
-   "xe": "One of the first Sinotruk HOWO V7-X electric tractor units has entered into service in Ukraine. The Chinese-made electric vehicle can travel up to 400 kilometers on a single charge."
   },
   {
    "id": "n978c1ce15b",
