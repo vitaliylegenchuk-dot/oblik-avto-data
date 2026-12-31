@@ -1,7 +1,55 @@
 {
- "updated": "2026-12-30T17:24:16Z",
+ "updated": "2026-12-31T05:24:04Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n478af29f07",
+   "d": "2026-12-31",
+   "tm": "07:00",
+   "t": "Пальне готує водіям сюрприз у Новому році: до яких цін готуватися українцям",
+   "x": "У 2027 році ціни на пальне в Україні можуть рухатися в різних напрямках: бензин і дизель мають потенціал для подальшого здешевлення, тоді як автогаз залишатиметься під тиском міжнародного попиту, логістичних витрат і…",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/bude-benzin-po-70-grn-2027-rotsi-prognoz-tsin-palne-nastupniy_n3234734",
+   "k": "fuel",
+   "te": "Fuel has a surprise in store for drivers in the New Year: what prices should Ukrainians prepare for?",
+   "xe": "In 2027, fuel prices in Ukraine may move in different directions: gasoline and diesel have the potential to become even cheaper, while autogas will remain under pressure from international demand, logistics costs, and…"
+  },
+  {
+   "id": "nec8d2fda65",
+   "d": "2026-12-31",
+   "tm": "04:48",
+   "t": "На дорогах України з 31 грудня починають працювати ще 70 комплексів автофіксації порушень ПДР",
+   "x": "На автомобільних дорогах України з 31 грудня запускають ще 70 камер автоматичної фіксації порушень правил дорожнього руху.",
+   "s": "Укрінформ",
+   "u": "https://www.ukrinform.ua/rubric-society/4200438-na-dorogah-ukraini-z-31-grudna-pocinaut-pracuvati-se-70-kompleksiv-avtofiksacii-porusen-pdr.html",
+   "k": "law",
+   "te": "Starting December 31, 70 more automatic traffic violation detection systems will be operational on Ukrainian roads.",
+   "xe": "Starting December 31, 70 more cameras for automatic detection of traffic violations will be put into operation on Ukrainian roads."
+  },
+  {
+   "id": "n655f1784ae",
+   "d": "2026-12-31",
+   "tm": "04:46",
+   "t": "Яку зарядну станцію вибрати для квартири: сім моделей у різних цінових категоріях",
+   "x": "Зарядна станція може живити побутову техніку під час відключень електроенергії.",
+   "s": "Finance.ua",
+   "u": "https://news.finance.ua/ua/yaku-zaryadnu-stanciyu-vybraty-dlya-kvartyry-sim-modeley-u-riznyh-cinovyh-katehoriyah",
+   "k": "ev",
+   "te": "Which charging station to choose for an apartment: seven models in different price categories",
+   "xe": "The charging station can power household appliances during power outages."
+  },
+  {
+   "id": "n2ad9700936",
+   "d": "2026-12-31",
+   "tm": "01:14",
+   "t": "Який автомобіль від Volkswagen Group обрати на вторинці: моделі від $4 000 до $30 000",
+   "x": "Автомобілі Volkswagen Group представлені в різних сегментах українського вторинного ринку. Фахівець з автопідбору назвав моделі Volkswagen, Skoda, Seat та Audi, які варто розглядати з бюджетом від $4 000 до $30 000.",
+   "s": "Finance.ua",
+   "u": "https://news.finance.ua/ua/yakyy-avtomobil-vid-volkswagen-group-obraty-na-vtorynci-modeli-vid-4-000-do-30-000",
+   "k": "market",
+   "te": "Which Volkswagen Group car to choose on the used car market: models from $4,000 to $30,000",
+   "xe": "Volkswagen Group cars are represented in various segments of the Ukrainian used car market. A car selection specialist has named Volkswagen, Škoda, SEAT, and Audi models that are worth considering with a budget ranging from $4,000 to $30,000."
+  },
   {
    "id": "ncff091a5b6",
    "d": "2026-12-30",
@@ -1753,54 +1801,6 @@
    "k": "law",
    "te": "From January 1, a 23% tax will be levied on the quick sale of a car: the law has been signed",
    "xe": "Starting from January 1, 2027, Ukrainians will have to pay 23% in taxes when selling a car they have owned for less than 183 days. And even when it is the first sale of a car during the year. Full text of the news"
-  },
-  {
-   "id": "n9aed10ac3e",
-   "d": "2026-11-30",
-   "tm": "14:29",
-   "t": "В Україні стартували продажі нового кросовера Renault Boreal: що треба знати",
-   "x": "В Україні відбулася офіційна презентація нового кросовера Renault Boreal в Україні в рамках офіційного відкриття нового дилерського центру Renault «Фаворит авто Київ».",
-   "s": "Autogeek",
-   "u": "https://autogeek.com.ua/v-ukrayini-startuvaly-prodazhi-novogo-krosovera-renault-boreal-shho-treba-znaty/",
-   "k": "market",
-   "te": "Sales of the new Renault Boreal crossover have started in Ukraine: what you need to know",
-   "xe": "The official presentation of the new Renault Boreal crossover took place in Ukraine as part of the official opening of the new Renault dealership center \"Favorit Auto Kyiv\"."
-  },
-  {
-   "id": "n1960094700",
-   "d": "2026-11-30",
-   "tm": "09:44",
-   "t": "Скільки коштує їздити на Volkswagen Passat B7: від пального до ремонту",
-   "x": "Дизельний Volkswagen Passat B7 вважається одним із найпрактичніших автомобілів на українському вторинному ринку.",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/auto/skilky_koshtuie_yizdyty_na_volkswagen_passat_b7_vid_palnoho_do_remontu_n78197",
-   "k": "fuel",
-   "te": "How much does it cost to drive a Volkswagen Passat B7: from fuel to repairs",
-   "xe": "The diesel Volkswagen Passat B7 is considered one of the most practical cars on the Ukrainian used car market."
-  },
-  {
-   "id": "n60fa1ae2d9",
-   "d": "2026-11-29",
-   "tm": "21:17",
-   "t": "Одна звичка може \"вбити\" турбіну: механіки пояснили, чого не можна робити водіям",
-   "x": "Звичка одразу вимикати запалювання після зупинки може нашкодити турбіні. Фахівці також звернули увагу на одну дію, яку варто виконувати перед завершенням поїздки.",
-   "s": "УНІАН",
-   "u": "https://www.unian.ua/curiosities/cya-pomilka-nepomitno-ruynuye-turbinu-mehaniki-poyasnili-shcho-potribno-zrobiti-pered-vimknennyam-dviguna-13574844.html",
-   "k": "auto",
-   "te": "One habit can \"kill\" the turbocharger: mechanics explained what drivers should not do",
-   "xe": "The habit of turning off the ignition immediately after stopping can damage the turbocharger. Experts also pointed out one action that should be performed before the end of the trip."
-  },
-  {
-   "id": "n24b6e3d739",
-   "d": "2026-11-29",
-   "tm": "20:20",
-   "t": "Штраф за швидкість: 120 тисяч євро: як карають водіїв у різних країнах Європи",
-   "x": "Уявіть, що за перевищення швидкості на 29 км/год вам виставили рахунок на 120 тисяч євро. Не за ДТП, не за втечу від поліції та навіть не за особливо небезпечне водіння. Просто за майже до підлоги натиснуту педаль газу.",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/auto/shtraf_za_shvydkist__120_tysiach_yevro_yak_karaiut_vodiiv_u_riznykh_krainakh_yevropy_n78193",
-   "k": "law",
-   "te": "Speeding fine: €120,000: How drivers are penalized in different European countries",
-   "xe": "Imagine that you were charged 120 thousand euros for speeding by 29 km/h. Not for an accident, not for fleeing from the police, and not even for particularly dangerous driving. Just for pressing the accelerator pedal almost to the floor."
   }
  ]
 }
