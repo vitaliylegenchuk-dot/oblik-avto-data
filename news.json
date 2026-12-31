@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-31T05:24:04Z",
+ "updated": "2026-12-31T09:24:28Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n9ca899b4ff",
+   "d": "2026-12-31",
+   "tm": "10:51",
+   "t": "Вже від завтра Євросоюз змінює порядок оплати на зарядних станціях: що треба знати",
+   "x": "З 1 січня 2027 року Європейський Союз значно спрощує процес оплати заряджання електромобілів: тепер це можна буде зробити за допомогою тієї ж банківської картки, якою ви розраховуєтеся за продукти та ін.",
+   "s": "Autogeek",
+   "u": "https://autogeek.com.ua/vzhe-vid-zavtra-yevrosoyuz-zminyuye-poryadok-oplaty-na-zaryadnyh-stancziyah-shho-treba-znaty/",
+   "k": "ev",
+   "te": "Starting tomorrow, the European Union is changing the payment procedure at charging stations: what you need to know",
+   "xe": "From January 1, 2027, the European Union will significantly simplify the process of paying for charging electric vehicles: now it will be possible to do so using the same bank card that you use to pay for groceries and other things."
+  },
+  {
+   "id": "n3b25a13b2d",
+   "d": "2026-12-31",
+   "tm": "08:22",
+   "t": "ТОП-5 кросоверів для сімох: найцікавіші місткі автомобілі в автосалонах України",
+   "x": "Можливо, це трохи несподівано, але одним з атрибутів статусності у великих SUV сьогодні є можливість обрати багатомісну конфігурацію салону. Хоча якщо придивитись, і тут деякі виробники змогли виділитись на фоні інших.",
+   "s": "РБК-Україна",
+   "u": "https://auto.rbc.ua/rus/news/top-5-simoh-naytsikavishi-mistki-krosoveri-1798662752.html",
+   "k": "auto",
+   "te": "TOP 5 crossovers for seven: the most interesting spacious cars in Ukrainian car dealerships",
+   "xe": "Perhaps it's a bit unexpected, but one of the attributes of status in large SUVs today is the ability to choose a multi-seat interior configuration. Although, if you look closely, some manufacturers have managed to stand out from the rest here as well."
+  },
   {
    "id": "n478af29f07",
    "d": "2026-12-31",
@@ -25,18 +49,6 @@
    "k": "law",
    "te": "Starting December 31, 70 more automatic traffic violation detection systems will be operational on Ukrainian roads.",
    "xe": "Starting December 31, 70 more cameras for automatic detection of traffic violations will be put into operation on Ukrainian roads."
-  },
-  {
-   "id": "n655f1784ae",
-   "d": "2026-12-31",
-   "tm": "04:46",
-   "t": "Яку зарядну станцію вибрати для квартири: сім моделей у різних цінових категоріях",
-   "x": "Зарядна станція може живити побутову техніку під час відключень електроенергії.",
-   "s": "Finance.ua",
-   "u": "https://news.finance.ua/ua/yaku-zaryadnu-stanciyu-vybraty-dlya-kvartyry-sim-modeley-u-riznyh-cinovyh-katehoriyah",
-   "k": "ev",
-   "te": "Which charging station to choose for an apartment: seven models in different price categories",
-   "xe": "The charging station can power household appliances during power outages."
   },
   {
    "id": "n2ad9700936",
@@ -1789,18 +1801,6 @@
    "k": "law",
    "te": "Three new cameras for automatic detection of traffic violations are being installed in Lviv",
    "xe": "Three cameras for automatic recording of traffic violations are being installed in Lviv. Two systems will be installed at the intersection of Stryiska and Maksymovycha Streets, and another one at 100 Vyhovskoho Street."
-  },
-  {
-   "id": "ne93998921a",
-   "d": "2026-11-30",
-   "tm": "15:00",
-   "t": "З 1 січня за швидкий продаж автомобіля доведеться платити 23%: закон підписано",
-   "x": "З 1 січня 2027 року українцям доведеться сплачувати 23% податків при продажу автомобіля, яким вони володіли менше 183 днів. Причому навіть тоді, коли це перший продаж машини протягом року. Повний текст новини",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/auto/z_1_sichnia_za_shvydkyi_prodazh_avtomobilia_dovedetsia_platyty_23_zakon_pidpysano_n78215",
-   "k": "law",
-   "te": "From January 1, a 23% tax will be levied on the quick sale of a car: the law has been signed",
-   "xe": "Starting from January 1, 2027, Ukrainians will have to pay 23% in taxes when selling a car they have owned for less than 183 days. And even when it is the first sale of a car during the year. Full text of the news"
   }
  ]
 }
