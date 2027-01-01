@@ -1,7 +1,31 @@
 {
- "updated": "2027-01-01T05:24:13Z",
+ "updated": "2027-01-01T09:23:50Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "nde05c47431",
+   "d": "2027-01-01",
+   "tm": "11:17",
+   "t": "Термін дії посвідчення водія у 2027 році змінено: кому і коли потрібно його міняти",
+   "x": "Якщо у вас уже є чинне посвідчення водія, через нові строки міняти його достроково не потрібно.",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/auto/termin_dii_posvidchennia_vodiia_u_2027_rotsi_zmineno_komu_i_koly_potribno_yoho_miniaty_n78885",
+   "k": "docs",
+   "te": "The validity period of driver's licenses has been changed in 2027: who needs to renew it and when",
+   "xe": "If you already have a valid driver's license, you do not need to renew it early due to the new deadlines."
+  },
+  {
+   "id": "n4d33a408fa",
+   "d": "2027-01-01",
+   "tm": "07:21",
+   "t": "У ЄС падають ціни на старі автівки: як це вплине на ціни в Україні",
+   "x": "В Європі, звідки до України завозяться великі партії вживаних авто, цінники на них падають уже шість місяців поспіль.",
+   "s": "Finance.ua",
+   "u": "https://news.finance.ua/ua/u-yes-padayut-ciny-na-stari-avtivky-yak-ce-vplyne-na-ciny-v-ukraini",
+   "k": "market",
+   "te": "Prices for used cars are falling in the EU: how will this affect prices in Ukraine?",
+   "xe": "In Europe, from where large batches of used cars are imported to Ukraine, their prices have been falling for six consecutive months."
+  },
   {
    "id": "na20b2e1cd7",
    "d": "2027-01-01",
@@ -13,18 +37,6 @@
    "k": "fuel",
    "te": "Prices at gas stations on January 1: how much do gasoline, diesel, and gas cost today?",
    "xe": "On Friday, January 1, the Ukrainian fuel market ushered in the New Year without any price fluctuations. For the third day in a row, all five leading gas station chains have kept fuel prices at the level of December 29."
-  },
-  {
-   "id": "nfab2f006da",
-   "d": "2027-01-01",
-   "tm": "02:05",
-   "t": "Дорожній знак із відкритими дверима авто та велосипедистом: про яку пастку він попереджає",
-   "x": "Цю жовту табличку у формі ромба встановлюють не просто так.",
-   "s": "УНІАН",
-   "u": "https://www.unian.ua/curiosities/dorozhniy-znak-iz-vidkritimi-dverima-avto-ta-velosipedistom-shcho-vin-naspravdi-oznachaye-13608702.html",
-   "k": "road",
-   "te": "A road sign with an open car door and a cyclist: what trap does it warn about?",
-   "xe": "This yellow diamond-shaped sign is not installed for no reason."
   },
   {
    "id": "n9ca899b4ff",
@@ -1789,18 +1801,6 @@
    "k": "market",
    "te": "How to service a Tesla without \"dancing with a tambourine\": Bosch ESI[tronic] capabilities for service stations",
    "xe": "Tesla has long ceased to be an exotic sight in Ukraine. In October 2026, the Model Y and Model 3 took the top two spots among used cars imported from the United States: a total of 1,079 vehicles, more than one-fifth of the monthly imports."
-  },
-  {
-   "id": "n1026237fe2",
-   "d": "2026-12-01",
-   "tm": "07:00",
-   "t": "Ціни на пальне почали рости після вихідних: що відбувається на АЗС України",
-   "x": "Після загострення ситуації на Близькому Сході ціни на пальне в Україні суттєво піднялися. Задля стабілізації ринку уряд запровадив комплекс заходів, однак чи вдалося стримати подорожчання, читайте далі.",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/tsini-palne-skilki-koshtuye-benzin-dizel-gaz-zapravkah-okko-wog_n3172282",
-   "k": "fuel",
-   "te": "Fuel prices started to rise after the weekend: what is happening at gas stations in Ukraine",
-   "xe": "Following the escalation of the situation in the Middle East, fuel prices in Ukraine have risen significantly. To stabilize the market, the government has introduced a set of measures, but whether it has managed to curb the price increase, read on."
   }
  ]
 }
