@@ -1,7 +1,19 @@
 {
- "updated": "2027-01-01T13:23:45Z",
+ "updated": "2027-01-01T17:23:56Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n4f269f4095",
+   "d": "2027-01-01",
+   "tm": "18:55",
+   "t": "Таксисти сплачуватимуть 10% з кожної поїздки: що зміниться для водіїв з 1 січня 2027 року",
+   "x": "З нового року водіям Bolt, Uklon, Uber та інших цифрових платформ доведеться працювати за новими правилами оподаткування. Сервіси самостійно утримуватимуть податки із заробітку водіїв.",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/auto/taksysty_splachuvatymut_10_z_kozhnoi_poizdky_shcho_zminytsia_dlia_vodiiv_z_1_sichnia_2027_roku_n78580",
+   "k": "auto",
+   "te": "Taxi drivers will pay 10% of each trip: what will change for drivers from January 1, 2027",
+   "xe": "Starting from the new year, drivers of Bolt, Uklon, Uber, and other digital platforms will have to operate under new tax rules. The services will independently withhold taxes from drivers' earnings."
+  },
   {
    "id": "n539974cf94",
    "d": "2027-01-01",
@@ -1789,18 +1801,6 @@
    "k": "road",
    "te": "Traffic on the dam in Cherkasy region has been stopped: how drivers can now bypass the closed section",
    "xe": "The cleanup efforts following Russian shelling in the Cherkasy region have led to significant changes in traffic patterns."
-  },
-  {
-   "id": "na34c51b35f",
-   "d": "2026-12-01",
-   "tm": "11:16",
-   "t": "Оштрафують на 3000 злотих: водії в Польщі часто припускаються цих помилок",
-   "x": "Зима, це досить складний період для водіїв, і не лише через низькі температури. Ожеледиця та снігові замети означають, що на дорозі потрібно бути особливо уважними. Повний текст новини",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/shtrafi-dlya-vodiyiv-polshhi-shho-ne-mozhna-robiti-dorozi-vzimku_n3217785",
-   "k": "law",
-   "te": "A fine of PLN 3,000: Drivers in Poland often make these mistakes",
-   "xe": "Winter is a rather difficult period for drivers, and not only because of low temperatures. Icy roads and snowdrifts mean that you need to be especially careful on the road. Full text of the news item"
   }
  ]
 }
