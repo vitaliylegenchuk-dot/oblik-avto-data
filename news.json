@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-31T09:24:28Z",
+ "updated": "2027-01-01T05:24:13Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "na20b2e1cd7",
+   "d": "2027-01-01",
+   "tm": "07:17",
+   "t": "Ціни на АЗС 1січня: скільки коштує бензин, дизель та газ сьогодні",
+   "x": "У п’ятницю, 1 січня, український паливний ринок зустрів Новий рік без цінових коливань. Третій день поспіль усі п’ять провідних мереж АЗС утримують вартість пального на рівні 29 грудня.",
+   "s": "РБК-Україна",
+   "u": "https://www.rbc.ua/rus/news/tsini-azs-1sichnya-skilki-koshtue-benzin-1798780679.html",
+   "k": "fuel",
+   "te": "Prices at gas stations on January 1: how much do gasoline, diesel, and gas cost today?",
+   "xe": "On Friday, January 1, the Ukrainian fuel market ushered in the New Year without any price fluctuations. For the third day in a row, all five leading gas station chains have kept fuel prices at the level of December 29."
+  },
+  {
+   "id": "nfab2f006da",
+   "d": "2027-01-01",
+   "tm": "02:05",
+   "t": "Дорожній знак із відкритими дверима авто та велосипедистом: про яку пастку він попереджає",
+   "x": "Цю жовту табличку у формі ромба встановлюють не просто так.",
+   "s": "УНІАН",
+   "u": "https://www.unian.ua/curiosities/dorozhniy-znak-iz-vidkritimi-dverima-avto-ta-velosipedistom-shcho-vin-naspravdi-oznachaye-13608702.html",
+   "k": "road",
+   "te": "A road sign with an open car door and a cyclist: what trap does it warn about?",
+   "xe": "This yellow diamond-shaped sign is not installed for no reason."
+  },
   {
    "id": "n9ca899b4ff",
    "d": "2026-12-31",
@@ -1777,30 +1801,6 @@
    "k": "fuel",
    "te": "Fuel prices started to rise after the weekend: what is happening at gas stations in Ukraine",
    "xe": "Following the escalation of the situation in the Middle East, fuel prices in Ukraine have risen significantly. To stabilize the market, the government has introduced a set of measures, but whether it has managed to curb the price increase, read on."
-  },
-  {
-   "id": "n6660d093de",
-   "d": "2026-11-30",
-   "tm": "19:33",
-   "t": "Механіки пояснили, що не можна робити водіям",
-   "x": "Водіям автомобілів із турбодвигуном радять не вимикати мотор відразу після прибуття до місця призначення.",
-   "s": "Finance.ua",
-   "u": "https://news.finance.ua/ua/mehaniky-poyasnyly-shho-ne-mozhna-robyty-vodiyam",
-   "k": "auto",
-   "te": "Mechanics explained what drivers should not do.",
-   "xe": "Drivers of cars with turbo engines are advised not to turn off the engine immediately after arriving at their destination."
-  },
-  {
-   "id": "n040cf79b4c",
-   "d": "2026-11-30",
-   "tm": "18:47",
-   "t": "У Львові встановлюють три нових камери автофіксації порушень ПДР",
-   "x": "У Львові встановлюють три камери автофіксації порушень ПДР. Два комплекси облаштують на перехресті Стрийської та Максимовича, ще один, на Виговського, 100.",
-   "s": "Суспільне",
-   "u": "https://suspilne.media/lviv/1459504-u-lvovi-vstanovluut-tri-novih-kameri-avtofiksacii-porusen-pdr/",
-   "k": "law",
-   "te": "Three new cameras for automatic detection of traffic violations are being installed in Lviv",
-   "xe": "Three cameras for automatic recording of traffic violations are being installed in Lviv. Two systems will be installed at the intersection of Stryiska and Maksymovycha Streets, and another one at 100 Vyhovskoho Street."
   }
  ]
 }
