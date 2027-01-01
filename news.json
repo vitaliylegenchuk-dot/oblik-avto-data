@@ -1,7 +1,31 @@
 {
- "updated": "2027-01-01T17:23:56Z",
+ "updated": "2027-01-01T22:49:06Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "nec6ed3f78a",
+   "d": "2027-01-02",
+   "tm": "00:44",
+   "t": "Червона крапка на дорожньому знаку збиває з пантелику навіть досвідчених водіїв",
+   "x": "Такі знаки можна зустріти в Німеччині, зокрема поблизу автомагістралей.",
+   "s": "УНІАН",
+   "u": "https://www.unian.ua/curiosities/shcho-oznachaye-dorozhniy-znak-z-chervonoyu-krapkoyu-vin-mozhe-zaoshchaditi-vodiyam-godini-13609206.html",
+   "k": "road",
+   "te": "The red dot on the road sign confuses even experienced drivers.",
+   "xe": "Such signs can be found in Germany, particularly near highways."
+  },
+  {
+   "id": "n31f81ffb14",
+   "d": "2027-01-01",
+   "tm": "20:50",
+   "t": "В якій країні доступні китайські електрокари пересадили водіїв на компактні міські авто",
+   "x": "Поява доступних китайських електромобілів BYD Atto 1 та Geely EX2 відродила інтерес до міських хетчбеків на ринку Австралії, збільшивши продажі класу на 34,6%.",
+   "s": "24 Канал",
+   "u": "https://24tv.ua/auto/avstraliitsi_peresidaiut_na_kytaiski_elektrokary_dostupni_modeli_vidrodyly_miskyi_klas_n79197",
+   "k": "ev",
+   "te": "In which country have Chinese electric cars become available, prompting drivers to switch to compact city cars?",
+   "xe": "The arrival of affordable Chinese electric vehicles, the BYD Atto 1 and the Geely EX2, has revived interest in city hatchbacks in the Australian market, boosting sales in the class by 34.6%."
+  },
   {
    "id": "n4f269f4095",
    "d": "2027-01-01",
@@ -25,18 +49,6 @@
    "k": "market",
    "te": "New taxes on car sales from January 1: what has changed and for whom",
    "xe": "Starting from early 2027, when selling or exchanging vehicles, the tax will depend not only on the number of transactions during the year but also on how long the vehicle was owned by the seller."
-  },
-  {
-   "id": "nde05c47431",
-   "d": "2027-01-01",
-   "tm": "11:17",
-   "t": "Термін дії посвідчення водія у 2027 році змінено: кому і коли потрібно його міняти",
-   "x": "Якщо у вас уже є чинне посвідчення водія, через нові строки міняти його достроково не потрібно.",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/auto/termin_dii_posvidchennia_vodiia_u_2027_rotsi_zmineno_komu_i_koly_potribno_yoho_miniaty_n78885",
-   "k": "docs",
-   "te": "The validity period of driver's licenses has been changed in 2027: who needs to renew it and when",
-   "xe": "If you already have a valid driver's license, you do not need to renew it early due to the new deadlines."
   },
   {
    "id": "n4d33a408fa",
@@ -1789,18 +1801,6 @@
    "k": "auto",
    "te": "A fare of UAH 30 does not cover the cost price: Kyivpastrans on the shortage of drivers, fares, and winter",
    "xe": "Kyivpastrans has an operational plan for large-scale power outages. At the same time, one of the main problems remains the shortage of workers: the staff shortage is about 30%, with drivers being the most needed."
-  },
-  {
-   "id": "n1720b9a304",
-   "d": "2026-12-01",
-   "tm": "14:26",
-   "t": "Рух дамбою на Черкащині зупинили: як тепер водіям об’їхати перекриту ділянку",
-   "x": "Ліквідація наслідків російського обстрілу на Черкащині призвела до масштабних змін у дорожньому русі.",
-   "s": "ТСН",
-   "u": "https://tsn.ua/ukrayina/rukh-damboiu-na-cherkashchyni-zupynyly-iak-teper-vodiiam-obyikhaty-perekrytu-dilianku-3231747.html",
-   "k": "road",
-   "te": "Traffic on the dam in Cherkasy region has been stopped: how drivers can now bypass the closed section",
-   "xe": "The cleanup efforts following Russian shelling in the Cherkasy region have led to significant changes in traffic patterns."
   }
  ]
 }
