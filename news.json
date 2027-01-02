@@ -1,7 +1,43 @@
 {
- "updated": "2027-01-01T22:49:06Z",
+ "updated": "2027-01-02T05:24:17Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "ne8a257edfa",
+   "d": "2027-01-02",
+   "tm": "06:21",
+   "t": "Реєстрація автомобілів у 2027 році: які екологічні вимоги діятимуть в Україні",
+   "x": "В Україні змінюються строки запровадження нових екологічних вимог до першої реєстрації транспортних засобів.",
+   "s": "РБК-Україна",
+   "u": "https://styler.rbc.ua/rus/useful/reestratsiya-avtomobiliv-2027-rotsi-ki-ekologichni-1798816474.html",
+   "k": "docs",
+   "te": "Vehicle registration in 2027: what environmental requirements will apply in Ukraine",
+   "xe": "In Ukraine, the deadlines for introducing new environmental requirements for the first registration of vehicles are changing."
+  },
+  {
+   "id": "n63f0bb03f9",
+   "d": "2027-01-02",
+   "tm": "04:17",
+   "t": "Продажі автомобілів Toyota падають десятий місяць поспіль",
+   "x": "Світові продажі автомобілів Toyota Motor у листопаді скоротилися, оскільки посилення конкуренції в Китаї продовжує тиснути на японського автовиробника, подовжуючи період спаду, попри вищий попит на деяких закордонних…",
+   "s": "Finance.ua",
+   "u": "https://news.finance.ua/ua/prodazhi-avtomobiliv-toyota-padayut-desyatyy-misyac-pospil",
+   "k": "market",
+   "te": "Toyota car sales are falling for the tenth month in a row",
+   "xe": "Toyota Motor's global car sales declined in November as intensifying competition in China continues to put pressure on the Japanese automaker, prolonging the downturn despite higher demand in some overseas…"
+  },
+  {
+   "id": "n2277ca66c0",
+   "d": "2027-01-02",
+   "tm": "02:09",
+   "t": "П’ять помилок водіїв, які можуть призвести до заносу на зимовій дорозі",
+   "x": "Зимова дорога часто виявляється оманливою, навіть коли в колії видніється майже сухий асфальт. Найбільшу загрозу приховує суміш підталого снігу, води та протиожеледних реагентів.",
+   "s": "Finance.ua",
+   "u": "https://news.finance.ua/ua/p-yat-pomylok-vodiiv-yaki-mozhut-pryzvesty-do-zanosu-na-zymoviy-dorozi",
+   "k": "auto",
+   "te": "Five mistakes drivers make that can lead to skidding on a winter road",
+   "xe": "Winter roads are often deceptive, even when the road surface appears to be almost dry asphalt. The greatest threat is hidden in the mixture of melting snow, water, and de-icing agents."
+  },
   {
    "id": "nec6ed3f78a",
    "d": "2027-01-02",
@@ -1765,42 +1801,6 @@
    "k": "law",
    "te": "Drivers in Poland can be fined up to PLN 3,000 for these mistakes in winter",
    "xe": "Snow on the roof, uncleared headlights, or an engine left running while parked can result in a fine for drivers in Poland. The police reminded of the requirements for cars in winter."
-  },
-  {
-   "id": "ndfb6e76cb0",
-   "d": "2026-12-02",
-   "tm": "07:00",
-   "t": "Дешевий бензин може збільшити витрати, а дизель замерзнути: що відбувається з пальним в Україні",
-   "x": "Зимовий дизель не завжди гарантує, що автомобіль заведеться у мороз. На ринку є окремі партії пального, які, попри відповідне маркування, можуть не витримувати навіть мінус 10 градусів.",
-   "s": "24 Канал",
-   "u": "https://24tv.ua/zimoviy-dizel-mozhe-zamerznuti-pri-10-yake-palne-ne-kupuvati_n3216066",
-   "k": "fuel",
-   "te": "Cheap gasoline can increase fuel consumption, and diesel can freeze: what is happening with fuel in Ukraine",
-   "xe": "Winter diesel does not always guarantee that the car will start in freezing weather. There are certain batches of fuel on the market that, despite the appropriate labeling, may not withstand even minus 10 degrees Celsius."
-  },
-  {
-   "id": "n1e425c58fc",
-   "d": "2026-12-02",
-   "tm": "02:18",
-   "t": "Дорожній знак зі сніжинкою вводить водіїв в оману: що він насправді означає",
-   "x": "Люди вважають, що табличка діє лише взимку під час опадів.",
-   "s": "УНІАН",
-   "u": "https://www.unian.ua/curiosities/dorozhniy-znak-zi-snizhinkoyu-vvodit-vodijiv-v-omanu-shcho-vin-naspravdi-oznachaye-13577406.html",
-   "k": "road",
-   "te": "A road sign with a snowflake confuses drivers: what it actually means",
-   "xe": "People believe that the sign is only effective in winter when it rains or snows."
-  },
-  {
-   "id": "nf7dba373d0",
-   "d": "2026-12-01",
-   "tm": "14:32",
-   "t": "Проїзд по 30 грн не покриває собівартості: \"Київпастранс\" про брак водіїв, тарифи та зиму",
-   "x": "\"Київпастранс\" має план роботи на випадок масштабних знеструмлень. Водночас серед основних проблем залишається нестача працівників: кадровий дефіцит становить близько 30%, найбільше бракує водіїв.",
-   "s": "РБК-Україна",
-   "u": "https://www.rbc.ua/rus/news/proyizd-30-grn-pokrivae-sobivartosti-kiyivpastrans-1796128370.html",
-   "k": "auto",
-   "te": "A fare of UAH 30 does not cover the cost price: Kyivpastrans on the shortage of drivers, fares, and winter",
-   "xe": "Kyivpastrans has an operational plan for large-scale power outages. At the same time, one of the main problems remains the shortage of workers: the staff shortage is about 30%, with drivers being the most needed."
   }
  ]
 }
