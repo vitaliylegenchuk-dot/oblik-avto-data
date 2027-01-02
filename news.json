@@ -1,7 +1,19 @@
 {
- "updated": "2027-01-02T05:24:17Z",
+ "updated": "2027-01-02T12:26:54Z",
  "note": "Автоновини для водіїв: заголовок, короткий опис і посилання на першоджерело. Оновлює scripts/news.py.",
  "items": [
+  {
+   "id": "n806dfa3360",
+   "d": "2027-01-02",
+   "tm": "14:00",
+   "t": "«Полтававодоканал» і «Полтаватеплоенерго» отримали 11,5 тисячі літрів пального з матеріального резерву",
+   "x": "«Полтававодоканал» отримав 7500 літрів дизелю, а «Полтаватеплоенерго», 4000 літрів. Скільки пального підприємства використали з початку 2026 року та що відомо про матеріальний резерв Полтави?",
+   "s": "Суспільне",
+   "u": "https://suspilne.media/poltava/1466330-poltavavodokanal-i-poltavateploenergo-otrimali-115-tisaci-litriv-palnogo-z-materialnogo-rezervu/",
+   "k": "fuel",
+   "te": "Poltavavodokanal and Poltavateploenergo received 11,500 liters of fuel from the material reserve",
+   "xe": "Poltavavodokanal received 7,500 liters of diesel, and Poltavateploenergo received 4,000 liters. How much fuel have the companies used since the beginning of 2026, and what is known about Poltava's material reserves?"
+  },
   {
    "id": "ne8a257edfa",
    "d": "2027-01-02",
@@ -13,18 +25,6 @@
    "k": "docs",
    "te": "Vehicle registration in 2027: what environmental requirements will apply in Ukraine",
    "xe": "In Ukraine, the deadlines for introducing new environmental requirements for the first registration of vehicles are changing."
-  },
-  {
-   "id": "n63f0bb03f9",
-   "d": "2027-01-02",
-   "tm": "04:17",
-   "t": "Продажі автомобілів Toyota падають десятий місяць поспіль",
-   "x": "Світові продажі автомобілів Toyota Motor у листопаді скоротилися, оскільки посилення конкуренції в Китаї продовжує тиснути на японського автовиробника, подовжуючи період спаду, попри вищий попит на деяких закордонних…",
-   "s": "Finance.ua",
-   "u": "https://news.finance.ua/ua/prodazhi-avtomobiliv-toyota-padayut-desyatyy-misyac-pospil",
-   "k": "market",
-   "te": "Toyota car sales are falling for the tenth month in a row",
-   "xe": "Toyota Motor's global car sales declined in November as intensifying competition in China continues to put pressure on the Japanese automaker, prolonging the downturn despite higher demand in some overseas…"
   },
   {
    "id": "n2277ca66c0",
