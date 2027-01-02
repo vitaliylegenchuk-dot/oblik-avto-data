@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-30",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "currency": "UAH",
   "unit": "л",
   "source": "Середні ціни по Україні, Консалтингова група А-95 (Мінфін)",
@@ -11,7 +11,7 @@
     "a92": 70.95,
     "dp": 86.71,
     "gas": 54.46,
-    "a100": 86.76
+    "a100": 87.16
   },
   "names": {
     "a100": "А-100",
@@ -22,14 +22,6 @@
     "gas": "Автогаз"
   },
   "history": [
-    {
-      "date": "2024-11-01",
-      "a95p": 58.66,
-      "a95": 55.72,
-      "a92": 53.24,
-      "dp": 51.95,
-      "gas": 34.85
-    },
     {
       "date": "2024-11-04",
       "a95p": 58.65,
@@ -1362,7 +1354,7 @@
     },
     {
       "date": "2026-12-30",
-      "a100": 86.76,
+      "a100": 87.16,
       "a95p": 78.06,
       "a95": 74.26,
       "a92": 70.95,
@@ -1371,9 +1363,9 @@
     }
   ],
   "a100": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "source": "Середня по мережах UPG, ОККО, WOG, SOCAR, KLO (Главком); Мінфін середню ціну А-100 не рахує",
-    "source_url": "https://glavcom.ua/economics/personal-money/tsini-na-palne-1-sichnja-2027-skilki-koshtujut-benzin-dizel-ta-haz-na-azs-1166189.html"
+    "source_url": "https://glavcom.ua/economics/personal-money/tsini-na-palne-2-sichnja-2027-skilki-koshtujut-benzin-dizel-ta-haz-na-azs-1166494.html"
   },
   "history_note": "Середні ціни Мінфіну (Консалтингова група А-95): до 14.09.2026 — один запис на тиждень і перший день місяця, далі — щодня (робочі дні)."
 }
